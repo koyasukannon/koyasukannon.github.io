@@ -1,0 +1,144 @@
+/* 色はここで変えられます */
+:root{color-scheme:light;--ink:#231d18;--cha:#6b411c;--shu:#bd3a11;--shu-deep:#982c0a;--momo:#fbeee3;--line:#6b411c4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
+--min:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--washi);color:var(--ink);font:500 17px/2.1 var(--min);letter-spacing:.05em;line-break:strict;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cha);text-underline-offset:.35em;text-decoration-thickness:1px}a:hover{color:var(--shu)}
+p{margin:0 0 1em}p:last-child{margin-bottom:0}b{font-weight:600}
+h1,h2,h3{margin:0;font-weight:600;color:var(--cha);word-break:auto-phrase;text-wrap:balance}
+h2{font-size:clamp(28px,3.3vw,42px);line-height:1.6;letter-spacing:.12em;margin-bottom:clamp(40px,6vw,84px)}
+h2 small{display:block;font-size:16px;font-weight:500;letter-spacing:.1em;color:var(--ink);margin-top:.5em}
+h3{font-size:23px;line-height:1.7;letter-spacing:.08em;margin-bottom:.4em}
+:focus-visible{outline:2px solid var(--shu);outline-offset:4px}
+.t{writing-mode:vertical-rl;white-space:nowrap}
+section{padding:clamp(92px,12.5vw,200px) max(7vw,26px)}
+.in{max-width:1200px;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(48px,8vw,120px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;background:var(--shu);color:#fff;text-decoration:none;font:600 18px var(--min);letter-spacing:.14em;border:0;cursor:pointer}
+.btn:hover{background:var(--shu-deep);color:#fff}
+.draft{margin:0;background:var(--ink);color:#fff;font:500 13.5px/36px "Yu Gothic",Meiryo,sans-serif;letter-spacing:.02em;text-align:center}
+
+/* はじめの画面 */
+.first{position:relative;height:calc(100svh - 36px);min-height:660px;max-height:980px;padding:0}
+.first .ph{position:absolute;right:0;top:0;width:54%;height:72%;object-fit:cover;object-position:52% 42%}
+h1{position:absolute;right:calc(54% + 3.4vw);top:12%;font-size:clamp(56px,6vw,88px);line-height:1.2;letter-spacing:.16em}
+h1 small{font-weight:500;font-size:.4em;letter-spacing:.25em;margin-top:.4em}
+.loc{position:absolute;right:calc(54% + 3.4vw + clamp(56px,6vw,88px)*1.2 + 1vw);top:12.6%;margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu)}
+.copy{position:absolute;left:8vw;top:13%;font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
+.first .cta{position:absolute;left:8vw;bottom:44px;display:flex;align-items:center;gap:28px}
+.first .cta a:last-child{white-space:nowrap}
+nav{position:absolute;right:max(110px,8vw);bottom:46px;display:flex;gap:clamp(18px,2.4vw,38px)}
+nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);padding:8px 0;line-height:1.7;white-space:nowrap}nav a:hover{border-color:var(--shu)}
+
+/* いつも見える「ご予約」 */
+#tab{position:fixed;right:0;top:50%;translate:0 -50%;z-index:8;width:64px;height:216px;padding:0;letter-spacing:.24em}
+#bar{display:none}
+
+.lead .in{display:grid;grid-template-columns:auto minmax(0,34em);justify-content:center;gap:clamp(40px,9vw,120px)}
+.lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
+
+/* お参りの種類 */
+.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}
+.kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
+.kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
+.kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
+.go{color:var(--shu);font-weight:600;padding:8px 0}
+.kinds .do span{color:var(--ink)}
+
+/* ご予約 */
+#yoyaku{background:#fff}
+.news{border-block:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;margin-bottom:clamp(56px,7vw,90px)}
+.news ul{margin:0;padding-left:1.2em}.news li{margin-bottom:.3em}
+.tel{display:block;font-weight:600;font-size:clamp(40px,5.2vw,64px);line-height:1.2;letter-spacing:.03em;color:var(--shu);text-decoration:none;white-space:nowrap;margin:34px 0 10px}
+.rest{border-top:1px solid var(--line);margin-top:34px;padding-top:28px;font-size:16px}
+form{background:var(--washi);padding:clamp(26px,4vw,48px);display:grid;gap:22px}
+form h3{margin:0}
+label{font-weight:600;display:block}label i{font-style:normal;font-size:14px;color:var(--shu);margin-left:.6em}
+input,select,textarea{width:100%;font:500 17px/1.6 "Yu Gothic",Meiryo,sans-serif;color:inherit;background:#fff;border:1px solid #a08e7c;border-radius:0;padding:10px 12px;min-height:54px;margin-top:4px}
+#fd{border:0;padding:0;width:min(680px,calc(100% - 40px));max-height:calc(100% - 48px);background:var(--washi);color:var(--ink);overflow:auto;overscroll-behavior:contain}#fd::backdrop{background:rgba(35,29,24,.62)}
+html:has(#fd[open]){overflow:hidden}.cl{position:sticky;top:0;z-index:2;display:block;margin-left:auto;min-height:48px;padding:0 22px;font:600 16px var(--min);letter-spacing:.1em;color:#fff;background:var(--ink);border:0;cursor:pointer}
+#when{display:grid;gap:22px}form [hidden]{display:none}#when[hidden]{display:none}.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.agree{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:500}.agree input{width:26px;min-height:26px;height:26px;flex:none;margin:0;accent-color:var(--shu)}
+.note{font-size:15px}#err:not(:empty),#dn:not(:empty){background:var(--momo);padding:14px 16px;margin:0}.hp{position:absolute;left:-9999px;width:1px;height:1px}#f[hidden],#sent[hidden]{display:none!important}#sent{outline:0;padding:0 clamp(24px,7%,48px) 48px}#sent h4{margin:26px 0 8px}#sent dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0}#sent dt{white-space:nowrap}#sent dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.nb{display:inline-block}
+/* 観音様 */
+#kannon{background:var(--momo);position:relative;overflow:hidden;padding-block:0}
+#kannon .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,8vw,120px);align-items:center;padding-block:clamp(84px,9vw,140px)}
+#kannon .tx{padding:0}
+.kz{margin:0;min-width:0}.kz figcaption{position:relative;z-index:2;margin-top:30px;text-align:center;font-size:14px;line-height:1.8;text-wrap:balance}#kannon .pic{position:relative;width:100%;max-width:430px;margin-inline:auto}#kannon .pic::after{content:"";position:absolute;left:12%;right:12%;bottom:-9px;height:20px;border-radius:50%;background:rgba(60,35,15,.38);filter:blur(8px)}#kannon .pic img{z-index:1;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 14px #fff) drop-shadow(0 0 30px #fff) drop-shadow(0 0 46px #fff);position:relative;width:100%}.kiri{width:100%;max-width:440px;margin-inline:auto;mix-blend-mode:multiply}
+
+/* 流れ */
+.steps{list-style:none;margin:0 0 clamp(50px,6vw,80px);padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-top:4px solid var(--shu);padding:30px 24px 28px}
+.steps li::before{content:counter(s,cjk-decimal);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--shu);color:#fff;font-size:28px;font-weight:600;line-height:1;margin:0 auto 20px}
+.calm{font-size:clamp(20px,1.9vw,25px);line-height:2.1;color:var(--cha);letter-spacing:.1em}
+figure{margin:0}.w{width:100%;object-fit:cover}
+
+/* 質問・説明（開くと読める） */
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:14px 4px;font-weight:600;font-size:19px;line-height:1.8;color:var(--cha)}
+summary::-webkit-details-marker{display:none}
+summary .yk{display:block;font-size:16px;line-height:1.7;color:var(--shu)}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--shu);border-width:0 2px 2px 0;rotate:45deg;margin-right:6px;transition:rotate .2s}details[open]>summary::after{rotate:225deg}
+details>div{padding:4px 4px 34px;max-width:46em}
+
+#faq{background:#fff}address{font-style:normal;margin-bottom:26px}
+#koe{text-align:center;background:var(--momo);padding-block:clamp(60px,7vw,100px)}#koe h2{margin-bottom:24px}
+.inu{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;margin:34px 0 0;padding:1px;list-style:none;background:#d9c3ae;outline:1px solid var(--cha);outline-offset:5px}
+.inu li{background:#fff;padding:0 10px 16px;text-align:center}
+.inu b{display:block;font-size:21px;line-height:1.5;color:var(--cha);background:#fbeee3;margin:0 -10px 12px;padding:7px 0}.inu span{display:block;font-size:17px;line-height:2;white-space:nowrap;letter-spacing:.02em}
+.inu .next{color:var(--shu);font-weight:600}
+#nextinu{font-size:clamp(23px,2.6vw,32px);color:var(--shu);font-weight:600;letter-spacing:.1em}
+#links,#privacy{font-size:16px;padding-block:44px}#links h2,#privacy h2{font-size:22px;margin-bottom:12px}
+#links ul{margin:0;padding:0;list-style:none}#links li{padding:5px 0}
+footer{background:var(--ink);color:#f3ece2;padding:72px max(6vw,24px) 80px}footer a{color:inherit}footer b{display:block;font-size:32px;letter-spacing:.16em;margin-bottom:26px}
+footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;text-decoration:none;white-space:nowrap}footer .btn{color:#fff;margin-top:8px}
+dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(243,236,226,.22)}dt{font-weight:600}
+footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
+
+@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
+@media(max-width:900px){
+body{line-height:2;padding-bottom:64px}
+#tab{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:grid;grid-template-columns:1fr 1fr;height:64px}
+#bar a{display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.1em;text-decoration:none;color:#fff;background:var(--shu)}#bar a:first-child{background:#fff;color:var(--shu);border-top:1px solid var(--shu)}
+.first{height:calc(100svh - 100px);min-height:700px}
+.first .ph{width:60%;height:50%;object-position:50% 45%}
+h1{right:calc(60% + 20px);top:28px;font-size:46px}.loc{right:calc(60% + 84px);top:31px;font-size:21px}
+.copy{left:auto;right:24px;top:calc(50% + 26px);font-size:16px;line-height:1.95}
+.first .cta{left:24px;bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
+.first .btn{padding:0 24px}
+nav{left:24px;right:0;bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
+.lead .in{grid-template-columns:minmax(0,1fr);gap:36px}.lead .t{justify-self:end}
+.kinds article{grid-template-columns:minmax(0,1fr);padding:36px 0}
+.news{grid-template-columns:minmax(0,1fr)}
+#fd{width:100%;max-width:none;height:100%;max-height:none;margin:0}#fd .btn{padding:0 16px}.info{padding:0 24px}.info dl{grid-template-columns:minmax(0,1fr);padding:26px 0 0;gap:16px}.info dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr)}.info dt{margin:0;line-height:1.9}#yoyaku .btn{width:100%;max-width:400px;padding:0 8px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
+#kannon .in{grid-template-columns:minmax(0,1fr);gap:36px}#kannon .tx{order:1;padding:0}
+#kannon .kz{order:2}#kannon .pic{max-width:min(78%,370px)}
+.steps{grid-template-columns:minmax(0,1fr);gap:14px}.steps li{border-top:1px solid var(--line);border-left:4px solid var(--shu);padding:18px 18px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}.steps li::before{width:48px;height:48px;font-size:23px;margin:0}
+.inu{grid-template-columns:repeat(3,minmax(0,1fr));margin-inline:6px}.inu li{padding:0 4px 12px}.inu b{margin:0 -4px 8px;font-size:19px}.inu span{font-size:15px;letter-spacing:0}
+}
+@media(max-width:360px){.inu{grid-template-columns:repeat(2,minmax(0,1fr))}h1{right:calc(60% + 14px);font-size:40px}.loc{right:calc(60% + 68px);font-size:19px}.copy{font-size:14px;line-height:1.75}#bar a{font-size:15px;letter-spacing:.04em}#yoyaku .btn{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+#inunohi h2{margin-bottom:clamp(24px,3vw,40px)}#inunohi h2 span{display:inline-block}
+/* 押しやすさ・読みやすさ */
+p,li,dd,details>div,summary,figcaption{text-wrap:pretty}summary{word-break:auto-phrase}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:4px 26px;border:1px solid var(--shu);background:#fff;text-decoration:none;letter-spacing:.1em}.go:hover{background:var(--shu);color:#fff}
+p>a:not([class]),.info dd a,#links a,.fn a{display:inline-block;padding:7px 0}.agree a{display:inline;padding:0}
+.first .cta a:last-child,nav a{padding-block:10px}
+@media(max-width:900px){.kinds .do .go{width:100%;max-width:400px;margin-top:10px}.inu li{padding-inline:2px}.inu b{margin-inline:-2px}#links li{padding:2px 0}.inu span{font-size:14.5px;letter-spacing:-.02em}}
+#koe p{text-wrap:balance}
+/* はじめの画面のメニュー */
+nav{gap:clamp(30px,3.8vw,60px)}nav a{font-size:18px}
+@media(max-width:1200px){nav{right:max(90px,6vw);gap:28px}}
+@media(max-width:900px){nav{left:24px;right:24px;gap:36px}nav a{font-size:17.5px}}
+@media(max-width:560px){nav{gap:0;justify-content:space-between}nav a{font-size:clamp(14px,4.2vw,17.5px);letter-spacing:0}}
+footer rt{font-size:14px;font-weight:500;letter-spacing:.08em;padding-bottom:2px}
+nav{overflow:visible}nav a{position:relative;line-height:1.35;padding:0 0 3px;border-width:0 0 2px}nav a::after{content:"";position:absolute;inset:-12px -8px}
+nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
+/* 見出しの上の小さな線画 */
+.ico{display:block;width:52px;height:52px;margin:0 0 14px;fill:none;stroke:var(--shu);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}#koe .ico{margin-inline:auto}
+@media(max-width:900px){.ico{width:46px;height:46px;margin-bottom:10px}}
