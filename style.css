@@ -40,7 +40,7 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 .lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
 
 /* お参りの種類 */
-.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}
+.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
 .kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
 .kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
 .kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
@@ -99,7 +99,7 @@ footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;te
 dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(243,236,226,.22)}dt{font-weight:600}
 footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
 
-@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
+@media(max-width:1200px){.info dl{column-gap:24px}.info dd{font-size:15px;letter-spacing:0}}@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
 @media(max-width:900px){
 body{line-height:2;padding-bottom:64px}
 #tab{display:none}

@@ -47,7 +47,7 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 .lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
 
 /* お参りの種類 */
-.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}
+.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
 .kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
 .kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
 .kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
@@ -106,7 +106,7 @@ footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;te
 dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(243,236,226,.22)}dt{font-weight:600}
 footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
 
-@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
+@media(max-width:1200px){.info dl{column-gap:24px}.info dd{font-size:15px;letter-spacing:0}}@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
 @media(max-width:900px){
 body{line-height:2;padding-bottom:64px}
 #tab{display:none}
@@ -167,7 +167,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <img class="ph" src="photos/01-hero.jpg" srcset="photos/01-hero-560.webp 560w, photos/01-hero-860.webp 860w, photos/01-hero-1200.webp 1200w, photos/01-hero-1500.webp 1500w" sizes="(max-width:700px) 500px, (max-width:900px) 62vw, (max-width:1100px) 73vw, 55vw" alt="杉の大木のあいだの石段と、その上に建つ子安観音の観音堂" width="1500" height="1125" fetchpriority="high">
 <h1 class="t">子安観音<small>正高寺</small></h1>
 <p class="loc t">福井県越前市</p>
-<p class="copy t">安産と子宝、<br>お子さまに関する御祈願に<br>特にご利益があり、<br>福井県内だけでなく<br>県外からもたくさんの<br>お参りがある観音様です。</p>
+<p class="copy t">安産と子宝・子授け、<br>お子さまに関する御祈願に<br>特にご利益があり、<br>福井県内だけでなく<br>県外からもたくさんの<br>お参りがある観音様です。</p>
 <div class="cta"><a class="btn" href="#yoyaku">ご予約</a><a href="tel:0778272423">0778-27-2423</a></div>
 <nav aria-label="ページの案内"><a href="#kigan">お参り</a><a href="#nagare">流れ</a><a href="#faq">ご質問</a><a href="#access">アクセス</a><a href="#kannon">観音様</a></nav>
 </header>
@@ -177,7 +177,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <div><dt>場所</dt><dd>福井県越前市文室町36-22<br><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">地図を見る</a></dd></div>
 <div><dt>受付時間</dt><dd>9:00〜16:00<br>お盆・年末年始はお休み</dd></div>
 <div><dt>御祈祷</dt><dd>予約制（2日前までに）<br>原則午前中・10分程度</dd></div>
-<div><dt>アクセス</dt><dd>北陸自動車道「武生IC」<span class="nb">から車で約10分</span><br>北陸新幹線「越前たけふ駅」<span class="nb">から車で約10分</span><br>ハピラインふくい「武生駅」<span class="nb">から車で約20分</span><br>駐車場 7台程度</dd></div></dl></section>
+<div><dt>アクセス</dt><dd><span class="li">・北陸自動車道「武生IC」<span class="nb">から車で約10分</span></span><span class="li">・北陸新幹線「越前たけふ駅」<span class="nb">から車で約10分</span></span><span class="li">・ハピラインふくい「武生駅」<span class="nb">から車で約20分</span></span><span class="li">・駐車場 7台程度</span></dd></div></dl></section>
 
 <section id="kigan"><div class="in">
 <h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9c5 5 7 11 7 16s-3 10-7 12c-4-2-7-7-7-12s2-11 7-16z"/><path d="M17.4 21C14 18.500 11 17.500 8.500 17.500c0 9 5.500 17 15.500 19.500"/><path d="M30.600 21c3.400-2.500 6.400-3.500 8.900-3.500 0 9-5.500 17-15.500 19.500"/><path d="M9.600 25.500C7 25.700 5 26.500 3.500 27.600 7.500 34 15 37.700 24 37"/><path d="M38.400 25.500c2.600.2 4.600 1 6.100 2.100C40.500 34 33 37.700 24 37"/></svg>以下の御祈願にて、<span class="nb">ご利益を頂けます。</span></h2>
@@ -222,7 +222,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <ol class="steps">
 <li><span>お電話かフォームで、お申し込み</span></li>
 <li><span>当日、境内中央の石段をのぼった「寺院玄関」で受付（右手奥の洋風玄関ではありません）。予約されたお時間をお守りいただきますよう、よろしくお願いします。</span></li>
-<li><span>住職による御祈願<br>（所要時間は10分程度）</span></li>
+<li><span>観音堂にて<span class="nb">住職が</span><span class="nb">御祈祷いたします。</span><br>（所要時間は10分程度）</span></li>
 <li><span>お守りを、御祈願のうえでお渡しします（お守りだけの販売はしていません）。</span></li></ol>
 <div class="two" style="align-items:center"><figure>
 <!-- 写真4：奉納された人形 -->
