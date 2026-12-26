@@ -142,3 +142,6 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 /* 見出しの上の小さな線画 */
 .ico{display:block;width:52px;height:52px;margin:0 0 14px;fill:none;stroke:var(--shu);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}#koe .ico{margin-inline:auto}
 @media(max-width:900px){.ico{width:46px;height:46px;margin-bottom:10px}}
+.nm{padding:clamp(30px,3.4vw,48px) 8vw 0}.nm .news{margin:0}.nm .news ul{max-width:52em}
+@media(max-width:900px){.nm{padding:30px 24px 0}}
+@media(max-width:560px){nav a{font-size:clamp(14px,3.7vw,17.5px)}nav a::after{inset:-12px -5px}}
