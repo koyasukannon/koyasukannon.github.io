@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日</title>
 <meta name="description" content="福井県越前市の子安観音（正高寺）。安産祈願、子宝・子授け、戌の日、百日参り、お宮参り、お子さまの祈願を受け付けています。石川・富山・滋賀・岐阜など、県外からもお参りがあります。ご予約は希望日の2日前までに、お電話またはフォームで。">
-<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600.woff2) format("woff2")}/* 色はここで変えられます */
+<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-b9624bc3a0.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-0d38709d0d.woff2) format("woff2")}/* 色はここで変えられます */
 :root{color-scheme:light;--ink:#231d18;--cha:#6b411c;--shu:#bd3a11;--shu-deep:#982c0a;--momo:#fbeee3;--line:#6b411c4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
+--edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
 --min:"Shippori Site","Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
@@ -14,14 +15,14 @@ body{margin:0;background:var(--washi);color:var(--ink);font:500 17px/2.1 var(--m
 img{display:block;max-width:100%;height:auto}
 a{color:var(--cha);text-underline-offset:.35em;text-decoration-thickness:1px}a:hover{color:var(--shu)}
 p{margin:0 0 1em}p:last-child{margin-bottom:0}b{font-weight:600}
-h1,h2,h3{margin:0;font-weight:600;color:var(--cha);word-break:auto-phrase;text-wrap:balance}
+h1,h2,h3{margin:0;font-weight:600;color:var(--cha);word-break:keep-all;text-wrap:balance}
 h2{font-size:clamp(28px,3.3vw,42px);line-height:1.6;letter-spacing:.12em;margin-bottom:clamp(40px,6vw,84px)}
 h2 small{display:block;font-size:16px;font-weight:500;letter-spacing:.1em;color:var(--ink);margin-top:.5em}
 h3{font-size:23px;line-height:1.7;letter-spacing:.08em;margin-bottom:.4em}
 :focus-visible{outline:2px solid var(--shu);outline-offset:4px}
 .t{writing-mode:vertical-rl;white-space:nowrap}
 section{padding:clamp(92px,12.5vw,200px) max(7vw,26px)}
-.in{max-width:1200px;margin:auto}
+.in{max-width:1280px;margin:auto}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(48px,8vw,120px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;background:var(--shu);color:#fff;text-decoration:none;font:600 18px var(--min);letter-spacing:.14em;border:0;cursor:pointer}
 .btn:hover{background:var(--shu-deep);color:#fff}
@@ -29,14 +30,14 @@ section{padding:clamp(92px,12.5vw,200px) max(7vw,26px)}
 
 /* はじめの画面 */
 .first{position:relative;height:calc(100svh - 36px);min-height:660px;max-height:980px;padding:0}
-.first .ph{position:absolute;right:0;top:0;width:54%;height:72%;object-fit:cover;object-position:52% 42%}
-h1{position:absolute;right:calc(54% + 3.4vw);top:12%;font-size:clamp(56px,6vw,88px);line-height:1.2;letter-spacing:.16em}
+.first .ph{position:absolute;right:0;top:0;width:var(--pw);height:72%;object-fit:cover;object-position:52% 42%}
+h1{position:absolute;right:calc(var(--pw) + 3.4vw);top:12%;font-size:clamp(56px,6vw,88px);line-height:1.2;letter-spacing:.16em}
 h1 small{font-weight:500;font-size:.4em;letter-spacing:.25em;margin-top:.4em}
-.loc{position:absolute;right:calc(54% + 3.4vw + clamp(56px,6vw,88px)*1.2 + 1vw);top:12.6%;margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu)}
-.copy{position:absolute;left:8vw;top:13%;font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
-.first .cta{position:absolute;left:8vw;bottom:44px;display:flex;align-items:center;gap:28px}
+.loc{position:absolute;right:calc(var(--pw) + 3.4vw + clamp(56px,6vw,88px)*1.2 + 1vw);top:12.6%;margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu)}
+.copy{position:absolute;left:var(--edge);top:13%;font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
+.first .cta{position:absolute;left:var(--edge);bottom:44px;display:flex;align-items:center;gap:28px}
 .first .cta a:last-child{white-space:nowrap}
-nav{position:absolute;right:max(110px,8vw);bottom:46px;display:flex;gap:clamp(18px,2.4vw,38px)}
+nav{position:absolute;right:var(--edge);bottom:46px;display:flex;gap:clamp(18px,2.4vw,38px)}
 nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);padding:8px 0;line-height:1.7;white-space:nowrap}nav a:hover{border-color:var(--shu)}
 
 /* いつも見える「ご予約」 */
@@ -47,7 +48,7 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 .lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
 
 /* お参りの種類 */
-.info{padding:0 8vw}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
+.info{padding:0 var(--edge)}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
 .kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
 .kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
 .kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
@@ -57,13 +58,13 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 /* ご予約 */
 #yoyaku{background:#fff}
 .news{border-block:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;margin-bottom:clamp(56px,7vw,90px)}
-.news ul{margin:0;padding-left:1.2em}.news li{margin-bottom:.3em}
+.news ul{margin:0;padding-left:1em;list-style:"・"}.news li{margin-bottom:.3em}
 .tel{display:block;font-weight:600;font-size:clamp(40px,5.2vw,64px);line-height:1.2;letter-spacing:.03em;color:var(--shu);text-decoration:none;white-space:nowrap;margin:34px 0 10px}
 .rest{border-top:1px solid var(--line);margin-top:34px;padding-top:28px;font-size:16px}
 form{background:var(--washi);padding:clamp(26px,4vw,48px);display:grid;gap:22px}
 form h3{margin:0}
 label{font-weight:600;display:block}label i{font-style:normal;font-size:14px;color:var(--shu);margin-left:.6em}
-input,select,textarea{width:100%;font:500 17px/1.6 "Yu Gothic",Meiryo,sans-serif;color:inherit;background:#fff;border:1px solid #a08e7c;border-radius:0;padding:10px 12px;min-height:54px;margin-top:4px}
+input,select,textarea{width:100%;font:500 17px/1.6 var(--min);letter-spacing:.03em;color:inherit;background:#fff;border:1px solid #a08e7c;border-radius:0;padding:10px 12px;min-height:54px;margin-top:4px}
 #fd{border:0;padding:0;width:min(680px,calc(100% - 40px));max-height:calc(100% - 48px);background:var(--washi);color:var(--ink);overflow:auto;overscroll-behavior:contain}#fd::backdrop{background:rgba(35,29,24,.62)}
 html:has(#fd[open]){overflow:hidden}.cl{position:sticky;top:0;z-index:2;display:block;margin-left:auto;min-height:48px;padding:0 22px;font:600 16px var(--min);letter-spacing:.1em;color:#fff;background:var(--ink);border:0;cursor:pointer}
 #when{display:grid;gap:22px}form [hidden]{display:none}#when[hidden]{display:none}.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
@@ -86,11 +87,11 @@ figure{margin:0}.w{width:100%;object-fit:cover}
 
 /* 質問・説明（開くと読める） */
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:14px 4px;font-weight:600;font-size:19px;line-height:1.8;color:var(--cha)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:14px 0;font-weight:600;font-size:19px;line-height:1.8;color:var(--cha)}
 summary::-webkit-details-marker{display:none}
 summary .yk{display:block;font-size:16px;line-height:1.7;color:var(--shu)}
 summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--shu);border-width:0 2px 2px 0;rotate:45deg;margin-right:6px;transition:rotate .2s}details[open]>summary::after{rotate:225deg}
-details>div{padding:4px 4px 34px;max-width:46em}
+details>div{padding:4px 0 34px;max-width:46em}
 
 #faq{background:#fff}address{font-style:normal;margin-bottom:26px}
 #koe{text-align:center;background:var(--momo);padding-block:clamp(60px,7vw,100px)}#koe h2{margin-bottom:24px}
@@ -101,7 +102,7 @@ details>div{padding:4px 4px 34px;max-width:46em}
 #nextinu{font-size:clamp(23px,2.6vw,32px);color:var(--shu);font-weight:600;letter-spacing:.1em}
 #links,#privacy{font-size:16px;padding-block:44px}#links h2,#privacy h2{font-size:22px;margin-bottom:12px}
 #links ul{margin:0;padding:0;list-style:none}#links li{padding:5px 0}
-footer{background:var(--ink);color:#f3ece2;padding:72px max(6vw,24px) 80px}footer a{color:inherit}footer b{display:block;font-size:32px;letter-spacing:.16em;margin-bottom:26px}
+footer{background:var(--ink);color:#f3ece2;padding:72px max(7vw,26px) 80px}footer a{color:inherit}footer b{display:block;font-size:32px;letter-spacing:.16em;margin-bottom:26px}
 footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;text-decoration:none;white-space:nowrap}footer .btn{color:#fff;margin-top:8px}
 dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(243,236,226,.22)}dt{font-weight:600}
 footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
@@ -115,14 +116,14 @@ body{line-height:2;padding-bottom:64px}
 .first{height:calc(100svh - 100px);min-height:700px}
 .first .ph{width:60%;height:50%;object-position:50% 45%}
 h1{right:calc(60% + 20px);top:28px;font-size:46px}.loc{right:calc(60% + 84px);top:31px;font-size:21px}
-.copy{left:auto;right:24px;top:calc(50% + 26px);font-size:16px;line-height:1.95}
-.first .cta{left:24px;bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
+.copy{left:auto;right:var(--edge);top:calc(50% + 26px);font-size:16px;line-height:1.95}
+.first .cta{bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
 .first .btn{padding:0 24px}
-nav{left:24px;right:0;bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
+nav{left:var(--edge);bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
 .lead .in{grid-template-columns:minmax(0,1fr);gap:36px}.lead .t{justify-self:end}
 .kinds article{grid-template-columns:minmax(0,1fr);padding:36px 0}
 .news{grid-template-columns:minmax(0,1fr)}
-#fd{width:100%;max-width:none;height:100%;max-height:none;margin:0}#fd .btn{padding:0 16px}.info{padding:0 24px}.info dl{grid-template-columns:minmax(0,1fr);padding:26px 0 0;gap:16px}.info dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr)}.info dt{margin:0;line-height:1.9}#yoyaku .btn{width:100%;max-width:400px;padding:0 8px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
+#fd{width:100%;max-width:none;height:100%;max-height:none;margin:0}#fd .btn{padding:0 16px}.info{padding:0 var(--edge)}.info dl{grid-template-columns:minmax(0,1fr);padding:26px 0 0;gap:16px}.info dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr)}.info dt{margin:0;line-height:1.9}#yoyaku .btn{width:100%;max-width:400px;padding:0 8px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
 #kannon .in{grid-template-columns:minmax(0,1fr);gap:36px}#kannon .tx{order:1;padding:0}
 #kannon .kz{order:2}#kannon .pic{max-width:min(78%,370px)}
 .steps{grid-template-columns:minmax(0,1fr);gap:14px}.steps li{border-top:1px solid var(--line);border-left:4px solid var(--shu);padding:18px 18px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}.steps li::before{width:48px;height:48px;font-size:23px;margin:0}
@@ -132,7 +133,10 @@ nav{left:24px;right:0;bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
 #inunohi h2{margin-bottom:clamp(24px,3vw,40px)}#inunohi h2 span{display:inline-block}
 /* 押しやすさ・読みやすさ */
-p,li,dd,details>div,summary,figcaption{text-wrap:pretty}summary{word-break:auto-phrase}
+p,li,dd,details>div,summary,figcaption{text-wrap:pretty}p,li,dd,details>div,summary,figcaption,h2,h3{overflow-wrap:anywhere}
+/* 行の折れ方：見出し・短い文は文節で折る。スマホの長い文は、右端をそろえるため普通に折り、最後のことばだけまとめる */
+summary,figcaption,.calm{word-break:keep-all}.e{display:inline-block}
+@media(min-width:901px){main p,.news li,details>div{word-break:keep-all}}
 .go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:4px 26px;border:1px solid var(--shu);background:#fff;text-decoration:none;letter-spacing:.1em}.go:hover{background:var(--shu);color:#fff}
 p>a:not([class]),.info dd a,#links a,.fn a{display:inline-block;padding:7px 0}.agree a{display:inline;padding:0}
 .first .cta a:last-child,nav a{padding-block:10px}
@@ -140,8 +144,8 @@ p>a:not([class]),.info dd a,#links a,.fn a{display:inline-block;padding:7px 0}.a
 #koe p{text-wrap:balance}
 /* はじめの画面のメニュー */
 nav{gap:clamp(30px,3.8vw,60px)}nav a{font-size:18px}
-@media(max-width:1200px){nav{right:max(90px,6vw);gap:28px}}
-@media(max-width:900px){nav{left:24px;right:24px;gap:36px}nav a{font-size:17.5px}}
+@media(max-width:1200px){nav{gap:28px}}
+@media(max-width:900px){nav{gap:36px}nav a{font-size:17.5px}}
 @media(max-width:560px){nav{gap:0;justify-content:space-between}nav a{font-size:clamp(14px,4.2vw,17.5px);letter-spacing:0}}
 footer rt{font-size:14px;font-weight:500;letter-spacing:.08em;padding-bottom:2px}
 nav{overflow:visible}nav a{position:relative;line-height:1.35;padding:0 0 3px;border-width:0 0 2px}nav a::after{content:"";position:absolute;inset:-12px -8px}
@@ -149,9 +153,19 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 /* 見出しの上の小さな線画 */
 .ico{display:block;width:52px;height:52px;margin:0 0 14px;fill:none;stroke:var(--shu);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}#koe .ico{margin-inline:auto}
 @media(max-width:900px){.ico{width:46px;height:46px;margin-bottom:10px}}
-.nm{padding:clamp(30px,3.4vw,48px) 8vw 0}.nm .news{margin:0}.nm .news ul{max-width:52em}
-@media(max-width:900px){.nm{padding:30px 24px 0}}
+.nm{padding:clamp(30px,3.4vw,48px) var(--edge) 0}.nm .news{margin:0}.nm .news ul{max-width:52em}
+@media(max-width:900px){.nm{padding:30px var(--edge) 0}}
 @media(max-width:560px){nav a{font-size:clamp(14px,3.7vw,17.5px)}nav a::after{inset:-12px -5px}}
+/* 画面の幅ごとの調整 */
+@media(min-width:1500px){:root{--pw:52%}}
+@media(min-width:901px) and (max-width:1200px){:root{--pw:50%}.copy{line-height:2}#yoyaku .btn{padding:0 18px;font-size:16px;letter-spacing:.04em;white-space:nowrap}}
+/* 線画の左端を、見出しの字の左端にそろえる */
+#kigan .ico{translate:-5.2% 0}#yoyaku .ico{translate:-20.8% 0}#kannon .ico{translate:-15.6% 0}#nagare .ico{translate:-8.3% 0}#faq .ico{translate:-22.9% 0}#access .ico{translate:-6.2% 0}#inunohi .ico{translate:-25.0% 0}#midokoro .ico{translate:-20.8% 0}
+@media(min-width:901px) and (max-width:1120px){.info .li .nb{display:block}}
+@media(max-width:340px){.go,footer .btn{padding-inline:10px;letter-spacing:.02em;font-size:16px}nav{left:16px;right:16px}}
+@media(min-width:901px) and (max-width:1200px){.steps{gap:14px}.steps li{padding-inline:15px;letter-spacing:.02em}}
+.dn{justify-self:end}@media(max-width:900px){.dn{justify-self:start}}
+input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input[type=date],input[type=time]{padding-inline:8px}}
 </style>
 <link rel="canonical" href="https://koyasukannon.github.io/">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
@@ -183,93 +197,93 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <div><dt>アクセス</dt><dd><span class="li">・北陸自動車道「武生IC」<span class="nb">から車で約10分</span></span><span class="li">・北陸新幹線「越前たけふ駅」<span class="nb">から車で約15分</span></span><span class="li">・ハピラインふくい「武生駅」<span class="nb">から車で約20分</span></span><span class="li">・駐車場 7台程度</span></dd></div></dl></section>
 
 <!-- 年末年始のご案内（毎年12月1日〜1月4日だけ表示） -->
-<section class="nm" id="nenmatsu"><div class="news"><h3>年末年始のご案内</h3><ul><li>御祈祷は原則お休みをいただき、1月4日<span data-wd="1">（月）</span>からお受けします。お休み期間中にやむなく希望される場合は、希望日の前日までにお電話でご連絡ください。</li>
-<li>除夜の鐘と秘仏の御開帳：12月31日<span data-wd="0">（木）</span>午後11時55分から（御開帳は約1時間）。この時間の御祈祷は、当日の午後9時までにご予約ください。</li></ul></div></section>
+<section class="nm" id="nenmatsu"><div class="news"><h3>年末年始の<wbr>ご案内</h3><ul><li>御祈祷は<wbr>原則お休みを<wbr>いただき、<wbr>1月4日<span data-wd="1"><wbr>（月）</span>から<wbr>お受けします。<wbr>お休み期間中に<wbr>やむなく<wbr>希望される<wbr>場合は、<wbr>希望日の<wbr>前日までに<wbr>お電話で<wbr><span class="e">ご連絡ください。</span></li>
+<li>除夜の<wbr>鐘と<wbr>秘仏の<wbr>御開帳：12月31日<span data-wd="0"><wbr>（木）</span><wbr>午後11時55分から<wbr>（御開帳は約1時間）。<wbr>この<wbr>時間の<wbr>御祈祷は、<wbr>当日の<wbr>午後<wbr>9時までに<wbr><span class="e">ご予約ください。</span></li></ul></div></section>
 
 <section id="kigan"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9c5 5 7 11 7 16s-3 10-7 12c-4-2-7-7-7-12s2-11 7-16z"/><path d="M17.4 21C14 18.500 11 17.500 8.500 17.500c0 9 5.500 17 15.500 19.500"/><path d="M30.600 21c3.400-2.500 6.400-3.500 8.900-3.500 0 9-5.500 17-15.500 19.500"/><path d="M9.600 25.500C7 25.700 5 26.500 3.500 27.600 7.500 34 15 37.700 24 37"/><path d="M38.400 25.500c2.600.2 4.600 1 6.100 2.100C40.500 34 33 37.700 24 37"/></svg>以下の御祈願、<span class="nb">御供養を承ります。</span></h2>
-<p style="max-width:44em">境内の参拝は、いつでも自由にしていただけます。住職による御祈祷を希望する方は、ご予約をお願いします。御祈祷のお時間は10分程度です。なお、お礼は「お志」として、決まった金額などはございません。</p>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9c5 5 7 11 7 16s-3 10-7 12c-4-2-7-7-7-12s2-11 7-16z"/><path d="M17.4 21C14 18.500 11 17.500 8.500 17.500c0 9 5.500 17 15.500 19.500"/><path d="M30.600 21c3.400-2.500 6.400-3.500 8.900-3.500 0 9-5.500 17-15.500 19.500"/><path d="M9.600 25.500C7 25.700 5 26.500 3.500 27.600 7.500 34 15 37.700 24 37"/><path d="M38.400 25.500c2.600.2 4.600 1 6.100 2.100C40.500 34 33 37.700 24 37"/></svg>以下の<wbr>御祈願、<span class="nb"><wbr>御供養を<wbr><span class="e">承ります。</span></span></h2>
+<p style="max-width:44em">境内の<wbr>参拝は、<wbr>いつでも<wbr>自由に<wbr>していただけます。<wbr>住職に<wbr>よる<wbr>御祈祷を<wbr>希望する方は、<wbr>ご予約を<wbr>お願いします。<wbr>御祈祷の<wbr>お時間は<wbr>10分程度です。<wbr>なお、<wbr>お礼は<wbr>「お志」と<wbr>して、<wbr>決まった<wbr>金額などは<wbr><span class="e">ございません。</span></p>
 <div class="kinds">
-<article><h3>安産祈願<span class="nb">（戌の日のお参り）</span></h3><div><p>お母さんとお腹の赤ちゃんが、無事にお産の日を迎えられますように。ご親族など代理の方でも受けられます。戌の日は混み合うことがあります。前もって御祈願を済ませる形でも、ご利益はいただけます。</p><p><a href="#inunohi">戌の日の一覧を見る</a></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="安産祈願（戌の日のお参り）">予約する</a></div></article>
-<article><h3>子宝・子授け祈願</h3><div><p>健やかな赤ちゃんを授かりたい方、お悩みをお持ちの方も、ぜひお参りください。こちらの御祈祷は、ご本人がお越しください。</p></div><div class="do"><a class="go" href="#yoyaku" data-kind="子宝・子授け祈願">予約する</a></div></article>
-<article><h3>百日参り（お礼参り）</h3><div><p>無事に生まれた赤ちゃん、お子さまのこれからの健やかな成長を願うため、ぜひ親子で連れだってお参りください。一般には、生まれて100日頃のお参りです。「お宮参り」もお受けしています。</p></div><div class="do"><a class="go" href="#yoyaku" data-kind="百日参り（お礼参り）・お宮参り">予約する</a></div></article>
-<article><h3>お子さまに関する御祈願</h3><div><p>子安観音は、子どもを守ってくださる観音様です。無病息災・合格祈願・学業成就・必勝祈願・病気平癒・諸願成就・厄払い・除災招福など。お子さまに関する御祈願なら、どんなことでも御祈願ください。</p></div><div class="do"><a class="go" href="#yoyaku" data-kind="お子さまに関する御祈願">予約する</a></div></article>
-<article><h3>水子の御供養</h3><div><p>御供養をされたいと思うお気持ちはとても大切なことです。ゆったりお静かにお参りができるお時間があるときに、ぜひお越しください。こちらのお参りは、ぜひご本人がお越しください。</p></div><div class="do"><a class="go" href="#yoyaku" data-kind="水子の御供養">予約する</a></div></article>
-<article><h3>その他の御祈願</h3><div><p>交通安全・良縁・家内安全などの御祈願も、ぜひご相談ください。</p></div><div class="do"><a class="go" href="#yoyaku" data-kind="その他の御祈願・ご相談">予約する</a></div></article>
+<article><h3>安産祈願<span class="nb"><wbr><span class="e">（戌の日のお参り）</span></span></h3><div><p>お母さんと<wbr>お腹の<wbr>赤ちゃんが、<wbr>無事に<wbr>お産の<wbr>日を<wbr>迎えられますように。<wbr>ご親族など<wbr>代理の<wbr>方でも<wbr>受けられます。<wbr>戌の<wbr>日は<wbr>混み合うことが<wbr>あります。<wbr>前もって<wbr>御祈願を<wbr>済ませる<wbr>形でも、<wbr>ご利益は<wbr><span class="e">いただけます。</span></p><p><a href="#inunohi">戌の<wbr>日の<wbr>一覧を<wbr>見る</a></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="安産祈願（戌の日のお参り）">予約する</a></div></article>
+<article><h3>子宝・子授け祈願</h3><div><p>健やかな<wbr>赤ちゃんを<wbr>授かりたい方、<wbr>お悩みを<wbr>お持ちの<wbr>方も、<wbr>ぜひ<wbr>お参りください。<wbr>こちらの<wbr>御祈祷は、<wbr>ご本人が<wbr><span class="e">お越しください。</span></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="子宝・子授け祈願">予約する</a></div></article>
+<article><h3>百日参り<wbr><span class="e">（お礼参り）</span></h3><div><p>無事に<wbr>生まれた<wbr>赤ちゃん、<wbr>お子さまの<wbr>これからの<wbr>健やかな<wbr>成長を<wbr>願う<wbr>ため、<wbr>ぜひ親子で<wbr>連れだって<wbr>お参りください。<wbr>一般には、<wbr>生まれて<wbr>100日頃の<wbr>お参りです。<wbr>「お宮参り」も<wbr><span class="e">お受けしています。</span></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="百日参り（お礼参り）・お宮参り">予約する</a></div></article>
+<article><h3>お子さまに<wbr><span class="e">関する御祈願</span></h3><div><p>子安観音は、<wbr>子どもを<wbr>守ってくださる<wbr>観音様です。<wbr>無病息災・合格祈願・学業成就・必勝祈願・病気平癒・諸願成就・厄払い・除災招福など。<wbr>お子さまに<wbr>関する<wbr>御祈願なら、<wbr>どんな<wbr>ことでも<wbr><span class="e">御祈願ください。</span></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="お子さまに関する御祈願">予約する</a></div></article>
+<article><h3>水子の<wbr>御供養</h3><div><p>御供養を<wbr>されたいと<wbr>思う<wbr>お気持ちは<wbr>とても<wbr>大切な<wbr>ことです。<wbr>ゆったり<wbr>お静かに<wbr>お参りが<wbr>できる<wbr>お時間が<wbr>ある<wbr>ときに、<wbr>ぜひ<wbr>お越しください。<wbr>こちらの<wbr>お参りは、<wbr>ぜひご本人が<wbr><span class="e">お越しください。</span></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="水子の御供養">予約する</a></div></article>
+<article><h3>その<wbr><span class="e">他の御祈願</span></h3><div><p>交通安全・<wbr>良縁・家内安全などの<wbr>御祈願も、<wbr><span class="e">ぜひご相談ください。</span></p></div><div class="do"><a class="go" href="#yoyaku" data-kind="その他の御祈願・ご相談">予約する</a></div></article>
 </div>
-<p>※諸事情によってご本人がご参拝できない場合など、一度ご相談ください。</p>
+<p>※諸事情に<wbr>よって<wbr>ご本人が<wbr>ご参拝できない<wbr>場合など、<wbr>一度<wbr><span class="e">ご相談ください。</span></p>
 </div></section>
 
 <section id="yoyaku"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M37.500 6.500l4 4L23 29l-4-4z"/><path d="M19 25l4 4c-1 5-5.500 8.500-12 9.500 1-6.500 3.500-11 8-13.500z"/><path d="M15.500 34.500L11 38.500"/><path d="M22 41.500h17"/></svg>御祈願のご予約・お申し込み</h2>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M37.500 6.500l4 4L23 29l-4-4z"/><path d="M19 25l4 4c-1 5-5.500 8.500-12 9.500 1-6.500 3.500-11 8-13.500z"/><path d="M15.500 34.500L11 38.500"/><path d="M22 41.500h17"/></svg>御祈願の<wbr>ご予約・<wbr><span class="e">お申し込み</span></h2>
 <div class="two"><div>
-<h3>ご予約は、希望日の2日前までに</h3>
+<h3>ご予約は、<wbr>希望日の<wbr><span class="e">2日前までに</span></h3>
 <a class="tel" href="tel:0778272423">0778-27-2423</a>
-<p>お電話の受付 8:30〜19:00</p>
+<p>お電話の<wbr><span class="e">受付 8:30〜19:00</span></p>
 <p style="margin-top:30px"><button class="btn" type="button" data-form>フォームでお申し込み・お問い合わせ</button></p></div>
-<div><p>御祈祷の実施は原則午前中としますが、やむをえない場合はご相談くださいませ。いただいたご連絡には、寺から必ずご返信します。</p>
-<div class="rest"><p>当日の受付は原則できません。ただし急なご予約の場合も、一度ご相談ください。</p>
-<p><b style="margin-left:-.5em">【お休み】</b>お盆（8/12〜15）、年末年始（12/28〜1/3）、ほか寺院行事がある日はお休みいたします。</p></div></div></div></div></section>
+<div><p>御祈祷の<wbr>実施は<wbr>原則午前中としますが、<wbr>やむを<wbr>えない<wbr>場合は<wbr>ご相談くださいませ。<wbr>いただいた<wbr>ご連絡には、<wbr>寺から<wbr>必ず<wbr><span class="e">ご返信します。</span></p>
+<div class="rest"><p>当日の<wbr>受付は<wbr>原則できません。<wbr>ただし急な<wbr>ご予約の<wbr>場合も、<wbr>一度<wbr><span class="e">ご相談ください。</span></p>
+<p><b style="margin-left:-.5em">【お休み】</b><wbr>お盆<wbr>（8/12〜15）、<wbr>年末年始<wbr>（12/28〜1/3）、<wbr>ほか<wbr>寺院行事が<wbr>ある<wbr>日は<wbr><span class="e">お休みいたします。</span></p></div></div></div></div></section>
 
 <section id="kannon"><div class="in">
 <figure class="kz"><div class="pic">
 <!-- 写真6：お厨子の中の観音様の切り抜き -->
 <img src="photos/06-kannon-zushi-kirinuki.webp" srcset="photos/06-kannon-zushi-kirinuki-560.webp 560w, photos/06-kannon-zushi-kirinuki-829.webp 829w" sizes="(max-width:900px) 67vw, 430px" alt="透かし彫りの光背を背に、蓮の台座に坐る金色の如意輪観世音菩薩坐像" width="829" height="1426" loading="lazy">
 </div>
-<figcaption><span class="nb">正高寺・子安観音堂に</span><span class="nb">安置されている</span><span class="nb">秘仏の如意輪観音菩薩坐像</span></figcaption></figure>
+<figcaption><span class="nb">正高寺・子安観音堂に</span><span class="nb"><wbr>安置されている</span><span class="nb"><wbr>秘仏の<wbr><span class="e">如意輪観音菩薩坐像</span></span></figcaption></figure>
 <div class="tx"><h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 11.500c1 3.700 10 7 10 14.300a10 10 0 0 1-20 0c0-7.300 9-10.600 10-14.300z"/><path d="M18.500 27a5.600 5.600 0 0 0 4 4.600"/><path d="M24 4.500v2.500"/><path d="M14.500 14.500c-4 3-6 6.700-6 11 0 3 .8 5.300 2.300 7.300M33.500 14.500c4 3 6 6.700 6 11 0 3-.8 5.300-2.300 7.300"/><path d="M12.500 39c3 3.300 20 3.300 23 0M17 43.500h14"/></svg>子安観音とは</h2>
-<p>子安観音・正高寺は越前市東部の山間の文室町にあります。古くから安産、子授け、子どもを守る観音様として知られ、石川・富山・滋賀・岐阜をはじめ、全国各地から参拝の方がお越しになります。</p>
-<p>奥の院の観音堂にお祀りされているのは、南北朝時代につくられた如意輪観世音菩薩坐像（六本の手をもつ観音様。越前市指定文化財）で、普段はお姿を拝めない秘仏です。</p>
-<p>若き日を越前で過ごされた継体天皇の妻で、能『花筐（はながたみ）』の主人公としても知られる「照日の前（てるひのまえ）」が、安産の守り本尊としたと、当寺に伝わります。</p>
-<p>御開帳は年に3度（大晦日、4月18日、7月18日）。この日も御祈願をお受けします。</p></div>
+<p>子安観音・正高寺は<wbr>越前市東部の<wbr>山間の<wbr>文室町に<wbr>あります。<wbr>古くから<wbr>安産、<wbr>子授け、<wbr>子どもを<wbr>守る<wbr>観音様と<wbr>して<wbr>知られ、<wbr>石川・富山・滋賀・岐阜を<wbr>はじめ、<wbr>全国各地から<wbr>参拝の<wbr>方が<wbr>お越しに<wbr><span class="e">なります。</span></p>
+<p>奥の<wbr>院の<wbr>観音堂に<wbr>お祀りされているのは、<wbr>南北朝時代に<wbr>つくられた<wbr>如意輪観世音菩薩坐像<wbr>（六本の手をもつ観音様。越前市指定文化財）で、<wbr>普段は<wbr>お姿を<wbr>拝めない<wbr><span class="e">秘仏です。</span></p>
+<p>若き日を<wbr>越前で<wbr>過ごされた<wbr>継体天皇の<wbr>妻で、<wbr>能『花筐<wbr>（はながたみ）』の<wbr>主人公と<wbr>しても<wbr>知られる<wbr>「照日の前<wbr>（てるひのまえ）」が、<wbr>安産の<wbr>守り本尊としたと、<wbr>当寺に<wbr><span class="e">伝わります。</span></p>
+<p>御開帳は<wbr>年に<wbr>3度<wbr>（大晦日、4月18日、7月18日）。<wbr>この<wbr>日も<wbr>御祈願を<wbr><span class="e">お受けします。</span></p></div>
 </div></section>
 
 <section id="nagare"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v4"/><path d="M24 11c-3 6-10 9.500-19 10.500 1 1.800 2.200 2.800 4 3h30c1.800-.2 3-1.200 4-3C34 20.500 27 17 24 11z"/><path d="M12 24.500V37M36 24.500V37M20 37V29h8v8"/><path d="M8 37h32M5 41.500h38"/></svg>はじめての方へ</h2>
-<h3 style="margin-bottom:28px">御祈祷を希望される方の、当日の流れ</h3>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v4"/><path d="M24 11c-3 6-10 9.500-19 10.500 1 1.800 2.200 2.800 4 3h30c1.800-.2 3-1.200 4-3C34 20.500 27 17 24 11z"/><path d="M12 24.500V37M36 24.500V37M20 37V29h8v8"/><path d="M8 37h32M5 41.500h38"/></svg>はじめての<wbr>方へ</h2>
+<h3 style="margin-bottom:28px"><span class="nb">御祈祷を<wbr>希望される<wbr>方の、</span><span class="nb"><wbr><span class="e">当日の流れ</span></span></h3>
 <ol class="steps">
-<li><span>お電話かフォームで、お申し込み</span></li>
-<li><span>当日、境内中央の石段をのぼった「寺院玄関」で受付（右手奥の洋風玄関ではありません）。予約されたお時間をお守りいただきますよう、よろしくお願いします。</span></li>
-<li><span>観音堂にて<span class="nb">住職が</span><span class="nb">御祈祷いたします。</span><br>（所要時間は10分程度）</span></li>
-<li><span>お守りを、御祈願のうえでお渡しします（お守りだけの販売はしていません）。</span></li></ol>
+<li><span>お電話か<wbr>フォームで、<wbr><span class="e">お申し込み</span></span></li>
+<li><span>当日、<wbr>境内中央の<wbr>石段を<wbr>の<wbr>ぼった<wbr>「寺院玄関」で<wbr>受付<wbr>（右手奥の洋風玄関ではありません）。<wbr>予約された<wbr>お時間を<wbr>お守りいただきますよう、<wbr>よろしく<wbr><span class="e">お願いします。</span></span></li>
+<li><span>観音堂にて<span class="nb"><wbr>住職が</span><span class="nb"><wbr>御祈祷いたします。</span><br><wbr><span class="e">（所要時間は10分程度）</span></span></li>
+<li><span>お守りを、<wbr>御祈願の<wbr>うえで<wbr>お渡しします<wbr>（お守りだけの販売はしていません）。</span></li></ol>
 <div class="two" style="align-items:center"><figure>
 <!-- 写真4：奉納された人形 -->
 <img class="w" style="aspect-ratio:3/2" src="photos/04-ningyo.jpg" srcset="photos/04-ningyo-560.webp 560w, photos/04-ningyo-860.webp 860w, photos/04-ningyo-1200.webp 1200w" sizes="(max-width:900px) 87vw, 40vw" alt="観音堂の中に奉納された、たくさんの人形" width="1200" height="800" loading="lazy">
-<figcaption class="note" style="margin-top:12px">堂内には、願いが叶った方が奉納された、たくさんの人形が納められています。</figcaption></figure>
-<div><h3>持ち物</h3><p>安産祈願・戌の日は腹帯をお持ちください（なくても大丈夫です）。一緒に御祈願いたします。そのほかは、とくに持ち物はありません。</p><h3 style="margin-top:28px">服装</h3><p>普段着でお越しください。階段があるので、歩きやすい靴がおすすめです。</p></div></div>
-<div class="two" style="margin-top:clamp(56px,7vw,90px);align-items:center"><div><p class="calm">お子さまがぐずっても、声を出しても大丈夫です。分からないことは、お気軽になんでもお尋ねください。</p>
-<p class="calm">皆さまのお越しを、心よりお待ちしております。</p><p style="margin-top:34px"><a class="btn" href="#yoyaku">ご予約はこちら</a></p></div>
+<figcaption class="note" style="margin-top:12px">堂内には、<wbr>願いが<wbr>叶った<wbr>方が<wbr>奉納された、<wbr>たくさんの<wbr>人形が<wbr><span class="e">納められています。</span></figcaption></figure>
+<div><h3>持ち物</h3><p>安産祈願・戌の<wbr>日は<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>一緒に<wbr>御祈願いたします。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr><span class="e">ありません。</span></p><h3 style="margin-top:28px">服装</h3><p>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></p></div></div>
+<div class="two" style="margin-top:clamp(56px,7vw,90px);align-items:center"><div><p class="calm">お子さまが<wbr>ぐ<wbr>ずっても、<wbr>声を<wbr>出しても<wbr>大丈夫です。<wbr>分からない<wbr>ことは、<wbr>お気軽に<wbr>なんでも<wbr><span class="e">お尋ねください。</span></p>
+<p class="calm">皆さまの<wbr>お越しを、<wbr>心より<wbr><span class="e">お待ちしております。</span></p><p style="margin-top:34px"><a class="btn" href="#yoyaku">ご予約はこちら</a></p></div>
 <!-- 写真7：観音堂の中 -->
-<img class="w" style="aspect-ratio:4/5;max-width:440px;justify-self:center" src="photos/07-dounai.jpg" srcset="photos/07-dounai-560.webp 560w, photos/07-dounai-860.webp 860w, photos/07-dounai-1200.webp 1200w" sizes="(max-width:500px) 87vw, 440px" alt="ろうそくの灯る観音堂の中。千羽鶴やお花、人形が供えられている" width="1200" height="1500" loading="lazy"></div>
+<img class="w dn" style="aspect-ratio:4/5;max-width:440px" src="photos/07-dounai.jpg" srcset="photos/07-dounai-560.webp 560w, photos/07-dounai-860.webp 860w, photos/07-dounai-1200.webp 1200w" sizes="(max-width:500px) 87vw, 440px" alt="ろうそくの灯る観音堂の中。千羽鶴やお花、人形が供えられている" width="1200" height="1500" loading="lazy"></div>
 </div></section>
 
 <section id="faq"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5.500c4 4.500 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2-6.500 6-11z"/><path d="M24 22.500V26"/><path d="M19.500 26h9v11.500h-9z"/><path d="M12 37.500h24M15.500 37.500c1 3.200 3 4.500 5 4.500h7c2 0 4-1.300 5-4.500"/></svg>よくあるご質問</h2>
-<details><summary>お布施（お志）はいくらですか？</summary><div>決まった価格はなく、「お志」です。のし袋などでお包みいただく場合が多いですが、簡単な封筒などでも十分です。</div></details>
-<details><summary>持ち物・服装は？</summary><div>安産祈願・戌の日は、腹帯をお持ちください（なくても大丈夫です）。腹帯は、こども用品店・マタニティ用品店（西松屋、アカチャンホンポ等）、百貨店、ネット通販などで買えます。そのほかは、とくに持ち物はありません。服装は普段着でお越しください。階段があるので、歩きやすい靴がおすすめです。</div></details>
-<details><summary>安産祈願は、戌の日でないといけませんか？</summary><div>決まりごとではなく、体調とご家族の都合のよい日で大丈夫です。一般には、妊娠5か月頃に行う方が多いとされます。戌の日は12日ごとにめぐってくる日で、犬はお産が軽いといわれることにあやかり、安産を願う風習があります。</div></details>
-<details><summary>写真や動画を撮ってもよいですか？</summary><div>境内や観音堂内も自由に撮影できます（シャッターも押しますので、住職や寺の者に気軽にお声かけください）。御祈願のお参りの最中の撮影はご遠慮ください。</div></details>
-<details><summary>本人が行く必要がありますか？</summary><div>子宝祈願・水子の御供養は必ずご本人がお越しください。しかし、安産祈願はご親族など代理の方でも受けられます。遠方などでどうしても来寺が難しい場合は、ご相談ください。</div></details>
-<details><summary>子どもがぐずったり騒いだりしないか心配です。</summary><div>お子さまが泣いてもぐずっても、全然大丈夫です。どうぞ安心してお越しください。</div></details>
-<details><summary>子どもに関する祈願はどんなものができますか？</summary><div>合格祈願、学業成就、無病息災、病気平癒、必勝祈願、諸願成就、厄払い、除災招福など、あらゆる御祈願をいたしますので、ご相談ください。</div></details>
-<details><summary>お守りだけ買えますか？</summary><div>お守りだけの販売はしていません。お守りは、御祈願（御祈祷）をして、そのうえでお渡ししています。ご自身でのご参拝は自由です。</div></details>
-<details><summary>御朱印はありますか？</summary><div>事前にご連絡いただければ、原則として書き置きをお渡しします。御志納（300円〜）をいただいております。戌の日も、事前にお申し出いただければ対応します。お正月やお盆、仏事などでご対応できない場合もございます。</div></details>
-<details><summary>観音様の御開帳はいつですか？</summary><div>大晦日（23:55〜約1時間）、春季祭礼（4月18日）、夏季祭礼（7月18日）の年3回のみ、秘仏の如意輪観音坐像を御開帳いたします。この日も御祈願を受け付けます（大晦日は当日21時までにご予約ください）。</div></details>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5.500c4 4.500 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2-6.500 6-11z"/><path d="M24 22.500V26"/><path d="M19.500 26h9v11.500h-9z"/><path d="M12 37.500h24M15.500 37.500c1 3.200 3 4.500 5 4.500h7c2 0 4-1.300 5-4.500"/></svg>よく<wbr><span class="e">あるご質問</span></h2>
+<details><summary>お布施<wbr>（お志）は<wbr>いくらですか？</summary><div>決まった<wbr>価格は<wbr>なく、<wbr>「お志」です。<wbr>のし袋などで<wbr>お包みいただく<wbr>場合が<wbr>多いですが、<wbr>簡単な<wbr>封筒などでも<wbr><span class="e">十分です。</span></div></details>
+<details><summary>持ち物・<wbr>服装は？</summary><div>安産祈願・戌の<wbr>日は、<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>腹帯は、<wbr>こども<wbr>用品店・マタニティ用品店<wbr>（西松屋、アカチャンホンポ等）、<wbr>百貨店、<wbr>ネット通販などで<wbr>買えます。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr>ありません。<wbr>服装は<wbr>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></div></details>
+<details><summary>安産祈願は、<wbr>戌の<wbr>日でないと<wbr>いけませんか？</summary><div>決まりごとではなく、<wbr>体調と<wbr>ご家族の<wbr>都合の<wbr>よい<wbr>日で<wbr>大丈夫です。<wbr>一般には、<wbr>妊娠5か<wbr>月頃に<wbr>行う方が<wbr>多いと<wbr>されます。<wbr>戌の<wbr>日は<wbr>12日ごとにめぐってくる<wbr>日で、<wbr>犬は<wbr>お産が<wbr>軽いと<wbr>いわれる<wbr>ことに<wbr>あやかり、<wbr>安産を<wbr>願う<wbr>風習が<wbr><span class="e">あります。</span></div></details>
+<details><summary>写真や<wbr>動画を<wbr>撮っても<wbr>よいですか？</summary><div>境内や<wbr>観音堂内も<wbr>自由に<wbr>撮影できます<wbr>（シャッターも押しますので、住職や寺の者に気軽にお声かけください）。<wbr>御祈願の<wbr>お参りの<wbr>最中の<wbr>撮影は<wbr><span class="e">ご遠慮ください。</span></div></details>
+<details><summary>本人が<wbr>行く<wbr>必要が<wbr>ありますか？</summary><div>子宝祈願・水子の<wbr>御供養は<wbr>必ず<wbr>ご本人が<wbr>お越しください。<wbr>しかし、<wbr>安産祈願は<wbr>ご親族など<wbr>代理の<wbr>方でも<wbr>受けられます。<wbr>遠方などで<wbr>どうしても<wbr>来寺が<wbr>難しい<wbr>場合は、<wbr><span class="e">ご相談ください。</span></div></details>
+<details><summary>子どもが<wbr>ぐ<wbr>ずったり<wbr>騒いだりしないか<wbr>心配です。</summary><div>お子さまが<wbr>泣いても<wbr>ぐ<wbr>ずっても、<wbr>全然<wbr>大丈夫です。<wbr>どうぞ<wbr><span class="e">安心してお越しください。</span></div></details>
+<details><summary>子どもに<wbr>関する<wbr>祈願は<wbr>どんな<wbr>ものが<wbr>できますか？</summary><div>合格祈願、<wbr>学業成就、<wbr>無病息災、<wbr>病気平癒、<wbr>必勝祈願、<wbr>諸願成就、<wbr>厄払い、<wbr>除災招福など、<wbr>あらゆる<wbr>御祈願を<wbr>いたしますので、<wbr><span class="e">ご相談ください。</span></div></details>
+<details><summary>お守りだけ<wbr>買えますか？</summary><div>お守りだけの<wbr>販売は<wbr>していません。<wbr>お守りは、<wbr>御祈願<wbr>（御祈祷）を<wbr>して、<wbr>そのうえで<wbr>お渡ししています。<wbr>ご自身での<wbr>ご参拝は<wbr><span class="e">自由です。</span></div></details>
+<details><summary>御朱印は<wbr>ありますか？</summary><div>事前に<wbr>ご連絡いただければ、<wbr>原則と<wbr>して<wbr>書き<wbr>置きを<wbr>お渡しします。<wbr>御志納<wbr>（300円〜）を<wbr>いただいて<wbr>おります。<wbr>戌の<wbr>日も、<wbr>事前に<wbr>お申し出いただければ<wbr>対応します。<wbr>お正月や<wbr>お盆、<wbr>仏事などで<wbr>ご対応できない<wbr>場合も<wbr><span class="e">ございます。</span></div></details>
+<details><summary>観音様の<wbr>御開帳は<wbr>いつですか？</summary><div>大晦日<wbr>（23:55〜約1時間）、<wbr>春季祭礼<wbr>（4月18日）、<wbr>夏季祭礼<wbr>（7月18日）の<wbr>年3回のみ、<wbr>秘仏の<wbr>如意輪観音坐像を<wbr>御開帳いたします。<wbr>この<wbr>日も<wbr>御祈願を<wbr>受け付けます<wbr>（大晦日は当日21時までにご予約ください）。</div></details>
 </div></section>
 
 <section id="access"><div class="in">
 <h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 34L17 14l7.500 11.500"/><path d="M20.500 31.500L31 19l13 15"/><path d="M13.500 19.500l3.500 2.500 3-3"/><path d="M8 40c6-3 10 2 16 0s10-3 16 0"/></svg>アクセス・駐車場</h2>
 <div class="two"><div><h3>子安観音 正高寺</h3><address>〒915-0036<br>福井県越前市文室町36-22</address>
-<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">Googleマップで見る</a></p>
+<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">Googleマップで<wbr>見る</a></p>
 <!-- 写真8：境内と石碑 -->
 <img class="w" style="aspect-ratio:3/2;margin-top:32px" src="photos/08-keidai.jpg" srcset="photos/08-keidai-560.webp 560w, photos/08-keidai-860.webp 860w, photos/08-keidai-1200.webp 1200w, photos/08-keidai-1260.webp 1260w" sizes="(max-width:900px) 87vw, 40vw" alt="桜の咲く境内と、子安観世音菩薩と刻まれた石碑" width="1260" height="840" loading="lazy"></div>
-<div><h3>車で</h3><p>北陸自動車道の武生ICから約10分。駐車場は7台程度。</p><h3 style="margin-top:28px">電車で</h3><p>北陸新幹線「越前たけふ駅」から車で約15分。ハピラインふくい「武生駅」からは車で約20分。</p>
-<h3 style="margin-top:28px">お願い</h3><p>観音堂への石段は、雨の日は滑りやすいので、お足元にご注意ください。山あいのお寺のため、サルやシカなどがいる場合があります。近づかず、刺激しないようにお願いします。バリアフリーには未対応です。申し訳ありません。</p></div>
+<div><h3>車で</h3><p>北陸<wbr>自動車道の<wbr>武生ICから<wbr>約10分。<wbr>駐車場は<wbr><span class="e">7台程度。</span></p><h3 style="margin-top:28px">電車で</h3><p>北陸新幹線<wbr>「越前たけふ駅」から<wbr>車で<wbr>約15分。<wbr>ハピラインふくい<wbr>「武生駅」からは<wbr>車で<wbr><span class="e">約20分。</span></p>
+<h3 style="margin-top:28px">お願い</h3><p>観音堂への<wbr>石段は、<wbr>雨の<wbr>日は<wbr>滑りやすいので、<wbr>お足元に<wbr>ご注意ください。<wbr>山あいの<wbr>お寺の<wbr>ため、<wbr>サルや<wbr>シカなどが<wbr>いる<wbr>場合が<wbr>あります。<wbr>近づかず、<wbr>刺激しないように<wbr>お願いします。<wbr>バリアフリーには<wbr>未対応です。<wbr><span class="e">申し訳ありません。</span></p></div>
 </div>
 </div></section>
 
 <section id="inunohi" style="background:#fff"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16.500h12l5 5.500v19.500a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V22z"/><path d="M19.500 25.500h9v13h-9z"/><path d="M24 29v6"/><path d="M24 16.500c-2.500-1-7.500-1.500-7.500-4.500 0-2.800 5-2.300 7.500 1.500 2.500-3.800 7.500-4.300 7.500-1.500 0 3-5 3.500-7.500 4.500z"/><path d="M24 13.500c-2.200-3-2.700-8.500 0-8.500s2.200 5.500 0 8.500"/><path d="M23 16.800L20.500 21.500M25 16.800l2.500 4.700"/></svg><span>2027年</span><span>（令和9年）</span><span>の戌の日</span></h2>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16.500h12l5 5.500v19.500a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V22z"/><path d="M19.500 25.500h9v13h-9z"/><path d="M24 29v6"/><path d="M24 16.500c-2.500-1-7.500-1.500-7.500-4.500 0-2.800 5-2.300 7.500 1.500 2.500-3.800 7.500-4.300 7.500-1.500 0 3-5 3.500-7.500 4.500z"/><path d="M24 13.500c-2.200-3-2.700-8.500 0-8.500s2.200 5.500 0 8.500"/><path d="M23 16.800L20.500 21.500M25 16.800l2.500 4.700"/></svg><span>2027年</span><span><wbr>（令和9年）</span><span>の<wbr>戌の<wbr>日</span></h2>
 <p id="nextinu"></p>
 <!-- 2027年の一覧。最後の戌の日を過ぎると、下のスクリプトが翌年の一覧に自動で替えます -->
 <ul class="inu" data-year="2027">
@@ -289,37 +303,37 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 </div></section>
 
 <section id="midokoro"><div class="in"><div class="two"><div>
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4.500c1.200 1.600 2 2.600 2 3.700a2 2 0 0 1-4 0c0-1.100.8-2.100 2-3.700z"/><path d="M24 10.200c-3 3-7.500 4.800-13 5.600.7 1.600 1.700 2.300 3 2.400h20c1.300-.1 2.300-.8 3-2.400-5.500-.8-10-2.600-13-5.600z"/><path d="M16.500 18.200h15v8.300h-15z"/><path d="M21.500 26.500v-3a2.500 2.500 0 0 1 5 0v3"/><path d="M13.500 26.500h21l-2 3.500h-17z"/><path d="M20.500 30v8.500M27.500 30v8.500M16 38.500h16M12.500 42.500h23"/></svg>境内と、近くの見どころ</h2>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4.500c1.200 1.600 2 2.600 2 3.700a2 2 0 0 1-4 0c0-1.100.8-2.100 2-3.700z"/><path d="M24 10.200c-3 3-7.500 4.800-13 5.600.7 1.600 1.700 2.300 3 2.400h20c1.300-.1 2.300-.8 3-2.400-5.500-.8-10-2.600-13-5.600z"/><path d="M16.500 18.200h15v8.300h-15z"/><path d="M21.500 26.500v-3a2.500 2.500 0 0 1 5 0v3"/><path d="M13.500 26.500h21l-2 3.500h-17z"/><path d="M20.500 30v8.500M27.500 30v8.500M16 38.500h16M12.500 42.500h23"/></svg>境内と、<wbr><span class="e">近くの見どころ</span></h2>
 <!-- 写真10：よだれ石 -->
-<figure style="margin:32px 0 0"><img class="w" style="aspect-ratio:3/2" src="photos/10-yodareishi.jpg" srcset="photos/10-yodareishi-560.webp 560w, photos/10-yodareishi-860.webp 860w, photos/10-yodareishi-1200.webp 1200w" sizes="(max-width:900px) 87vw, 40vw" alt="境内のよだれ石。苔むした石組みと庭の緑" width="1200" height="800" loading="lazy"><figcaption style="margin-top:10px;font-size:14px;line-height:1.7">正高寺境内にある「牛のよだれ石」</figcaption></figure>
+<figure style="margin:32px 0 0"><img class="w" style="aspect-ratio:3/2" src="photos/10-yodareishi.jpg" srcset="photos/10-yodareishi-560.webp 560w, photos/10-yodareishi-860.webp 860w, photos/10-yodareishi-1200.webp 1200w" sizes="(max-width:900px) 87vw, 40vw" alt="境内のよだれ石。苔むした石組みと庭の緑" width="1200" height="800" loading="lazy"><figcaption style="margin-top:10px;font-size:14px;line-height:1.7">正高寺境内に<wbr>ある<wbr>「牛の<wbr><span class="e">よだれ石」</span></figcaption></figure>
 </div><div>
-<details><summary>正高寺本堂</summary><div>浄土宗の寺院で、慶長11年（1606）の開山と伝わります。御本尊は阿弥陀如来坐像です。本堂は、明治43年（1910）の建立です。</div></details>
-<details open><summary><span>よだれ石<span class="yk">『まんが日本昔ばなし』ゆかりの石</span></span></summary><div><p>テレビアニメ『まんが日本昔ばなし』で放送された「円海長者と牛どん」（1986年放送）。その牛にゆかりがあると伝わる石が、当寺の「よだれ石」です。</p><p>昔、この地の円海長者が、食べては寝てばかりの大きな牛を飼っていました。京の都で三十三間堂を建てるとき、重い棟木を引き上げられずに困っていたところ、この牛がみごとに大役を果たします。帰ってきた牛は、よだれで石に感謝の文字を書き残したと伝わります。</p></div></details>
-<details><summary>五皇神社</summary><div><p>継体天皇が、都で即位される前、味真野にお住まいのころに開いた学問所が始まりと伝わる神社です。応神天皇から、継体天皇の父・彦主人王（ひこうしのおおきみ）までの五代をお祀りしています。</p><p>毎年4月18日は「ほうき祭り」。神様はきれい好きといわれ、石段や境内をほうきで掃き清めてからお参りします。楼門は越前市指定文化財です。</p></div></details>
-<details><summary>文室町</summary><div>越前市で一番広い町（約11.20km²）。名は、継体天皇が学問所を設けたという言い伝えに由来します。室町時代から昭和にかけて、文室金山で採掘が行われ、1955年に休山しました。</div></details>
+<details><summary>正高寺本堂</summary><div>浄土宗の<wbr>寺院で、<wbr>慶長11年<wbr>（1606）の<wbr>開山と<wbr>伝わります。<wbr>御本尊は<wbr>阿弥陀如来坐像です。<wbr>本堂は、<wbr>明治43年<wbr>（1910）の<wbr><span class="e">建立です。</span></div></details>
+<details open><summary><span>よだれ石<span class="yk">『まんが<wbr>日本昔ばなし』ゆかりの<wbr>石</span></span></summary><div><p>テレビアニメ『まんが<wbr>日本昔ばなし』で<wbr>放送された<wbr>「円海長者と<wbr>牛どん」<wbr>（1986年放送）。<wbr>その<wbr>牛に<wbr>ゆかりが<wbr>あると<wbr>伝わる<wbr>石が、<wbr>当寺の<wbr><span class="e">「よだれ石」です。</span></p><p>昔、<wbr>この<wbr>地の<wbr>円海長者が、<wbr>食べては<wbr>寝てばかりの<wbr>大きな<wbr>牛を<wbr>飼っていました。<wbr>京の<wbr>都で<wbr>三十三間堂を<wbr>建てる<wbr>とき、<wbr>重い<wbr>棟木を<wbr>引き上げられずに<wbr>困っていた<wbr>ところ、<wbr>この<wbr>牛が<wbr>みごとに<wbr>大役を<wbr>果たします。<wbr>帰ってきた<wbr>牛は、<wbr>よだれで<wbr>石に<wbr>感謝の<wbr>文字を<wbr>書き残したと<wbr><span class="e">伝わります。</span></p></div></details>
+<details><summary>五皇神社</summary><div><p>継体天皇が、<wbr>都で<wbr>即位される<wbr>前、<wbr>味真野に<wbr>お住まいの<wbr>ころに<wbr>開いた<wbr>学問所が<wbr>始まりと<wbr>伝わる<wbr>神社です。<wbr>応神天皇から、<wbr>継体天皇の<wbr>父・彦主人王<wbr>（ひこうしのおおきみ）までの<wbr>五代を<wbr><span class="e">お祀りしています。</span></p><p>毎年<wbr>4月18日は<wbr>「ほうき祭り」。<wbr>神様は<wbr>きれい<wbr>好きと<wbr>いわれ、<wbr>石段や<wbr>境内を<wbr>ほうきで<wbr>掃き清めてから<wbr>お参りします。<wbr>楼門は<wbr><span class="e">越前市指定文化財です。</span></p></div></details>
+<details><summary>文室町</summary><div>越前市で<wbr>一番<wbr>広い<wbr>町<wbr>（約11.20km²）。<wbr>名は、<wbr>継体天皇が<wbr>学問所を<wbr>設けたと<wbr>いう<wbr>言い<wbr>伝えに<wbr>由来します。<wbr>室町時代から<wbr>昭和に<wbr>かけて、<wbr>文室金山で<wbr>採掘が<wbr>行われ、<wbr>1955年に<wbr><span class="e">休山しました。</span></div></details>
 </div></div>
 </div></section>
 
-<section id="koe"><div class="in"><h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 11a14 14 0 0 1 14 14c0 7.700-6.300 13.500-14 13.500S10 32.700 10 25a14 14 0 0 1 14-14z"/><path d="M10.200 24h27.600M10.600 27.500h26.800"/><circle cx="24" cy="32" r="2"/><path d="M24 34v4.500"/><path d="M21 11.200V9a3 3 0 0 1 6 0v2.200"/></svg>参拝された方の声</h2>
-<p>Googleマップに寄せられた口コミは、こちらからご覧いただけます。</p>
-<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">口コミを見る</a></p></div></section>
+<section id="koe"><div class="in"><h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 11a14 14 0 0 1 14 14c0 7.700-6.300 13.500-14 13.500S10 32.700 10 25a14 14 0 0 1 14-14z"/><path d="M10.200 24h27.600M10.600 27.500h26.800"/><circle cx="24" cy="32" r="2"/><path d="M24 34v4.500"/><path d="M21 11.200V9a3 3 0 0 1 6 0v2.200"/></svg>参拝された<wbr>方の<wbr>声</h2>
+<p>Googleマップに<wbr>寄せられた<wbr>口コミは、<wbr>こちらから<wbr><span class="e">ご覧いただけます。</span></p>
+<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">口コミを<wbr>見る</a></p></div></section>
 
-<section id="links"><div class="in"><h2>関連サイト</h2><ul>
-<li><a href="https://www.fuku-e.com/spot/detail_1029.html" target="_blank" rel="noopener noreferrer">福井県公式観光サイト「ふくいドットコム」の子安観音の紹介</a></li>
-<li><a href="https://info.pref.fukui.lg.jp/furusato/anzan/" target="_blank" rel="noopener noreferrer">福井県「福井しあわせの巡遊コース」安産祈願コース</a></li>
-<li><a href="https://hotokami.jp/area/fukui/Hkztm/Hkztmtm/Dsgmy/157045/" target="_blank" rel="noopener noreferrer">ホトカミ「正高寺 子安観音」の御朱印・アクセス情報</a></li>
+<section id="links"><div class="in"><h2>関連<wbr>サイト</h2><ul>
+<li><a href="https://www.fuku-e.com/spot/detail_1029.html" target="_blank" rel="noopener noreferrer">福井県公式観光サイト<wbr>「ふくい<wbr>ドットコム」の<wbr>子安観音の<wbr>紹介</a></li>
+<li><a href="https://info.pref.fukui.lg.jp/furusato/anzan/" target="_blank" rel="noopener noreferrer">福井県<wbr>「福井しあわせの<wbr>巡遊コース」<wbr>安産祈願コース</a></li>
+<li><a href="https://hotokami.jp/area/fukui/Hkztm/Hkztmtm/Dsgmy/157045/" target="_blank" rel="noopener noreferrer">ホトカミ<wbr>「正高寺 子安観音」の<wbr>御朱印・アクセス情報</a></li>
 </ul></div></section>
 
 <section id="privacy"><div class="in"><h2>プライバシーポリシー</h2>
-<details><summary>個人情報の取り扱いを読む</summary><div>
-<p>子安観音 正高寺（以下「当寺」）は、お申し込み・ご相談でお預かりする個人情報を、次のとおり大切に取り扱います。</p>
-<p><b>1. お預かりする情報</b>：お名前、ふりがな、電話番号、メールアドレス、お参りの種類、希望日と時間、人数・お受けになる方、ご相談内容。</p>
-<p><b>2. 使いみち</b>：お申し込み・ご相談へのご返信、日程の調整、ご連絡のためだけに使います。</p>
-<p><b>3. 第三者への提供</b>：法令に基づく場合を除き、ご本人の同意なく、第三者に提供しません。</p>
-<p><b>4. 管理</b>：お預かりした情報は、当寺が適切に管理します。不要になったものは、削除します。</p>
-<p><b>5. フォームのサービス</b>：お申し込みフォームには、外部のサービス（GoogleのGmail、スプレッドシートなど）を使います。入力いただいた内容は、そのサービス上に保存されます。</p>
-<p><b>6. アクセス解析</b>：サイトの見られ方を知るために、Googleアナリティクスを使っています。Cookieを使いますが、個人を特定するものではありません。ブラウザの設定で無効にできます。くわしくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Googleによるデータの使い方</a>をご覧ください。</p>
-<p><b>7. 開示・訂正・削除のご希望</b>：ご自身の情報について、開示・訂正・削除をご希望の方は、下記へご連絡ください。</p>
+<details><summary>個人情報の<wbr>取り扱いを<wbr>読む</summary><div>
+<p>子安観音 正高寺<wbr>（以下「当寺」）は、<wbr>お申し込み・ご相談で<wbr>お預かりする<wbr>個人情報を、<wbr>次の<wbr>とおり大切に<wbr><span class="e">取り扱います。</span></p>
+<p><b>1. お預かりする<wbr>情報</b>：お名前、<wbr>ふりが<wbr>な、<wbr>電話番号、<wbr>メールアドレス、<wbr>お参りの<wbr>種類、<wbr>希望日と<wbr>時間、<wbr>人数・<wbr>お受けに<wbr>なる方、<wbr><span class="e">ご相談内容。</span></p>
+<p><b>2. <wbr>使いみち</b>：お申し込み・ご相談への<wbr>ご返信、<wbr>日程の<wbr>調整、<wbr>ご連絡の<wbr>ためだけに<wbr><span class="e">使います。</span></p>
+<p><b>3. 第三者への<wbr>提供</b>：法令に<wbr>基づく<wbr>場合を<wbr>除き、<wbr>ご本人の<wbr>同意なく、<wbr>第三者に<wbr><span class="e">提供しません。</span></p>
+<p><b>4. 管理</b>：<wbr>お預かりした<wbr>情報は、<wbr>当寺が<wbr>適切に<wbr>管理します。<wbr>不要に<wbr>なった<wbr>ものは、<wbr><span class="e">削除します。</span></p>
+<p><b>5. フォームの<wbr>サービス</b>：<wbr>お申し込みフォームには、<wbr>外部の<wbr>サービス<wbr>（GoogleのGmail、スプレッドシートなど）を<wbr>使います。<wbr>入力いただいた<wbr>内容は、<wbr>その<wbr>サービス上に<wbr><span class="e">保存されます。</span></p>
+<p><b>6. アクセス解析</b>：サイトの<wbr>見られ方を<wbr>知る<wbr>ために、<wbr>Googleアナリティクスを<wbr>使っています。<wbr>Cookieを<wbr>使いますが、<wbr>個人を<wbr>特定する<wbr>ものではありません。<wbr>ブラウザの<wbr>設定で<wbr>無効に<wbr>できます。<wbr>くわしくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer"><wbr>Googleに<wbr>よる<wbr>データの<wbr>使い方</a>を<wbr>ご覧ください。</p>
+<p><b>7. 開示・訂正・削除の<wbr>ご希望</b>：ご自身の<wbr>情報に<wbr>ついて、<wbr>開示・訂正・削除を<wbr>ご希望の<wbr>方は、<wbr>下記へ<wbr><span class="e">ご連絡ください。</span></p>
 <p><b>8. お問い合わせ先</b>：子安観音 正高寺<br>〒915-0036 <span class="nb">福井県越前市文室町36-22</span><br>電話 0778-27-2423</p>
 </div></details></div></section>
 </main>
