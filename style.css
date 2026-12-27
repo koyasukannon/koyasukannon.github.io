@@ -205,3 +205,8 @@ footer dl{font-size:16px;line-height:1.85}
 #nagare h3:has(+.steps){margin-bottom:26px}
 #meguri ul{column-gap:clamp(48px,8vw,120px)}footer .two{column-gap:clamp(48px,8vw,120px)}
 }
+/* はじめの画面の「次の戌の日」（PCにも）と、案内の「電話予約」 */
+@media(min-width:901px){.first .ni{display:block;padding:0;font-size:15px;line-height:1.5;letter-spacing:.08em;text-decoration:none;color:var(--shu-ji);font-weight:600;white-space:nowrap}.ni b{display:block;width:max-content;font-size:24px;line-height:1.4;letter-spacing:.03em;border-bottom:1px solid}.ni small{font-size:15px;letter-spacing:0}
+.info .dy{grid-column:3;display:flex;align-items:baseline;gap:1.2em;margin-top:6px}.info .dy dt{margin:0}.info .dy dd{font-size:19px;line-height:1.5}}
+@media(max-width:900px){.info .dy{align-items:baseline}.info .dy dd{font-size:19px;line-height:1.5}.info .dy a{padding:0 0 1px}}
+@media(min-width:901px){.first .ni{font-size:16px}.ni b{font-size:29px}.ni small{font-size:17px}}
