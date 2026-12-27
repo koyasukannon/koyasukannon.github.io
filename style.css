@@ -41,7 +41,7 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 .lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
 
 /* お参りの種類 */
-.info{padding:0 var(--edge)}.info dl{margin:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
+.info{padding:0 var(--edge)}.info dl{margin:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
 .kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
 .kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
 .kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
@@ -169,3 +169,6 @@ input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input
 #tab{border-radius:var(--maru) 0 0 var(--maru)}
 #faq,#kannon,#yoyaku,#koe{clip-path:inset(0 var(--yoko) round var(--maru))}:root{--yoko:28px}@media(max-width:900px){:root{--yoko:10px}}
 @media(min-width:361px) and (max-width:389px){.copy{line-height:1.72}.first .btn{padding-inline:6px;letter-spacing:.02em}}@media(max-width:340px){.copy{line-height:1.6}.first .btn{padding-inline:3px;letter-spacing:-.02em}.first .cta a:last-child{font-size:15px;letter-spacing:0}}
+.ot{margin-top:38px}.ot img{aspect-ratio:3/2;display:block}.ot figcaption{margin-top:12px;font-size:14px;line-height:1.8;text-wrap:pretty;word-break:keep-all}#kannon .pic img.kiri{filter:none;mix-blend-mode:multiply;max-width:none}#kannon .pic:has(.kiri)::after{display:none}.first .ph{object-position:50% 8%}@media(min-width:901px){:root{--pw:45%}.first .ph{right:64px;width:calc(var(--pw) - 64px)}}@media(min-width:1500px){:root{--pw:40%}}@media(max-width:900px){.first .ph{object-position:50% 20%}}
+h2 rt{font-size:.36em;font-weight:500;letter-spacing:0;padding:0 .4em 3px 0;ruby-align:center}h2 .ma rt{ruby-align:space-between;padding-inline:.45em .85em}
+#kannon .ico{margin-bottom:24px}@media(max-width:900px){#kannon .ico{margin-bottom:18px}}
