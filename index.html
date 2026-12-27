@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日</title>
 <meta name="description" content="福井県越前市の子安観音（正高寺）。安産祈願、子宝・子授け、戌の日、百日参り、お宮参り、お子さまの祈願を受け付けています。石川・富山・滋賀・岐阜など、県外からもお参りがあります。ご予約は希望日の2日前までに、お電話またはフォームで。">
-<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-619b19a929.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-c84e3695c8.woff2) format("woff2")}/* 色はここで変えられます */
+<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-369cfe5f15.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-242c2a858a.woff2) format("woff2")}/* 色はここで変えられます */
 :root{color-scheme:light;--ink:#231d18;--cha:#6b411c;--shu:#ae4f38;--shu-deep:#8b3b27;--momo:#fbeee3;--line:#6b411c4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
 --edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
 --min:"Shippori Site","Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
@@ -41,7 +41,7 @@ nav{position:absolute;right:var(--edge);bottom:46px;display:flex;gap:clamp(18px,
 nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);padding:8px 0;line-height:1.7;white-space:nowrap}nav a:hover{border-color:var(--shu)}
 
 /* いつも見える「ご予約」 */
-#tab{position:fixed;right:0;top:50%;translate:0 -50%;z-index:8;width:64px;height:216px;padding:0;letter-spacing:.24em}
+#tab{position:fixed;right:0;top:50%;translate:0 -50%;z-index:8;width:64px;height:292px;padding:0;letter-spacing:.16em}
 #bar{display:none}
 
 .lead .in{display:grid;grid-template-columns:auto minmax(0,34em);justify-content:center;gap:clamp(40px,9vw,120px)}
@@ -56,7 +56,9 @@ nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);p
 .kinds .do span{color:var(--ink)}
 
 /* ご予約 */
-#yoyaku{background:#fff}
+/* 予約の欄：朱の線1本の枠 */
+.waku{background:#fff;border:2px solid var(--shu);padding:clamp(52px,6vw,88px) clamp(28px,5.5vw,84px)}
+#yoyaku{background:var(--momo);scroll-margin-top:calc(-1*clamp(92px,12.5vw,200px) + 40px)}#yoyaku h2{margin-bottom:clamp(32px,4vw,56px)}
 .news{border-block:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;margin-bottom:clamp(56px,7vw,90px)}
 .news ul{margin:0;padding-left:1em;list-style:"・"}.news li{margin-bottom:.3em}
 .tel{display:block;font-weight:600;font-size:clamp(40px,5.2vw,64px);line-height:1.2;letter-spacing:.03em;color:var(--shu);text-decoration:none;white-space:nowrap;margin:34px 0 10px}
@@ -111,14 +113,14 @@ footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
 @media(max-width:900px){
 body{line-height:2;padding-bottom:64px}
 #tab{display:none}
-#bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:grid;grid-template-columns:1fr 1fr;height:64px}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:grid;grid-template-columns:2fr 3fr;height:64px}
 #bar a{display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.1em;text-decoration:none;color:#fff;background:var(--shu)}#bar a:first-child{background:#fff;color:var(--shu);border-top:1px solid var(--shu)}
 .first{height:calc(100svh - 100px);min-height:700px}
 .first .ph{width:60%;height:50%;object-position:50% 45%}
 h1{right:calc(60% + 20px);top:28px;font-size:46px}.loc{right:calc(60% + 84px);top:31px;font-size:21px}
 .copy{left:auto;right:var(--edge);top:calc(50% + 26px);font-size:16px;line-height:1.95}
 .first .cta{bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
-.first .btn{padding:0 24px}
+.first .btn{padding:8px 12px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center;display:block}.first .btn .nb{display:block}
 nav{left:var(--edge);bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
 .lead .in{grid-template-columns:minmax(0,1fr);gap:36px}.lead .t{justify-self:end}
 .kinds article{grid-template-columns:minmax(0,1fr);padding:36px 0}
@@ -126,10 +128,11 @@ nav{left:var(--edge);bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;f
 #fd{width:100%;max-width:none;height:100%;max-height:none;margin:0}#fd .btn{padding:0 16px}.info{padding:0 var(--edge)}.info dl{grid-template-columns:minmax(0,1fr);padding:26px 0 0;gap:16px}.info dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr)}.info dt{margin:0;line-height:1.9}#yoyaku .btn{width:100%;max-width:400px;padding:0 8px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
 #kannon .in{grid-template-columns:minmax(0,1fr);gap:36px}
 #kannon .pic{max-width:min(78%,370px)}
+#yoyaku{padding-inline:max(3.6vw,12px)}.waku{padding:44px max(5.4vw,18px) 48px}.tel{font-size:clamp(33px,10.2vw,52px);letter-spacing:.01em}#yoyaku h2{font-size:clamp(23px,7vw,34px);letter-spacing:.08em}
 .steps{grid-template-columns:minmax(0,1fr);gap:14px}.steps li{border-top:1px solid var(--line);border-left:4px solid var(--shu);padding:18px 18px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}.steps li::before{width:48px;height:48px;font-size:23px;margin:0}
 .inu{grid-template-columns:repeat(3,minmax(0,1fr));margin-inline:6px}.inu li{padding:0 4px 12px}.inu b{margin:0 -4px 8px;font-size:19px}.inu span{font-size:15px;letter-spacing:0}
 }
-@media(max-width:360px){.inu{grid-template-columns:repeat(2,minmax(0,1fr))}h1{right:calc(60% + 14px);font-size:40px}.loc{right:calc(60% + 68px);font-size:19px}.copy{font-size:14px;line-height:1.75}#bar a{font-size:15px;letter-spacing:.04em}#yoyaku .btn{font-size:14px}}
+@media(max-width:360px){.inu{grid-template-columns:repeat(2,minmax(0,1fr))}h1{right:calc(60% + 14px);font-size:40px}.loc{right:calc(60% + 68px);font-size:19px}.copy{font-size:14px;line-height:1.75}#bar a{font-size:15px;letter-spacing:.04em}.first .btn{font-size:14px;padding:8px 6px;letter-spacing:0}#yoyaku .btn{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
 #inunohi h2{margin-bottom:clamp(24px,3vw,40px)}#inunohi h2 span{display:inline-block}
 /* 押しやすさ・読みやすさ */
@@ -159,6 +162,10 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 /* 画面の幅ごとの調整 */
 @media(min-width:1500px){:root{--pw:52%}}
 @media(min-width:901px) and (max-width:1200px){:root{--pw:50%}.copy{line-height:2}#yoyaku .btn{padding:0 18px;font-size:16px;letter-spacing:.04em;white-space:nowrap}}
+@media(min-width:901px) and (max-width:1240px){.first .cta{gap:18px;bottom:36px}.first .btn{display:block;padding:8px 18px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center}.first .btn .nb{display:block}}
+@media(min-width:901px) and (max-width:1400px){#yoyaku .btn{padding:0 20px;font-size:16px;letter-spacing:.05em;white-space:nowrap}}@media(min-width:901px) and (max-width:980px){nav{gap:20px}}
+/* 同じ和紙の背景が続くところは、間を詰める */
+#access{padding-bottom:clamp(40px,5vw,80px)}#midokoro{padding-top:clamp(40px,5vw,80px)}
 /* 線画の左端を、見出しの字の左端にそろえる */
 #kigan .ico{translate:-5.2% 0}#yoyaku .ico{translate:-20.8% 0}#kannon .ico{translate:-15.6% 0}#nagare .ico{translate:-8.3% 0}#faq .ico{translate:-22.9% 0}#access .ico{translate:-6.2% 0}#inunohi .ico{translate:-25.0% 0}#midokoro .ico{translate:-20.8% 0}#meguri .ico{width:32px;height:32px;translate:-9.4% 0;margin-bottom:0}
 @media(min-width:901px) and (max-width:1120px){.info .li .nb{display:block}}
@@ -185,7 +192,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <h1 class="t">子安観音<small>正高寺</small></h1>
 <p class="loc t">福井県越前市</p>
 <p class="copy t">安産と子宝・子授け、<br>お子さまに関する御祈願に<br>特にご利益があり、<br>福井県内だけでなく<br>県外からもたくさんの<br>お参りがある観音様です。</p>
-<div class="cta"><a class="btn" href="#yoyaku">ご予約</a><a href="tel:0778272423">0778-27-2423</a></div>
+<div class="cta"><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a><a href="tel:0778272423">0778-27-2423</a></div>
 <nav aria-label="ページの案内"><a href="#kigan">お参り</a><a href="#inunohi">戌の日</a><a href="#nagare">流れ</a><a href="#faq">ご質問</a><a href="#access">アクセス</a><a href="#kannon">観音様</a></nav>
 </header>
 
@@ -227,17 +234,6 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <p>御開帳は<wbr>年に<wbr>3度<wbr>（大晦日、4月18日、7月18日）。<wbr>この<wbr>日も<wbr>御祈願を<wbr><span class="e">お受けします。</span></p></div>
 </div></section>
 
-<section id="yoyaku"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M37.500 6.500l4 4L23 29l-4-4z"/><path d="M19 25l4 4c-1 5-5.500 8.500-12 9.500 1-6.500 3.500-11 8-13.500z"/><path d="M15.500 34.500L11 38.500"/><path d="M22 41.500h17"/></svg>御祈願・御供養の<span class="nb"><wbr>ご予約・<wbr><span class="e">お申し込み</span></span></h2>
-<div class="two"><div>
-<h3>ご予約は、<wbr>希望日の<wbr><span class="e">2日前までに</span></h3>
-<a class="tel" href="tel:0778272423">0778-27-2423</a>
-<p>お電話の<wbr><span class="e">受付 8:30〜19:00</span></p>
-<p style="margin-top:30px"><button class="btn" type="button" data-form>フォームでお申し込み・お問い合わせ</button></p></div>
-<div><p>御祈願・御供養は<wbr>原則午前中としますが、<wbr>やむを<wbr>えない<wbr>場合は<wbr>ご相談くださいませ。<wbr>メールにていただいた<wbr>ご連絡には、<wbr>寺から<wbr>必ず<wbr>ご返信します。<wbr>その<wbr>確認の<wbr>ご返信を<wbr>もって、<wbr>予約の<wbr>完了と<wbr><span class="e">いたします。</span></p>
-<div class="rest"><p>当日の<wbr>受付は<wbr>原則できません。<wbr>ただし、<wbr>やむなく<wbr>急な<wbr>ご予約の<wbr>場合も、<wbr>一度<wbr><span class="e">ご相談ください。</span></p>
-<p><b style="margin-left:-.5em">【お休み】</b><wbr>お盆<wbr>（8/12〜15）、<wbr>年末年始<wbr>（12/28〜1/3）、<wbr>ほか<wbr>寺院行事が<wbr>ある<wbr>日は<wbr><span class="e">お休みいたします。</span></p></div></div></div></div></section>
-
 <section id="nagare"><div class="in">
 <h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v4"/><path d="M24 11c-3 6-10 9.500-19 10.500 1 1.800 2.200 2.800 4 3h30c1.800-.2 3-1.200 4-3C34 20.500 27 17 24 11z"/><path d="M12 24.500V37M36 24.500V37M20 37V29h8v8"/><path d="M8 37h32M5 41.500h38"/></svg>はじめての<wbr>方へ</h2>
 <h3 style="margin-bottom:28px"><span class="nb">御祈祷を<wbr>希望される<wbr>方の、</span><span class="nb"><wbr><span class="e">当日の流れ</span></span></h3>
@@ -252,7 +248,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <figcaption class="note" style="margin-top:12px">堂内には、<wbr>願いが<wbr>叶った<wbr>方が<wbr>奉納された、<wbr>たくさんの<wbr>人形が<wbr><span class="e">納められています。</span></figcaption></figure>
 <div><h3>持ち物</h3><p>安産祈願・戌の<wbr>日は<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>一緒に<wbr>御祈願いたします。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr><span class="e">ありません。</span></p><h3 style="margin-top:28px">服装</h3><p>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></p></div></div>
 <div class="two" style="margin-top:clamp(56px,7vw,90px);align-items:center"><div><p class="calm">お子さまが<wbr>ぐ<wbr>ずっても、<wbr>声を<wbr>出しても<wbr>大丈夫です。<wbr>分からない<wbr>ことは、<wbr>お気軽に<wbr>なんでも<wbr><span class="e">お尋ねください。</span></p>
-<p class="calm">皆さまの<wbr>お越しを、<wbr>心より<wbr><span class="e">お待ちしております。</span></p><p style="margin-top:34px"><a class="btn" href="#yoyaku">ご予約はこちら</a></p></div>
+<p class="calm">皆さまの<wbr>お越しを、<wbr>心より<wbr><span class="e">お待ちしております。</span></p><p style="margin-top:34px"><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a></p></div>
 <!-- 写真7：観音堂の中 -->
 <img class="w dn" style="aspect-ratio:4/5;max-width:440px" src="photos/07-dounai.jpg" srcset="photos/07-dounai-560.webp 560w, photos/07-dounai-860.webp 860w, photos/07-dounai-1200.webp 1200w" sizes="(max-width:500px) 87vw, 440px" alt="ろうそくの灯る観音堂の中。千羽鶴やお花、人形が供えられている" width="1200" height="1500" loading="lazy"></div>
 </div></section>
@@ -271,18 +267,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <details><summary>観音様の<wbr>御開帳は<wbr>いつですか？</summary><div>大晦日<wbr>（23:55〜約1時間）、<wbr>春季祭礼<wbr>（4月18日）、<wbr>夏季祭礼<wbr>（7月18日）の<wbr>年3回のみ、<wbr>秘仏の<wbr>如意輪観音坐像を<wbr>御開帳いたします。<wbr>この<wbr>日も<wbr>御祈願を<wbr>受け付けます<wbr>（大晦日は当日21時までにご予約ください）。</div></details>
 </div></section>
 
-<section id="access"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 34L17 14l7.500 11.500"/><path d="M20.500 31.500L31 19l13 15"/><path d="M13.500 19.500l3.500 2.500 3-3"/><path d="M8 40c6-3 10 2 16 0s10-3 16 0"/></svg>アクセス・駐車場</h2>
-<div class="two"><div><h3>子安観音 正高寺</h3><address>〒915-0036<br>福井県越前市文室町36-22</address>
-<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">Googleマップで<wbr>見る</a></p>
-<!-- 写真8：境内と石碑 -->
-<img class="w" style="aspect-ratio:3/2;margin-top:32px" src="photos/08-keidai.jpg" srcset="photos/08-keidai-560.webp 560w, photos/08-keidai-860.webp 860w, photos/08-keidai-1200.webp 1200w, photos/08-keidai-1260.webp 1260w" sizes="(max-width:900px) 87vw, 40vw" alt="桜の咲く境内と、子安観世音菩薩と刻まれた石碑" width="1260" height="840" loading="lazy"></div>
-<div><h3>車で</h3><p>北陸<wbr>自動車道の<wbr>武生ICから<wbr>約10分。<wbr>駐車場は<wbr><span class="e">7台程度。</span></p><h3 style="margin-top:28px">電車で</h3><p>北陸新幹線<wbr>「越前たけふ駅」から<wbr>車で<wbr>約15分。<wbr>ハピラインふくい<wbr>「武生駅」からは<wbr>車で<wbr><span class="e">約20分。</span></p>
-<h3 style="margin-top:28px">お願い</h3><p>観音堂への<wbr>石段は、<wbr>雨の<wbr>日は<wbr>滑りやすいので、<wbr>お足元に<wbr>ご注意ください。<wbr>山あいの<wbr>お寺の<wbr>ため、<wbr>サルや<wbr>シカなどが<wbr>いる<wbr>場合が<wbr>あります。<wbr>近づかず、<wbr>刺激しないように<wbr>お願いします。<wbr>小さな<wbr>観音堂内には、<wbr>十分な<wbr>冷暖房器具が<wbr>ありませんので、<wbr>ご自身での<wbr>対応を<wbr>お願いいたします。<wbr>バリアフリーには<wbr>未対応です。<wbr><span class="e">申し訳ありません。</span></p></div>
-</div>
-</div></section>
-
-<section id="inunohi" style="background:#fff"><div class="in">
+<section id="inunohi"><div class="in">
 <h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16.500h12l5 5.500v19.500a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V22z"/><path d="M19.500 25.500h9v13h-9z"/><path d="M24 29v6"/><path d="M24 16.500c-2.500-1-7.500-1.500-7.500-4.500 0-2.800 5-2.300 7.500 1.500 2.500-3.800 7.500-4.300 7.500-1.500 0 3-5 3.500-7.500 4.500z"/><path d="M24 13.500c-2.200-3-2.700-8.500 0-8.500s2.200 5.500 0 8.500"/><path d="M23 16.800L20.500 21.500M25 16.800l2.500 4.700"/></svg><span>2027年</span><span><wbr>（令和9年）</span><span>の<wbr>戌の<wbr>日</span></h2>
 <p id="nextinu"></p>
 <!-- 2027年の一覧。最後の戌の日を過ぎると、下のスクリプトが翌年の一覧に自動で替えます -->
@@ -300,6 +285,28 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <li><b>11月</b><span>3日（水・祝）</span><span>15日（月）</span><span>27日（土）</span></li>
 <li><b>12月</b><span>9日（木）</span><span>21日（火）</span></li></ul>
 <p style="margin-top:36px"><a class="go" href="#yoyaku" data-kind="安産祈願（戌の日のお参り）">戌の日の御祈願を予約する</a></p>
+</div></section>
+
+<section id="yoyaku"><div class="in waku">
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M37.500 6.500l4 4L23 29l-4-4z"/><path d="M19 25l4 4c-1 5-5.500 8.500-12 9.500 1-6.500 3.500-11 8-13.500z"/><path d="M15.500 34.500L11 38.500"/><path d="M22 41.500h17"/></svg>御祈願・御供養の<span class="nb"><wbr>ご予約・<wbr><span class="e">お申し込み</span></span></h2>
+<div class="two"><div>
+<h3>ご予約は、<wbr>希望日の<wbr><span class="e">2日前までに</span></h3>
+<a class="tel" href="tel:0778272423">0778-27-2423</a>
+<p>お電話の<wbr><span class="e">受付 8:30〜19:00</span></p>
+<p style="margin-top:30px"><button class="btn" type="button" data-form>フォームでお申し込み・お問い合わせ</button></p></div>
+<div><p>御祈願・御供養は<wbr>原則午前中としますが、<wbr>やむを<wbr>えない<wbr>場合は<wbr>ご相談くださいませ。<wbr>メールにていただいた<wbr>ご連絡には、<wbr>寺から<wbr>必ず<wbr>ご返信します。<wbr>その<wbr>確認の<wbr>ご返信を<wbr>もって、<wbr>予約の<wbr>完了と<wbr><span class="e">いたします。</span></p>
+<div class="rest"><p>当日の<wbr>受付は<wbr>原則できません。<wbr>ただし、<wbr>やむなく<wbr>急な<wbr>ご予約の<wbr>場合も、<wbr>一度<wbr><span class="e">ご相談ください。</span></p>
+<p><b style="margin-left:-.5em">【お休み】</b><wbr>お盆<wbr>（8/12〜15）、<wbr>年末年始<span class="nb"><wbr>（12/28〜1/3）、</span><wbr>ほか<wbr>寺院行事が<wbr>ある<wbr>日は<wbr><span class="e">お休みいたします。</span></p></div></div></div></div></section>
+
+<section id="access"><div class="in">
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 34L17 14l7.500 11.500"/><path d="M20.500 31.500L31 19l13 15"/><path d="M13.500 19.500l3.500 2.500 3-3"/><path d="M8 40c6-3 10 2 16 0s10-3 16 0"/></svg>アクセス・駐車場</h2>
+<div class="two"><div><h3>子安観音 正高寺</h3><address>〒915-0036<br>福井県越前市文室町36-22</address>
+<p><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">Googleマップで<wbr>見る</a></p>
+<!-- 写真8：境内と石碑 -->
+<img class="w" style="aspect-ratio:3/2;margin-top:32px" src="photos/08-keidai.jpg" srcset="photos/08-keidai-560.webp 560w, photos/08-keidai-860.webp 860w, photos/08-keidai-1200.webp 1200w, photos/08-keidai-1260.webp 1260w" sizes="(max-width:900px) 87vw, 40vw" alt="桜の咲く境内と、子安観世音菩薩と刻まれた石碑" width="1260" height="840" loading="lazy"></div>
+<div><h3>車で</h3><p>北陸<wbr>自動車道の<wbr>武生ICから<wbr>約10分。<wbr>駐車場は<wbr><span class="e">7台程度。</span></p><h3 style="margin-top:28px">電車で</h3><p>北陸新幹線<wbr>「越前たけふ駅」から<wbr>車で<wbr>約15分。<wbr>ハピラインふくい<wbr>「武生駅」からは<wbr>車で<wbr><span class="e">約20分。</span></p>
+<h3 style="margin-top:28px">お願い</h3><p>観音堂への<wbr>石段は、<wbr>雨の<wbr>日は<wbr>滑りやすいので、<wbr>お足元に<wbr>ご注意ください。<wbr>山あいの<wbr>お寺の<wbr>ため、<wbr>サルや<wbr>シカなどが<wbr>いる<wbr>場合が<wbr>あります。<wbr>近づかず、<wbr>刺激しないように<wbr>お願いします。<wbr>小さな<wbr>観音堂内には、<wbr>十分な<wbr>冷暖房器具が<wbr>ありませんので、<wbr>ご自身での<wbr>対応を<wbr>お願いいたします。<wbr>バリアフリーには<wbr>未対応です。<wbr><span class="e">申し訳ありません。</span></p></div>
+</div>
 </div></section>
 
 <section id="midokoro"><div class="in"><div class="two"><div>
@@ -372,7 +379,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <div class="two"><div>
 <p>〒915-0036 <span class="nb">福井県越前市文室町36-22</span><br><a href="https://maps.app.goo.gl/jssNCvfKkfzP9nHi8" target="_blank" rel="noopener noreferrer">Googleマップ</a></p>
 <p><a class="ft" href="tel:0778272423">0778-27-2423</a><br>お電話の受付 8:30〜19:00</p>
-<p><a class="btn" href="#yoyaku">ご予約・お問い合わせ</a></p></div>
+<p><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a></p></div>
 <dl><dt>開堂時間</dt><dd>9:00〜16:00<br>上記は観音堂が<span class="nb">開いている時間。</span><br>ご自身での参拝は<span class="nb">いつでも可能です。</span></dd>
 <dt>御祈祷</dt><dd>予約制<span class="nb">（希望日の2日前までに）</span><br>原則午前中<span class="nb">（応相談）</span></dd>
 <dt>お休み</dt><dd>お盆（8月12日〜15日）<br>年末年始<span class="nb">（12月28日〜1月3日）</span><br>寺院行事の日</dd>
@@ -380,8 +387,8 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <dt>駐車場</dt><dd>7台程度</dd></dl></div>
 <p class="fn"><a href="#kigan">お参り</a><a href="#nagare">流れ</a><a href="#faq">ご質問</a><a href="#access">アクセス</a><a href="#kannon">観音様</a><a href="#inunohi">戌の日</a><a href="#privacy">個人情報の取り扱い</a></p>
 <p style="margin:28px 0 0;text-align:center;font-size:13px;letter-spacing:.08em"><small style="font-size:inherit">© 文室子安観音 正高寺</small></p></div></footer>
-<a class="btn t" id="tab" href="#yoyaku">ご予約</a>
-<div id="bar"><a href="tel:0778272423">電話で予約</a><a href="#yoyaku" data-form>お問い合わせ・予約</a></div>
+<a class="btn t" id="tab" href="#yoyaku">お問い合わせ・ご予約</a>
+<div id="bar"><a href="tel:0778272423">電話で予約</a><a href="#yoyaku">お問い合わせ・ご予約</a></div>
 <!-- 申し込みフォーム：お問い合わせ・予約のボタンを押すと開く -->
 <dialog id="fd" aria-labelledby="ft"><button class="cl" type="button">とじる</button>
 <form id="f">
