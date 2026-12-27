@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日</title>
 <meta name="description" content="福井県越前市の子安観音（正高寺）。安産祈願、子宝・子授け、戌の日、百日参り、お宮参り、お子さまの祈願を受け付けています。石川・富山・滋賀・岐阜など、県外からもお参りがあります。ご予約は希望日の2日前までに、お電話またはフォームで。">
-<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-c68261b46d.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-a68bd6fc36.woff2) format("woff2")}/* 色はここで変えられます */
+<style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-1d3ab1a01d.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-bd2528e423.woff2) format("woff2")}/* 色はここで変えられます */
 :root{color-scheme:light;--ink:#33261c;--cha:#7d4a1e;--shu:#cb4c25;--shu-deep:#a33a1a;--shu-ji:#b8431f;--shu-e:#e0703f;--momo:#fff0dc;--foot:#7c5138;--maru:3px;--dai:clamp(56px,min(6vw,max(78px,13svh - 24px)),88px);--line:#7d4a1e4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
 --edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
 --min:"Shippori Site","Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
@@ -179,13 +179,46 @@ input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input
 .ot{margin-top:38px}.ot img{aspect-ratio:3/2;display:block}.ot figcaption{margin-top:12px;font-size:14px;line-height:1.8;text-wrap:pretty;word-break:keep-all}#kannon .pic img.kiri{filter:none;mix-blend-mode:multiply;max-width:none}#kannon .pic:has(.kiri)::after{display:none}.first .ph{object-position:50% 8%}@media(min-width:901px){:root{--pw:45%}.first .ph{right:64px;width:calc(var(--pw) - 64px)}}@media(min-width:1500px){:root{--pw:40%}}@media(max-width:900px){.first .ph{object-position:50% 20%}}
 h2 rt{font-size:.36em;font-weight:500;letter-spacing:0;padding:0 .4em 3px 0;ruby-align:center}h2 .ma rt{ruby-align:space-between;padding-inline:.45em .85em}
 #kannon .ico{margin-bottom:24px}@media(max-width:900px){#kannon .ico{margin-bottom:18px}}
+
+/* スマホの最初の画面：ボタンは画面の下にあるので、ここには次の戌の日を出す */
+.ni{display:none}@media(max-width:900px){.first .cta .btn{display:none}.first .ni{display:block;padding:0 0 8px;font-size:15px;line-height:1.6;letter-spacing:.06em;text-decoration:none;color:var(--shu-ji);font-weight:600;white-space:nowrap}.ni b{display:block;width:max-content;font-size:23px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid}.ni small{font-size:15px;letter-spacing:0}}@media(max-width:360px){.first .ni{font-size:14px;letter-spacing:.02em}.ni b{font-size:20px}.ni small{font-size:14px}}
+/* スマホの題字：観音様から離し、下の「次の戌の日」と左をそろえる。幅の広い画面では余白の中央 */
+@media(max-width:900px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 32px)}}@media(max-width:360px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 27px)}}@media(min-width:561px) and (max-width:900px){.loc{left:calc(20% - 43px)}h1{left:calc(20% - 5px)}}
+
+/* 余白の見直し：色の面の中の余白を上下左右でそろえる、写真の幅を列にそろえる */
+.dounai{aspect-ratio:4/5}@media(min-width:561px){.dounai{aspect-ratio:1/1;object-position:50% 60%}}
+#yoyaku{--ypad:calc(var(--edge) - var(--yoko));padding-block:var(--ypad);scroll-margin-top:calc(40px - var(--ypad))}@media(max-width:900px){#yoyaku{--ypad:12px;padding-inline:calc(var(--yoko) + var(--ypad))}}@media(max-width:360px){#yoyaku{--ypad:6px}.waku{padding-inline:14px}}
+#faq{padding-block:clamp(84px,9vw,140px)}
+#links{padding-top:clamp(72px,7vw,100px)}
+@media(max-width:560px){.inugo .go{width:100%}}
+@media(min-width:901px){.inu{margin-inline:6px}}
+
+/* スマホの仕上げ：流れは番号を線でつなぐ、大きいボタンは全幅、種類ごとの予約は控えめに */
+@media(max-width:900px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 0 34px;gap:18px;align-items:start}.steps li:last-child{padding-bottom:0}
+.steps li::before{position:relative;z-index:1}.steps li:not(:last-child)::after{content:"";position:absolute;left:23.5px;top:48px;bottom:0;width:1px;background:var(--shu)}
+.steps li>*{padding-top:6px}
+#links a{word-break:keep-all}#meguri .ico{margin-bottom:8px}
+footer dl{font-size:16px;line-height:1.85}
+}
+@media(max-width:560px){#nagare .btn,footer .btn{width:100%}.kinds .do{align-items:flex-start}.kinds .do .go{width:auto;min-width:176px}}
+@media(max-width:560px){#nagare .btn,footer .btn{padding:0 8px;white-space:nowrap}#inunohi h2{letter-spacing:.05em}}@media(max-width:340px){#nagare .btn,footer .btn{font-size:17px;letter-spacing:.06em}}
+@media(max-width:900px){footer dd,#koe p{word-break:keep-all}}
+@media(max-width:560px){#inunohi h2{text-wrap:wrap}}@media(max-width:340px){footer dl{font-size:15px;letter-spacing:0}}
+/* PC：流れはスマホと同じ「番号を線でつなぐ」形。二つに分かれる欄は、列の位置をすべて同じにする */
+@media(min-width:901px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 clamp(20px,2.6vw,38px) 0 0}.steps li:last-child{padding-right:0}
+.steps li::before{position:relative;z-index:1;margin:0 0 22px}.steps li:not(:last-child)::after{content:"";position:absolute;left:58px;right:0;top:28.5px;height:1px;background:var(--shu)}
+#nagare h3:has(+.steps){margin-bottom:26px}
+#meguri ul{column-gap:clamp(48px,8vw,120px)}footer .two{column-gap:clamp(48px,8vw,120px)}
+}
 </style>
 <link rel="canonical" href="https://koyasukannon.github.io/">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
 <meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="子安観音 正高寺">
 <meta property="og:title" content="子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日"><meta property="og:description" content="福井県越前市の子安観音（正高寺）。安産祈願、子宝・子授け、戌の日、百日参り、お宮参り、お子さまの祈願を受け付けています。石川・富山・滋賀・岐阜など、県外からもお参りがあります。ご予約は希望日の2日前までに、お電話またはフォームで。">
 <meta property="og:url" content="https://koyasukannon.github.io/"><meta property="og:image" content="https://koyasukannon.github.io/ogp-kannon.jpg"><meta name="twitter:card" content="summary_large_image">
-<!--DATA--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "子安観音 正高寺", "alternateName": ["子安観音", "正高寺"], "url": "https://koyasukannon.github.io/"}, {"@type": "BuddhistTemple", "name": "子安観音 正高寺", "telephone": "+81-778-27-2423", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.871258, "longitude": 136.253987}, "openingHours": "Mo-Su 09:00-16:00", "sameAs": ["https://maps.app.goo.gl/jssNCvfKkfzP9nHi8"], "description": "福井県越前市文室町にあるお寺。古くから安産、子授け、子どもを守る観音様として知られています。安産祈願、子宝・子授け祈願、百日参り、お子さまに関する御祈願、水子の御供養をお受けしています。", "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "駐車場（7台程度）", "value": true}], "url": "https://koyasukannon.github.io/", "image": "https://koyasukannon.github.io/ogp-kannon.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "お布施（お志）はおいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "決まった価格はなく、「お志」です。のし袋などでお包みいただく場合が多いですが、簡単な封筒などでも十分です。"}}, {"@type": "Question", "name": "持ち物・服装は？", "acceptedAnswer": {"@type": "Answer", "text": "安産祈願・戌の日は、腹帯をお持ちください（なくても大丈夫です）。腹帯は、こども用品店・マタニティ用品店（西松屋、アカチャンホンポ等）、百貨店、ネット通販などで買えます。そのほかは、とくに持ち物はありません。服装は普段着でお越しください。階段があるので、歩きやすい靴がおすすめです。"}}, {"@type": "Question", "name": "お守りだけ買うことはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "お守りだけの販売はしていません。お守りは、御祈願（御祈祷）をして、そのうえでお渡ししています。ご自身でのご参拝は自由です。"}}, {"@type": "Question", "name": "安産祈願は、戌の日でないといけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "決まりごとではなく、体調とご家族の都合のよい日で大丈夫です。一般には、妊娠5か月頃に行う方が多いとされます。戌の日は12日ごとにめぐってくる日で、犬はお産が軽いといわれることにあやかり、安産を願う風習があります。"}}, {"@type": "Question", "name": "写真や動画を撮ってもよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "境内や観音堂内も自由に撮影できます（シャッターも押しますので、住職や寺の者に気軽にお声かけください）。御祈願のお参りの最中の撮影はご遠慮ください。"}}, {"@type": "Question", "name": "本人が行く必要がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "子宝祈願・水子の御供養は必ずご本人がお越しください。しかし、安産祈願はご親族など代理の方でも受けられます。遠方などでどうしても来寺が難しい場合は、ご相談ください。"}}, {"@type": "Question", "name": "子どもがぐずったり騒いだりしないか心配です。", "acceptedAnswer": {"@type": "Answer", "text": "お子さまが泣いてもぐずっても、全然大丈夫です。どうぞ安心してお越しください。"}}, {"@type": "Question", "name": "子どもに関する祈願はどんなものができますか？", "acceptedAnswer": {"@type": "Answer", "text": "合格祈願、学業成就、無病息災、病気平癒、必勝祈願、諸願成就、厄払い、除災招福など、あらゆる御祈願をいたしますので、ご相談ください。"}}, {"@type": "Question", "name": "御朱印はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "事前にご連絡いただければ、原則として書き置きをお渡しします。御志納（300円〜）をいただいております。戌の日も、事前にお申し出いただければ対応します。お正月やお盆、仏事などでご対応できない場合もございます。"}}, {"@type": "Question", "name": "観音様の御開帳はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "大晦日（23:55〜約1時間）、春季祭礼（4月18日）、夏季祭礼（7月18日）の年3回のみ、秘仏の如意輪観音坐像を御開帳いたします。この日も御祈願を受け付けます（大晦日は当日21時までにご予約ください）。"}}]}, {"@type": "Event", "name": "子安観音 大晦日の御開帳", "startDate": "2026-12-31T23:55:00+09:00", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "Event", "name": "子安観音 春季祭礼の御開帳", "startDate": "2027-04-18", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "Event", "name": "子安観音 夏季祭礼の御開帳", "startDate": "2027-07-18", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "WebPage", "url": "https://koyasukannon.github.io/", "name": "子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://koyasukannon.github.io/ogp-kannon.jpg", "width": 1200, "height": 630}}]}</script><!--/DATA-->
+<!--DATA--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "子安観音 正高寺", "alternateName": ["子安観音", "正高寺"], "url": "https://koyasukannon.github.io/"}, {"@type": "BuddhistTemple", "name": "子安観音 正高寺", "telephone": "+81-778-27-2423", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.871258, "longitude": 136.253987}, "openingHours": "Mo-Su 09:00-16:00", "sameAs": ["https://maps.app.goo.gl/jssNCvfKkfzP9nHi8"], "description": "福井県越前市文室町にあるお寺。古くから安産、子授け、子どもを守る観音様として知られています。安産祈願、子宝・子授け祈願、百日参り、お子さまに関する御祈願、水子の御供養をお受けしています。", "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "駐車場（7台程度）", "value": true}], "url": "https://koyasukannon.github.io/", "image": "https://koyasukannon.github.io/ogp-kannon.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "お布施（お志）はおいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "決まった価格はなく、「お志」です。のし袋などでお包みいただく場合が多いですが、簡単な封筒などでも十分です。"}}, {"@type": "Question", "name": "持ち物・服装は？", "acceptedAnswer": {"@type": "Answer", "text": "安産祈願・戌の日は、腹帯をお持ちください（なくても大丈夫です）。ガードルなどでも、新品でなくても大丈夫です。腹帯は、こども用品店・マタニティ用品店（西松屋、アカチャンホンポ等）、百貨店、ネット通販などで買えます。そのほかは、とくに持ち物はありません。服装は普段着でお越しください。階段があるので、歩きやすい靴がおすすめです。"}}, {"@type": "Question", "name": "お守りだけ買うことはできますか？", "acceptedAnswer": {"@type": "Answer", "text": "お守りだけの販売はしていません。お守りは、御祈願（御祈祷）をして、そのうえでお渡ししています。ご自身でのご参拝は自由です。"}}, {"@type": "Question", "name": "安産祈願は、戌の日でないといけませんか？", "acceptedAnswer": {"@type": "Answer", "text": "決まりごとではなく、体調とご家族の都合のよい日で大丈夫です。一般には、妊娠5か月頃に行う方が多いとされます。戌の日は12日ごとにめぐってくる日で、犬はお産が軽いといわれることにあやかり、安産を願う風習があります。"}}, {"@type": "Question", "name": "写真や動画を撮ってもよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "境内や観音堂内も自由に撮影できます（シャッターも押しますので、住職や寺の者に気軽にお声かけください）。御祈願のお参りの最中の撮影はご遠慮ください。"}}, {"@type": "Question", "name": "本人が行く必要がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "子宝祈願・水子の御供養は必ずご本人がお越しください。しかし、安産祈願はご親族など代理の方でも受けられます。遠方などでどうしても来寺が難しい場合は、ご相談ください。"}}, {"@type": "Question", "name": "子どもがぐずったり騒いだりしないか心配です。", "acceptedAnswer": {"@type": "Answer", "text": "お子さまが泣いてもぐずっても、全然大丈夫です。どうぞ安心してお越しください。"}}, {"@type": "Question", "name": "子どもに関する祈願はどんなものができますか？", "acceptedAnswer": {"@type": "Answer", "text": "合格祈願、学業成就、無病息災、病気平癒、必勝祈願、諸願成就、厄払い、除災招福など、あらゆる御祈願をいたしますので、ご相談ください。"}}, {"@type": "Question", "name": "御朱印はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "事前にご連絡いただければ、原則として書き置きをお渡しします。御志納（300円〜）をいただいております。戌の日も、事前にお申し出いただければ対応します。お正月やお盆、仏事などでご対応できない場合もございます。"}}, {"@type": "Question", "name": "観音様の御開帳はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "大晦日（23:55〜約1時間）、春季祭礼（4月18日）、夏季祭礼（7月18日）の年3回のみ、秘仏の如意輪観音坐像を御開帳いたします。この日も御祈願を受け付けます（大晦日は当日21時までにご予約ください）。"}}]}, {"@type": "Event", "name": "子安観音 大晦日の御開帳", "startDate": "2026-12-31T23:55:00+09:00", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "Event", "name": "子安観音 春季祭礼の御開帳", "startDate": "2027-04-18", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "Event", "name": "子安観音 夏季祭礼の御開帳", "startDate": "2027-07-18", "location": {"@type": "Place", "name": "子安観音 正高寺", "address": {"@type": "PostalAddress", "postalCode": "915-0036", "addressCountry": "JP", "addressRegion": "福井県", "addressLocality": "越前市", "streetAddress": "文室町36-22"}}}, {"@type": "WebPage", "url": "https://koyasukannon.github.io/", "name": "子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://koyasukannon.github.io/ogp-kannon.jpg", "width": 1200, "height": 630}}]}</script><!--/DATA-->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0DWZ6H2FRE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-0DWZ6H2FRE');
 document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gtag('event','tel_tap')});</script>
@@ -198,7 +231,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <h1 class="t">子安観音<small>正高寺</small></h1>
 <p class="loc t">福井県越前市</p>
 <p class="copy t">安産と子宝・子授け、<br>お子さまに関する御祈願に<br>特にご利益があり、<br>福井県内だけでなく<br>県外からもたくさんの<br>お参りがある観音様です。</p>
-<div class="cta"><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a><a href="tel:0778272423">0778-27-2423</a></div>
+<div class="cta"><a class="ni" href="#inunohi">戌の日の<br>一覧を見る</a><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a><a href="tel:0778272423">0778-27-2423</a></div>
 <nav aria-label="ページの案内"><a href="#kigan">お参り</a><a href="#inunohi">戌の日</a><a href="#nagare">流れ</a><a href="#faq">ご質問</a><a href="#access">アクセス</a><a href="#kannon">観音様</a></nav>
 </header>
 
@@ -251,8 +284,8 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <li><span>観音堂にて<span class="nb"><wbr>住職が</span><span class="nb"><wbr>御祈祷いたします。</span><br><wbr><span class="e">（所要時間は10分程度）</span></span></li>
 <li><span>お守りを、<wbr>御祈願の<wbr>うえで<wbr>お渡しします<wbr>（お守りだけの販売はしていません）。</span></li></ol>
 <div class="two" style="align-items:center"><!-- 写真7：観音堂の中 -->
-<img class="w" style="aspect-ratio:4/5;max-width:440px" src="photos/07-dounai.jpg" srcset="photos/07-dounai-560.webp 560w, photos/07-dounai-860.webp 860w, photos/07-dounai-1200.webp 1200w" sizes="(max-width:500px) 87vw, 440px" alt="ろうそくの灯る観音堂の中。千羽鶴やお花、人形が供えられている" width="1200" height="1500" loading="lazy">
-<div><h3>持ち物</h3><p>安産祈願・戌の<wbr>日は<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>一緒に<wbr>御祈願いたします。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr><span class="e">ありません。</span></p><h3 style="margin-top:28px">服装</h3><p>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></p></div></div>
+<img class="w dounai" src="photos/07-dounai.jpg" srcset="photos/07-dounai-560.webp 560w, photos/07-dounai-860.webp 860w, photos/07-dounai-1200.webp 1200w" sizes="(max-width:500px) 87vw, 440px" alt="ろうそくの灯る観音堂の中。千羽鶴やお花、人形が供えられている" width="1200" height="1500" loading="lazy">
+<div><h3>持ち物</h3><p>安産祈願・戌の<wbr>日は<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>一緒に<wbr>御祈願いたします。<wbr>腹帯は、<wbr>ガードルなどでも、<wbr>新品でなくても<wbr>大丈夫です。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr><span class="e">ありません。</span></p><h3 style="margin-top:28px">服装</h3><p>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></p></div></div>
 <div class="two" style="margin-top:clamp(56px,7vw,90px);align-items:center"><div><p class="calm">お子さまが<wbr>ぐ<wbr>ずっても、<wbr>声を<wbr>出しても<wbr>大丈夫です。<wbr>分からない<wbr>ことは、<wbr>お気軽に<wbr>なんでも<wbr><span class="e">お尋ねください。</span></p>
 <p class="calm">皆さまの<wbr>お越しを、<wbr>心より<wbr><span class="e">お待ちしております。</span></p><p style="margin-top:34px"><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a></p></div>
 <figure>
@@ -264,7 +297,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <section id="faq"><div class="in">
 <h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5.500c4 4.500 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2-6.500 6-11z"/><path d="M24 22.500V26"/><path d="M19.500 26h9v11.500h-9z"/><path d="M12 37.500h24M15.500 37.500c1 3.200 3 4.500 5 4.500h7c2 0 4-1.300 5-4.500"/></svg>よく<wbr><span class="e">あるご質問</span></h2>
 <details><summary>お布施<wbr>（お志）は<wbr>おいくらですか？</summary><div>決まった<wbr>価格は<wbr>なく、<wbr>「お志」です。<wbr>のし袋などで<wbr>お包みいただく<wbr>場合が<wbr>多いですが、<wbr>簡単な<wbr>封筒などでも<wbr><span class="e">十分です。</span></div></details>
-<details><summary>持ち物・<wbr>服装は？</summary><div>安産祈願・戌の<wbr>日は、<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>腹帯は、<wbr>こども<wbr>用品店・マタニティ用品店<wbr>（西松屋、アカチャンホンポ等）、<wbr>百貨店、<wbr>ネット通販などで<wbr>買えます。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr>ありません。<wbr>服装は<wbr>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></div></details>
+<details><summary>持ち物・<wbr>服装は？</summary><div>安産祈願・戌の<wbr>日は、<wbr>腹帯を<wbr>お持ちください<wbr>（なくても大丈夫です）。<wbr>ガードルなどでも、<wbr>新品でなくても<wbr>大丈夫です。<wbr>腹帯は、<wbr>こども<wbr>用品店・マタニティ用品店<wbr>（西松屋、アカチャンホンポ等）、<wbr>百貨店、<wbr>ネット通販などで<wbr>買えます。<wbr>その<wbr>ほかは、とくに<wbr>持ち物は<wbr>ありません。<wbr>服装は<wbr>普段着で<wbr>お越しください。<wbr>階段が<wbr>あるので、<wbr>歩きやすい<wbr>靴が<wbr><span class="e">おすすめです。</span></div></details>
 <details><summary>お守りだけ<wbr>買う<wbr>ことは<wbr>できますか？</summary><div>お守りだけの<wbr>販売は<wbr>していません。<wbr>お守りは、<wbr>御祈願<wbr>（御祈祷）を<wbr>して、<wbr>そのうえで<wbr>お渡ししています。<wbr>ご自身での<wbr>ご参拝は<wbr><span class="e">自由です。</span></div></details>
 <details><summary>安産祈願は、<wbr>戌の<wbr>日でないと<wbr>いけませんか？</summary><div>決まりごとではなく、<wbr>体調と<wbr>ご家族の<wbr>都合の<wbr>よい<wbr>日で<wbr>大丈夫です。<wbr>一般には、<wbr>妊娠5か<wbr>月頃に<wbr>行う方が<wbr>多いと<wbr>されます。<wbr>戌の<wbr>日は<wbr>12日ごとにめぐってくる<wbr>日で、<wbr>犬は<wbr>お産が<wbr>軽いと<wbr>いわれる<wbr>ことに<wbr>あやかり、<wbr>安産を<wbr>願う<wbr>風習が<wbr><span class="e">あります。</span></div></details>
 <details><summary>写真や<wbr>動画を<wbr>撮っても<wbr>よいですか？</summary><div>境内や<wbr>観音堂内も<wbr>自由に<wbr>撮影できます<wbr>（シャッターも押しますので、住職や寺の者に気軽にお声かけください）。<wbr>御祈願の<wbr>お参りの<wbr>最中の<wbr>撮影は<wbr><span class="e">ご遠慮ください。</span></div></details>
@@ -276,7 +309,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 </div></section>
 
 <section id="inunohi"><div class="in">
-<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16.500h12l5 5.500v19.500a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V22z"/><path d="M19.500 25.500h9v13h-9z"/><path d="M24 29v6"/><path d="M24 16.500c-2.500-1-7.500-1.500-7.500-4.500 0-2.800 5-2.300 7.500 1.500 2.500-3.800 7.500-4.300 7.500-1.500 0 3-5 3.500-7.500 4.500z"/><path d="M24 13.500c-2.200-3-2.700-8.500 0-8.500s2.200 5.500 0 8.500"/><path d="M23 16.800L20.500 21.500M25 16.800l2.500 4.700"/></svg><span>2027年</span><span><wbr>（令和9年）</span><span>の<wbr>戌の<wbr>日</span></h2>
+<h2><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 16.500h12l5 5.500v19.500a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V22z"/><path d="M19.500 25.500h9v13h-9z"/><path d="M24 29v6"/><path d="M24 16.500c-2.500-1-7.500-1.500-7.500-4.500 0-2.800 5-2.300 7.500 1.500 2.500-3.800 7.500-4.300 7.500-1.500 0 3-5 3.500-7.500 4.500z"/><path d="M24 13.500c-2.200-3-2.700-8.500 0-8.500s2.200 5.500 0 8.500"/><path d="M23 16.800L20.500 21.500M25 16.800l2.500 4.700"/></svg><span>2027年</span><span><wbr>（令和9年）の</span><span><wbr>戌の<wbr>日</span></h2>
 <p id="nextinu"></p>
 <!-- 2027年の一覧。最後の戌の日を過ぎると、下のスクリプトが翌年の一覧に自動で替えます -->
 <ul class="inu" data-year="2027">
@@ -292,7 +325,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <li><b>10月</b><span>10日（日）</span><span>22日（金）</span></li>
 <li><b>11月</b><span>3日（水・祝）</span><span>15日（月）</span><span>27日（土）</span></li>
 <li><b>12月</b><span>9日（木）</span><span>21日（火）</span></li></ul>
-<p style="margin-top:36px"><a class="go" href="#yoyaku" data-kind="安産祈願（戌の日のお参り）">戌の日の御祈願を予約する</a></p>
+<p class="inugo" style="margin-top:36px"><a class="go" href="#yoyaku" data-kind="安産祈願（戌の日のお参り）">戌の日の御祈願を予約する</a></p>
 </div></section>
 
 <section id="yoyaku"><div class="in waku">
@@ -303,7 +336,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <p>お電話の<wbr><span class="e">受付 8:30〜19:00</span></p>
 <p style="margin-top:30px"><button class="btn" type="button" data-form>フォームでお申し込み・お問い合わせ</button></p></div>
 <div><p>御祈願・御供養は<wbr>原則午前中としますが、<wbr>やむを<wbr>えない<wbr>場合は<wbr>ご相談くださいませ。<wbr>メールにていただいた<wbr>ご連絡には、<wbr>寺から<wbr>必ず<wbr>ご返信します。<wbr>その<wbr>確認の<wbr>ご返信を<wbr>もって、<wbr>予約の<wbr>完了と<wbr><span class="e">いたします。</span></p>
-<div class="rest"><p>当日の<wbr>受付は<wbr>原則できません。<wbr>ただし、<wbr>やむなく<wbr>急な<wbr>ご予約の<wbr>場合も、<wbr>一度<wbr><span class="e">ご相談ください。</span></p>
+<div class="rest"><p>当日の<wbr>受付は<wbr>原則できません。<wbr>ただし、<wbr>やむなく<wbr>急な<wbr>ご予約の<wbr>場合も、<span class="nb"><wbr>一度<wbr><span class="e">ご相談ください。</span></span></p>
 <p><b style="margin-left:-.5em">【お休み】</b><wbr>お盆<wbr>（8/12〜15）、<wbr>年末年始<span class="nb"><wbr>（12/28〜1/3）、</span><wbr>ほか<wbr>寺院行事が<wbr>ある<wbr>日は<wbr><span class="e">お休みいたします。</span></p></div></div></div></div></section>
 
 <section id="access"><div class="in">
@@ -389,7 +422,7 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <p><a class="ft" href="tel:0778272423">0778-27-2423</a><br>お電話の受付 8:30〜19:00</p>
 <p><a class="btn" href="#yoyaku">お問い合わせ・<span class="nb">ご予約</span></a></p></div>
 <dl><dt>開堂時間</dt><dd>9:00〜16:00<br>上記は観音堂が<span class="nb">開いている時間。</span><br>ご自身での参拝は<span class="nb">いつでも可能です。</span></dd>
-<dt>御祈祷</dt><dd>予約制<span class="nb">（希望日の2日前までに）</span><br>原則午前中<span class="nb">（応相談）</span></dd>
+<dt>御祈祷・<span class="nb">御供養</span></dt><dd>予約制<span class="nb">（希望日の2日前までに）</span><br>原則午前中<span class="nb">（応相談）</span></dd>
 <dt>お休み</dt><dd>お盆（8月12日〜15日）<br>年末年始<span class="nb">（12月28日〜1月3日）</span><br>寺院行事の日</dd>
 <dt>アクセス</dt><dd>北陸自動車道「武生IC」から車で約13分<br>北陸新幹線「越前たけふ駅」から車で約13分<br>ハピラインふくい「武生駅」から車で約20分</dd>
 <dt>駐車場</dt><dd>7台程度</dd></dl></div>
@@ -430,10 +463,10 @@ const inu=y=>{const a=[];for(let t=Date.UTC(2027,0,7);;t+=12*864e5){const d=new 
 let yr=+list.dataset.year;const past=()=>{const l=inu(yr).at(-1);return new Date(yr,l.getUTCMonth(),l.getUTCDate())<now};
 if(past()){do yr++;while(past());
  list.innerHTML=Array.from({length:12},(_,m)=>`<li><b>${m+1}月</b>${inu(yr).filter(d=>d.getUTCMonth()===m).map(d=>`<span>${d.getUTCDate()}日（${'日月火水木金土'[d.getUTCDay()]}）</span>`).join('')}</li>`).join('');
- const h=document.querySelectorAll('#inunohi h2 span');h[0].textContent=yr+'年';h[1].remove()}
+ const h=document.querySelectorAll('#inunohi h2 span');h[0].textContent=yr+'年の';h[1].remove()}
 // 次の戌の日
 for(const s of list.querySelectorAll('span')){const m=parseInt(s.parentNode.firstChild.textContent),d=parseInt(s.textContent);
- if(new Date(yr,m-1,d)>=now){s.className='next';document.getElementById('nextinu').innerHTML=`次の戌の日は、<span class="nb">${m}月${s.textContent}です。</span>`;break}}
+ if(new Date(yr,m-1,d)>=now){s.className='next';document.getElementById('nextinu').innerHTML=`次の戌の日は、<span class="nb">${m}月${s.textContent}です。</span>`;document.querySelector('.ni').innerHTML=`次の戌の日<b>${m}月${d}日<small>${s.textContent.match(/（(.)/)[0]}）</small></b>`;break}}
 // 年末年始のご案内：毎年12月1日〜1月4日だけ表示し、曜日はその年に合わせる
 const nm=document.getElementById('nenmatsu'),md=(now.getMonth()+1)*100+now.getDate();
 if(md>=1201||md<=104){const y=now.getFullYear()-(md<=104);

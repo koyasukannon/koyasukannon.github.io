@@ -172,3 +172,36 @@ input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input
 .ot{margin-top:38px}.ot img{aspect-ratio:3/2;display:block}.ot figcaption{margin-top:12px;font-size:14px;line-height:1.8;text-wrap:pretty;word-break:keep-all}#kannon .pic img.kiri{filter:none;mix-blend-mode:multiply;max-width:none}#kannon .pic:has(.kiri)::after{display:none}.first .ph{object-position:50% 8%}@media(min-width:901px){:root{--pw:45%}.first .ph{right:64px;width:calc(var(--pw) - 64px)}}@media(min-width:1500px){:root{--pw:40%}}@media(max-width:900px){.first .ph{object-position:50% 20%}}
 h2 rt{font-size:.36em;font-weight:500;letter-spacing:0;padding:0 .4em 3px 0;ruby-align:center}h2 .ma rt{ruby-align:space-between;padding-inline:.45em .85em}
 #kannon .ico{margin-bottom:24px}@media(max-width:900px){#kannon .ico{margin-bottom:18px}}
+
+/* スマホの最初の画面：ボタンは画面の下にあるので、ここには次の戌の日を出す */
+.ni{display:none}@media(max-width:900px){.first .cta .btn{display:none}.first .ni{display:block;padding:0 0 8px;font-size:15px;line-height:1.6;letter-spacing:.06em;text-decoration:none;color:var(--shu-ji);font-weight:600;white-space:nowrap}.ni b{display:block;width:max-content;font-size:23px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid}.ni small{font-size:15px;letter-spacing:0}}@media(max-width:360px){.first .ni{font-size:14px;letter-spacing:.02em}.ni b{font-size:20px}.ni small{font-size:14px}}
+/* スマホの題字：観音様から離し、下の「次の戌の日」と左をそろえる。幅の広い画面では余白の中央 */
+@media(max-width:900px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 32px)}}@media(max-width:360px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 27px)}}@media(min-width:561px) and (max-width:900px){.loc{left:calc(20% - 43px)}h1{left:calc(20% - 5px)}}
+
+/* 余白の見直し：色の面の中の余白を上下左右でそろえる、写真の幅を列にそろえる */
+.dounai{aspect-ratio:4/5}@media(min-width:561px){.dounai{aspect-ratio:1/1;object-position:50% 60%}}
+#yoyaku{--ypad:calc(var(--edge) - var(--yoko));padding-block:var(--ypad);scroll-margin-top:calc(40px - var(--ypad))}@media(max-width:900px){#yoyaku{--ypad:12px;padding-inline:calc(var(--yoko) + var(--ypad))}}@media(max-width:360px){#yoyaku{--ypad:6px}.waku{padding-inline:14px}}
+#faq{padding-block:clamp(84px,9vw,140px)}
+#links{padding-top:clamp(72px,7vw,100px)}
+@media(max-width:560px){.inugo .go{width:100%}}
+@media(min-width:901px){.inu{margin-inline:6px}}
+
+/* スマホの仕上げ：流れは番号を線でつなぐ、大きいボタンは全幅、種類ごとの予約は控えめに */
+@media(max-width:900px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 0 34px;gap:18px;align-items:start}.steps li:last-child{padding-bottom:0}
+.steps li::before{position:relative;z-index:1}.steps li:not(:last-child)::after{content:"";position:absolute;left:23.5px;top:48px;bottom:0;width:1px;background:var(--shu)}
+.steps li>*{padding-top:6px}
+#links a{word-break:keep-all}#meguri .ico{margin-bottom:8px}
+footer dl{font-size:16px;line-height:1.85}
+}
+@media(max-width:560px){#nagare .btn,footer .btn{width:100%}.kinds .do{align-items:flex-start}.kinds .do .go{width:auto;min-width:176px}}
+@media(max-width:560px){#nagare .btn,footer .btn{padding:0 8px;white-space:nowrap}#inunohi h2{letter-spacing:.05em}}@media(max-width:340px){#nagare .btn,footer .btn{font-size:17px;letter-spacing:.06em}}
+@media(max-width:900px){footer dd,#koe p{word-break:keep-all}}
+@media(max-width:560px){#inunohi h2{text-wrap:wrap}}@media(max-width:340px){footer dl{font-size:15px;letter-spacing:0}}
+/* PC：流れはスマホと同じ「番号を線でつなぐ」形。二つに分かれる欄は、列の位置をすべて同じにする */
+@media(min-width:901px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 clamp(20px,2.6vw,38px) 0 0}.steps li:last-child{padding-right:0}
+.steps li::before{position:relative;z-index:1;margin:0 0 22px}.steps li:not(:last-child)::after{content:"";position:absolute;left:58px;right:0;top:28.5px;height:1px;background:var(--shu)}
+#nagare h3:has(+.steps){margin-bottom:26px}
+#meguri ul{column-gap:clamp(48px,8vw,120px)}footer .two{column-gap:clamp(48px,8vw,120px)}
+}
