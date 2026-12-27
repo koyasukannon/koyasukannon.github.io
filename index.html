@@ -473,12 +473,12 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href^="tel:"]'))gta
 <div><label for="s">お参りの種類・お問い合わせ<i>必須</i></label><select id="s" name="kind" required><option value="">お選びください</option><option>安産祈願（戌の日のお参り）</option><option>子宝・子授け祈願</option><option>百日参り（お礼参り）・お宮参り</option><option>お子さまに関する御祈願</option><option>水子の御供養</option><option>その他の御祈願・御供養・ご相談</option><option>お問い合わせのみ</option></select></div>
 <div id="when">
 <p class="note" style="margin:0">御祈祷・御供養は、原則午前中に実施します。送信だけでは、予約は完了しません。寺からの確認のご返信をもって、完了といたします。</p>
-<div class="dates"><div><label for="d1">第1希望日<i>必須</i></label><input id="d1" name="date1" type="date" required></div><div><label for="h1">時間<i>必須</i></label><input id="h1" name="time1" type="time" required></div></div>
+<div class="dates"><div><label for="d1">第1希望日<i>必須</i></label><input id="d1" name="date1" type="date" required></div><div><label for="h1">時間</label><input id="h1" name="time1" type="time"></div></div>
 <div class="dates"><div><label for="d2">第2希望日</label><input id="d2" name="date2" type="date"></div><div><label for="h2">時間</label><input id="h2" name="time2" type="time"></div></div>
 <p class="note" id="dn" role="status"></p>
 </div>
 <div id="who"><label for="p">人数・お受けになる方</label><input id="p" name="people"></div>
-<div><label for="c">ご相談内容</label><textarea id="c" name="message" rows="4" aria-describedby="ch"></textarea><span class="note" id="ch">必要な範囲だけで結構です。</span></div>
+<div><label for="c">ご相談内容・<span class="nb">希望する時間帯など</span></label><textarea id="c" name="message" rows="4" aria-describedby="ch"></textarea><span class="note" id="ch">必要な範囲だけで結構です。<br><span class="nb">希望する時間帯に</span><span class="nb">幅がある場合も</span><span class="nb">お書きください。</span></span></div>
 <label class="agree" for="a"><input id="a" type="checkbox" required><span><a href="#privacy">個人情報の取り扱い</a>に同意します</span></label>
 <button class="btn">この内容で送る</button>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
