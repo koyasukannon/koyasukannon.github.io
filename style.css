@@ -111,9 +111,9 @@ body{line-height:2;padding-bottom:70px}
 .first{height:calc(100svh - 100px);min-height:700px}
 .first .ph{width:60%;height:50%;object-position:50% 45%}
 h1{right:calc(60% + 20px);top:28px;font-size:46px}.loc{right:calc(60% + 84px);top:31px;font-size:21px}
-.copy{left:auto;right:var(--edge);top:calc(50% + 26px);font-size:16px;line-height:1.95}
+.copy{left:auto;right:var(--edge);top:calc(50% + 26px);font-size:16px;line-height:1.82}
 .first .cta{bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
-.first .btn{padding:8px 12px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center;display:block}.first .btn .nb{display:block}
+.first .btn{padding:9px 9px;font-size:15px;line-height:1.55;letter-spacing:.04em;text-align:center;display:block}.first .btn .nb{display:block}
 nav{left:var(--edge);bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
 .lead .in{grid-template-columns:minmax(0,1fr);gap:36px}.lead .t{justify-self:end}
 .kinds article{grid-template-columns:minmax(0,1fr);padding:36px 0}
@@ -167,3 +167,5 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 .dn{justify-self:end}@media(max-width:900px){.dn{justify-self:start}}
 input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input[type=date],input[type=time]{padding-inline:8px}}
 #tab{border-radius:var(--maru) 0 0 var(--maru)}
+#faq,#kannon,#yoyaku,#koe{clip-path:inset(0 var(--yoko) round var(--maru))}:root{--yoko:28px}@media(max-width:900px){:root{--yoko:10px}}
+@media(min-width:361px) and (max-width:389px){.copy{line-height:1.72}.first .btn{padding-inline:6px;letter-spacing:.02em}}@media(max-width:340px){.copy{line-height:1.6}.first .btn{padding-inline:3px;letter-spacing:-.02em}.first .cta a:last-child{font-size:15px;letter-spacing:0}}
