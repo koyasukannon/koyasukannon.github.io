@@ -1,5 +1,5 @@
 /* 色はここで変えられます */
-:root{color-scheme:light;--ink:#231d18;--cha:#6b411c;--shu:#bd3a11;--shu-deep:#982c0a;--momo:#fbeee3;--line:#6b411c4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
+:root{color-scheme:light;--ink:#231d18;--cha:#6b411c;--shu:#ae4f38;--shu-deep:#8b3b27;--momo:#fbeee3;--line:#6b411c4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
 --edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
 --min:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
 *{box-sizing:border-box;min-width:0}
