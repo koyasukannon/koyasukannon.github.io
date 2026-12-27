@@ -210,3 +210,5 @@ footer dl{font-size:16px;line-height:1.85}
 .info .dy{grid-column:3;display:flex;align-items:baseline;gap:1.2em;margin-top:6px}.info .dy dt{margin:0}.info .dy dd{font-size:19px;line-height:1.5}}
 @media(max-width:900px){.info .dy{align-items:baseline}.info .dy dd{font-size:19px;line-height:1.5}.info .dy a{padding:0 0 1px}}
 @media(min-width:901px){.first .ni{font-size:16px}.ni b{font-size:29px}.ni small{font-size:17px}}
+/* スマホ：「次の戌の日」を、隣の縦書きの文の上下の中央にそろえる（14.4em＝縦書き12字分の長さ） */
+@media(max-width:900px){.first .cta{bottom:auto;top:calc(50% + 26px);height:calc(16px*14.4);justify-content:center}.first .ni{padding:0}}@media(max-width:360px){.first .cta{height:calc(14px*14.4)}}
