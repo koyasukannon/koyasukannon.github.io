@@ -93,8 +93,8 @@ details>div{padding:4px 0 34px;max-width:46em}
 .inu b{display:block;font-size:21px;line-height:1.5;color:var(--cha);background:#fbeee3;margin:0 -10px 12px;padding:7px 0}.inu span{display:block;font-size:17px;line-height:2;white-space:nowrap;letter-spacing:.02em}
 .inu .next{color:var(--shu);font-weight:600}
 #nextinu{font-size:clamp(23px,2.6vw,32px);color:var(--shu);font-weight:600;letter-spacing:.1em}
-#links,#privacy{font-size:16px;padding-block:44px}#links h2,#privacy h2{font-size:22px;margin-bottom:12px}
-#links ul{margin:0;padding:0;list-style:none}#links li{padding:5px 0}
+#links,#meguri,#privacy{font-size:16px;padding-block:44px}#links h2,#meguri h2,#privacy h2{font-size:22px;margin-bottom:12px}
+#links ul,#meguri ul{margin:0;padding:0;list-style:none}#links li,#meguri li{padding:5px 0}#meguri ul{margin-top:14px}#meguri .md{display:block;text-wrap:pretty;font-size:15px;line-height:1.75;margin:0 0 10px;color:inherit}#meguri h3{font-size:22px;letter-spacing:.12em;line-height:1.6;margin:44px 0 12px}#meguri h3+p{margin:8px 0 0}@media(min-width:901px){#meguri ul{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
 footer{background:var(--ink);color:#f3ece2;padding:72px max(7vw,26px) 80px}footer a{color:inherit}footer b{display:block;font-size:32px;letter-spacing:.16em;margin-bottom:26px}
 footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;text-decoration:none;white-space:nowrap}footer .btn{color:#fff;margin-top:8px}
 dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(243,236,226,.22)}dt{font-weight:600}
@@ -131,9 +131,9 @@ p,li,dd,details>div,summary,figcaption{text-wrap:pretty}p,li,dd,details>div,summ
 summary,figcaption,.calm{word-break:keep-all}.e{display:inline-block}
 @media(min-width:901px){main p,.news li,details>div{word-break:keep-all}}
 .go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:4px 26px;border:1px solid var(--shu);background:#fff;text-decoration:none;letter-spacing:.1em}.go:hover{background:var(--shu);color:#fff}
-p>a:not([class]),.info dd a,#links a,.fn a{display:inline-block;padding:7px 0}.agree a{display:inline;padding:0}
+p>a:not([class]),.info dd a,#links a,#meguri a,.fn a{display:inline-block;padding:7px 0}.agree a{display:inline;padding:0}
 .first .cta a:last-child,nav a{padding-block:10px}
-@media(max-width:900px){.kinds .do .go{width:100%;max-width:400px;margin-top:10px}.inu li{padding-inline:2px}.inu b{margin-inline:-2px}#links li{padding:2px 0}.inu span{font-size:14.5px;letter-spacing:-.02em}}
+@media(max-width:900px){.kinds .do .go{width:100%;max-width:400px;margin-top:10px}.inu li{padding-inline:2px}.inu b{margin-inline:-2px}#links li,#meguri li{padding:2px 0}.inu span{font-size:14.5px;letter-spacing:-.02em}}
 #koe p{text-wrap:balance}
 /* はじめの画面のメニュー */
 nav{gap:clamp(30px,3.8vw,60px)}nav a{font-size:18px}
@@ -153,7 +153,7 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 @media(min-width:1500px){:root{--pw:52%}}
 @media(min-width:901px) and (max-width:1200px){:root{--pw:50%}.copy{line-height:2}#yoyaku .btn{padding:0 18px;font-size:16px;letter-spacing:.04em;white-space:nowrap}}
 /* 線画の左端を、見出しの字の左端にそろえる */
-#kigan .ico{translate:-5.2% 0}#yoyaku .ico{translate:-20.8% 0}#kannon .ico{translate:-15.6% 0}#nagare .ico{translate:-8.3% 0}#faq .ico{translate:-22.9% 0}#access .ico{translate:-6.2% 0}#inunohi .ico{translate:-25.0% 0}#midokoro .ico{translate:-20.8% 0}
+#kigan .ico{translate:-5.2% 0}#yoyaku .ico{translate:-20.8% 0}#kannon .ico{translate:-15.6% 0}#nagare .ico{translate:-8.3% 0}#faq .ico{translate:-22.9% 0}#access .ico{translate:-6.2% 0}#inunohi .ico{translate:-25.0% 0}#midokoro .ico{translate:-20.8% 0}#meguri .ico{width:32px;height:32px;translate:-9.4% 0;margin-bottom:0}
 @media(min-width:901px) and (max-width:1120px){.info .li .nb{display:block}}
 @media(max-width:340px){.go,footer .btn{padding-inline:10px;letter-spacing:.02em;font-size:16px}nav{left:16px;right:16px}}
 @media(min-width:901px) and (max-width:1200px){.steps{gap:14px}.steps li{padding-inline:15px;letter-spacing:.02em}}
