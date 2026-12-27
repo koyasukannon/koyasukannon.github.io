@@ -212,3 +212,22 @@ footer dl{font-size:16px;line-height:1.85}
 @media(min-width:901px){.first .ni{font-size:16px}.ni b{font-size:29px}.ni small{font-size:17px}}
 /* スマホ：「次の戌の日」を、隣の縦書きの文の上下の中央にそろえる（14.4em＝縦書き12字分の長さ） */
 @media(max-width:900px){.first .cta{bottom:auto;top:calc(50% + 26px);height:calc(16px*14.4);justify-content:center}.first .ni{padding:0}}@media(max-width:360px){.first .cta{height:calc(14px*14.4)}}
+
+/* 6つの入口・名所の折りたたみ・目次 */
+.iri{display:none}.a1 .iri{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 var(--edge);margin:0 0 34px}
+.iri a{display:flex;flex-direction:column;justify-content:center;min-height:68px;padding:10px 6px;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--maru);color:var(--cha);font-weight:600;font-size:17.5px;line-height:1.5;letter-spacing:.04em}.iri a>span{white-space:normal}.iri .nb{display:inline-block;white-space:nowrap}.iri small{display:block;font-weight:500;font-size:13px;color:var(--ink);letter-spacing:.02em}
+.iri a:hover{border-color:var(--shu);color:var(--shu-ji)}.kinds article{scroll-margin-top:0}
+@media(min-width:901px){.a1 .iri{grid-template-columns:repeat(6,1fr);gap:14px;margin:0 0 56px}}@media(min-width:901px) and (max-width:1220px){.a1 .iri{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.iri a{font-size:clamp(13.6px,4.35vw,18px);white-space:nowrap}}@media(max-width:340px){.iri a{letter-spacing:0;padding-inline:2px}.iri small{font-size:12px}}
+@media(min-width:901px){.a2 #meguri .mi{grid-template-columns:1fr 1fr 1fr;column-gap:48px}}#meguri .mo{margin-top:16px;border-bottom:0!important}#meguri .mo summary{min-height:60px;font-size:17px}#meguri .mo ul{margin:0;padding-bottom:20px}
+.mb{display:none}
+@media(max-width:900px){.a1.a3 .first nav{display:none}.a1.a3 .iri{position:relative;margin-top:-48px}}
+@media(max-width:900px){.a3 #bar{grid-template-columns:60px 2fr 3fr;gap:6px}.a3 #bar .mb{display:flex;align-items:center;justify-content:center;padding:0;font:600 15px var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-radius:var(--maru)}
+.a3 #bar .mb+a{background:#fff;color:var(--shu-ji);border:1px solid var(--shu)}.a3 #bar a{font-size:14.5px;letter-spacing:0}#bar .mb+a{background:#fff;color:var(--shu-ji);border:1px solid var(--shu)}}
+@media(max-width:350px){.a3 #bar{grid-template-columns:50px 2fr 3.1fr;gap:4px;padding-inline:5px}.a3 #bar a{font-size:13px}}
+#mk{border:0;margin:auto 0 0;width:100%;max-width:none;max-height:88%;padding:22px var(--edge) 16px;background:var(--washi);color:var(--ink);overflow:auto;overscroll-behavior:contain}#mk::backdrop{background:rgba(35,29,24,.62)}
+#mk p{margin:0 0 8px;font-weight:600;font-size:19px;color:var(--cha)}#mk .ml a{display:flex;align-items:center;min-height:48px;border-top:1px solid var(--line);font-size:16.5px;color:var(--ink);text-decoration:none}#mk button{width:100%;min-height:50px;margin-top:8px;font:600 16px var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-radius:var(--maru);cursor:pointer}
+@media(max-width:900px){.mp{display:none!important}}
+@media(min-width:901px){.a1.a3 .first nav{display:none}
+.a3 .mp{display:flex;align-items:center;justify-content:center;position:fixed;right:0;z-index:7;width:64px;height:104px;top:calc(50% - 146px - 104px - 10px);padding:0;writing-mode:vertical-rl;letter-spacing:.25em;font:600 18px var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-right:0;border-radius:var(--maru) 0 0 var(--maru);cursor:pointer}.a3 .mp:hover{background:var(--momo)}
+#mk{margin:0 0 0 auto;width:400px;height:100%;max-height:none;padding:40px 40px 28px}#mk p{font-size:22px;margin-bottom:14px}#mk .ml a{min-height:52px;font-size:17.5px}#mk .ml a:hover{color:var(--shu-ji)}#mk button{margin-top:16px}}
