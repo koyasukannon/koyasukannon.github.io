@@ -6,7 +6,7 @@
 <title>子安観音 正高寺｜福井県越前市の安産祈願・子宝・子授け・戌の日</title>
 <meta name="description" content="福井県越前市の子安観音（正高寺）。安産祈願、子宝・子授け、戌の日、百日参り、お宮参り、お子さまの祈願を受け付けています。石川・富山・滋賀・岐阜など、県外からもお参りがあります。ご予約は希望日の2日前までに、お電話またはフォームで。">
 <style>@font-face{font-family:"Shippori Site";font-weight:500;font-display:swap;src:url(fonts/shippori-500-369cfe5f15.woff2) format("woff2")}@font-face{font-family:"Shippori Site";font-weight:600;font-display:swap;src:url(fonts/shippori-600-242c2a858a.woff2) format("woff2")}/* 色はここで変えられます */
-:root{color-scheme:light;--ink:#33261c;--cha:#7d4a1e;--shu:#cb4c25;--shu-deep:#a33a1a;--shu-ji:#b8431f;--shu-e:#e0703f;--momo:#fff0dc;--foot:#7c5138;--maru:3px;--line:#7d4a1e4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
+:root{color-scheme:light;--ink:#33261c;--cha:#7d4a1e;--shu:#cb4c25;--shu-deep:#a33a1a;--shu-ji:#b8431f;--shu-e:#e0703f;--momo:#fff0dc;--foot:#7c5138;--maru:3px;--dai:clamp(56px,min(6vw,max(78px,13svh - 24px)),88px);--line:#7d4a1e4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
 --edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
 --min:"Shippori Site","Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
 *{box-sizing:border-box;min-width:0}
@@ -29,13 +29,13 @@ section{padding:clamp(92px,12.5vw,200px) max(7vw,26px)}
 .draft{margin:0;background:var(--ink);color:#fff;font:500 13.5px/36px "Yu Gothic",Meiryo,sans-serif;letter-spacing:.02em;text-align:center}
 
 /* はじめの画面 */
-.first{position:relative;height:calc(100svh - 36px);min-height:660px;max-height:980px;padding:0}
+.first{position:relative;height:calc(100svh - 36px);min-height:max(660px,var(--dai)*7.68 + 138px);max-height:980px;padding:0}
 .first .ph{position:absolute;right:0;top:0;width:var(--pw);height:72%;object-fit:cover;object-position:52% 42%}
-h1{position:absolute;right:calc(var(--pw) + 3.4vw);top:12%;font-size:clamp(56px,6vw,88px);line-height:1.2;letter-spacing:.16em}
+h1{position:absolute;right:calc(var(--pw) + 3.4vw);top:calc(18% - 67px);font-size:var(--dai);line-height:1.2;letter-spacing:.16em}
 h1 small{font-weight:500;font-size:.4em;letter-spacing:.25em;margin-top:.4em}
-.loc{position:absolute;right:calc(var(--pw) + 3.4vw + clamp(56px,6vw,88px)*1.2 + 1vw);top:12.6%;margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu-ji)}
-.copy{position:absolute;left:var(--edge);top:13%;font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
-.first .cta{position:absolute;left:var(--edge);bottom:44px;display:flex;align-items:center;gap:28px}
+.loc{position:absolute;right:calc(var(--pw) + 3.4vw + var(--dai)*1.2 + 1vw);top:calc(18% - 63px);margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu-ji)}
+.copy{position:absolute;left:var(--edge);top:calc(18% - 60px);font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
+.first .cta{position:absolute;left:var(--edge);bottom:56px;display:flex;align-items:center;gap:28px}
 .first .cta a:last-child{white-space:nowrap}
 nav{position:absolute;right:var(--edge);bottom:46px;display:flex;gap:clamp(18px,2.4vw,38px)}
 nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);padding:8px 0;line-height:1.7;white-space:nowrap}nav a:hover{border-color:var(--shu)}
@@ -152,7 +152,7 @@ nav{gap:clamp(30px,3.8vw,60px)}nav a{font-size:18px}
 @media(max-width:560px){nav{gap:0;justify-content:space-between}nav a{font-size:clamp(14px,4.2vw,17.5px);letter-spacing:0}}
 footer rt{font-size:14px;font-weight:500;letter-spacing:.08em;padding-bottom:2px}
 nav{overflow:visible}nav a{position:relative;line-height:1.35;padding:0 0 3px;border-width:0 0 2px}nav a::after{content:"";position:absolute;inset:-12px -8px}
-nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
+nav{bottom:69px}@media(max-width:900px){nav{bottom:28px}}
 /* 見出しの上の小さな線画 */
 .ico{display:block;width:52px;height:52px;margin:0 0 14px;fill:none;stroke:var(--shu-e);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}#koe .ico{margin-inline:auto}
 @media(max-width:900px){.ico{width:46px;height:46px;margin-bottom:10px}}
@@ -162,7 +162,7 @@ nav{bottom:57px}@media(max-width:900px){nav{bottom:28px}}
 /* 画面の幅ごとの調整 */
 @media(min-width:1500px){:root{--pw:52%}}
 @media(min-width:901px) and (max-width:1200px){:root{--pw:50%}.copy{line-height:2}#yoyaku .btn{padding:0 18px;font-size:16px;letter-spacing:.04em;white-space:nowrap}}
-@media(min-width:901px) and (max-width:1240px){.first .cta{gap:18px;bottom:36px}.first .btn{display:block;padding:8px 18px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center}.first .btn .nb{display:block}}
+@media(min-width:901px) and (max-width:1240px){.first .cta{gap:18px;bottom:52px}.first .btn{display:block;padding:8px 18px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center}.first .btn .nb{display:block}}
 @media(min-width:901px) and (max-width:1400px){#yoyaku .btn{padding:0 20px;font-size:16px;letter-spacing:.05em;white-space:nowrap}}@media(min-width:901px) and (max-width:980px){nav{gap:20px}}
 /* 同じ和紙の背景が続くところは、間を詰める */
 #access{padding-bottom:clamp(40px,5vw,80px)}#midokoro{padding-top:clamp(40px,5vw,80px)}
