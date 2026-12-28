@@ -1,0 +1,312 @@
+/* 色はここで変えられます */
+:root{color-scheme:light;--ink:#33261c;--cha:#7d4a1e;--shu:#cb4c25;--shu-deep:#a33a1a;--shu-ji:#b8431f;--shu-e:#e0703f;--momo:#fff0dc;--foot:#7c5138;--maru:3px;--dai:clamp(56px,min(6vw,max(78px,13svh - 24px)),88px);--line:#7d4a1e4d;--washi:#f6f5f1 url(photos/washi.jpg) 0 0/700px;
+--edge:max(7vw,26px,calc(50% - 640px));--pw:54%;
+--min:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--washi);color:var(--ink);font:500 17px/2.1 var(--min);letter-spacing:.05em;line-break:strict;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cha);text-underline-offset:.35em;text-decoration-thickness:1px}a:hover{color:var(--shu)}
+p{margin:0 0 1em}p:last-child{margin-bottom:0}b{font-weight:600}
+h1,h2,h3{margin:0;font-weight:600;color:var(--cha);word-break:keep-all;text-wrap:balance}
+h2{font-size:clamp(28px,3.3vw,42px);line-height:1.6;letter-spacing:.12em;margin-bottom:clamp(40px,6vw,84px)}
+h2 small{display:block;font-size:16px;font-weight:500;letter-spacing:.1em;color:var(--ink);margin-top:.5em}
+h3{font-size:23px;line-height:1.7;letter-spacing:.08em;margin-bottom:.4em}
+:focus-visible{outline:2px solid var(--shu);outline-offset:4px}
+.t{writing-mode:vertical-rl;white-space:nowrap}
+section{padding:clamp(92px,12.5vw,200px) max(7vw,26px)}
+.in{max-width:1280px;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(48px,8vw,120px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 34px;background:var(--shu);color:#fff;text-decoration:none;font:600 18px var(--min);letter-spacing:.14em;border:0;border-radius:var(--maru);cursor:pointer}
+.btn:hover{background:var(--shu-deep);color:#fff}
+.draft{margin:0;background:var(--ink);color:#fff;font:500 13.5px/36px "Yu Gothic",Meiryo,sans-serif;letter-spacing:.02em;text-align:center}
+
+/* はじめの画面 */
+.first{position:relative;height:calc(100svh - 36px);min-height:max(660px,var(--dai)*7.68 + 138px);max-height:980px;padding:0}
+.first .ph{position:absolute;right:0;top:0;width:var(--pw);height:72%;object-fit:cover;object-position:52% 42%}
+h1{position:absolute;right:calc(var(--pw) + 3.4vw);top:calc(18% - 67px);font-size:var(--dai);line-height:1.2;letter-spacing:.16em}
+h1 small{font-weight:500;font-size:.4em;letter-spacing:.25em;margin-top:.4em}
+.loc{position:absolute;right:calc(var(--pw) + 3.4vw + var(--dai)*1.2 + 1vw);top:calc(18% - 63px);margin:0;font-weight:600;font-size:clamp(20px,1.9vw,28px);line-height:1.4;letter-spacing:.22em;color:var(--shu-ji)}
+.copy{position:absolute;left:var(--edge);top:calc(18% - 60px);font-size:clamp(18px,1.6vw,23px);letter-spacing:.2em;margin:0}
+.first .cta{position:absolute;left:var(--edge);bottom:56px;display:flex;align-items:center;gap:28px}
+.first .cta a:last-child{white-space:nowrap}
+nav{position:absolute;right:var(--edge);bottom:46px;display:flex;gap:clamp(18px,2.4vw,38px)}
+nav a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--cha);padding:8px 0;line-height:1.7;white-space:nowrap}nav a:hover{border-color:var(--shu)}
+
+/* いつも見える「ご予約」 */
+#tab{position:fixed;right:0;top:50%;translate:0 -50%;z-index:8;width:64px;height:292px;padding:0;letter-spacing:.16em}
+#bar{display:none}
+
+.lead .in{display:grid;grid-template-columns:auto minmax(0,34em);justify-content:center;gap:clamp(40px,9vw,120px)}
+.lead .t{font-size:clamp(24px,2.5vw,32px);line-height:1.9;letter-spacing:.18em;color:var(--cha);margin:0}
+
+/* お参りの種類 */
+.info{padding:0 var(--edge)}.info dl{margin:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;padding:34px 0 0}.info dt,.info dd{border:0;padding:0}.info dt{color:var(--cha);font-size:15px;letter-spacing:.14em;margin-bottom:2px}.info dd{font-size:16px;line-height:1.9}.info .li{display:block;padding-left:1em;text-indent:-1em}.info .li .nb{text-indent:0}
+.kinds{margin:clamp(40px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
+.kinds article{border-top:1px solid var(--line);padding:44px 0;display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 10.5em;gap:10px 44px;align-items:start}
+.kinds h3{margin:0;line-height:1.6}.kinds .do{display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.9}
+.go{color:var(--shu-ji);font-weight:600;padding:8px 0}
+.kinds .do span{color:var(--ink)}
+
+/* ご予約 */
+/* 予約の欄：朱の線1本の枠 */
+.waku{background:#fff;border:1px solid #ecd0a8;border-radius:var(--maru);padding:clamp(52px,6vw,88px) clamp(28px,5.5vw,84px)}
+#yoyaku{background:var(--momo);scroll-margin-top:calc(-1*clamp(92px,12.5vw,200px) + 40px)}#yoyaku h2{margin-bottom:clamp(32px,4vw,56px)}
+.news{border-block:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;margin-bottom:clamp(56px,7vw,90px)}
+.news ul{margin:0;padding-left:1em;list-style:"・"}.news li{margin-bottom:.3em}
+.tel{display:block;font-weight:600;font-size:clamp(40px,5.2vw,64px);line-height:1.2;letter-spacing:.03em;color:var(--shu-ji);text-decoration:none;white-space:nowrap;margin:34px 0 10px}
+.rest{border-top:1px solid var(--line);margin-top:34px;padding-top:28px;font-size:16px}
+form{background:var(--washi);padding:clamp(26px,4vw,48px);display:grid;gap:22px}
+form h3{margin:0}
+label{font-weight:600;display:block}label i{font-style:normal;font-size:14px;color:var(--shu-ji);margin-left:.6em}
+input,select,textarea{width:100%;font:500 17px/1.6 var(--min);letter-spacing:.03em;color:inherit;background:#fff;border:1px solid #a08e7c;border-radius:var(--maru);padding:10px 12px;min-height:54px;margin-top:4px}
+#fd{border:0;padding:0;width:min(680px,calc(100% - 40px));max-height:calc(100% - 48px);background:var(--washi);color:var(--ink);overflow:auto;overscroll-behavior:contain}#fd::backdrop{background:rgba(35,29,24,.62)}
+html:has(#fd[open]){overflow:hidden}.cl{position:sticky;top:0;z-index:2;display:block;margin-left:auto;min-height:48px;padding:0 22px;font:600 16px var(--min);letter-spacing:.1em;color:#fff;background:var(--ink);border:0;cursor:pointer}
+#when{display:grid;gap:22px}form [hidden]{display:none}#when[hidden]{display:none}.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.agree{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:500}.agree input{width:26px;min-height:26px;height:26px;flex:none;margin:0;accent-color:var(--shu)}
+.note{font-size:15px}#err:not(:empty),#dn:not(:empty){background:var(--momo);padding:14px 16px;margin:0}.hp{position:absolute;left:-9999px;width:1px;height:1px}#f[hidden],#sent[hidden]{display:none!important}#sent{outline:0;padding:0 clamp(24px,7%,48px) 48px}#sent h4{margin:26px 0 8px}#sent dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0}#sent dt{white-space:nowrap}#sent dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+
+.nb{display:inline-block}
+/* 観音様 */
+#kannon{background:var(--momo);position:relative;overflow:hidden;padding-block:0}
+#kannon .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,4.5vw,64px) clamp(40px,8vw,120px);align-items:center;padding-block:clamp(84px,9vw,140px)}#kannon h2,#kannon .k1{margin:0;grid-column:1/-1}#kannon .k1{max-width:44em;margin-bottom:clamp(0px,1.5vw,20px)}
+#kannon .tx{padding:0}
+.kz{margin:0;min-width:0}.kz figcaption{position:relative;z-index:2;margin-top:30px;text-align:center;font-size:14px;line-height:1.8;text-wrap:balance}#kannon .pic{position:relative;width:100%;max-width:430px;margin-inline:auto}#kannon .pic::after{content:"";position:absolute;left:12%;right:12%;bottom:-9px;height:20px;border-radius:50%;background:rgba(60,35,15,.38);filter:blur(8px)}#kannon .pic img{z-index:1;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 14px #fff) drop-shadow(0 0 30px #fff) drop-shadow(0 0 46px #fff);position:relative;width:100%}.kiri{width:100%;max-width:440px;margin-inline:auto;mix-blend-mode:multiply}
+
+/* 流れ */
+.steps{list-style:none;margin:0 0 clamp(50px,6vw,80px);padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-top:4px solid var(--shu);border-radius:var(--maru);padding:30px 24px 28px}
+.steps li::before{content:counter(s,cjk-decimal);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--shu);color:#fff;font-size:28px;font-weight:600;line-height:1;margin:0 auto 20px}
+
+figure{margin:0}.w{width:100%;object-fit:cover}
+
+/* 質問・説明（開くと読める） */
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:14px 0;font-weight:600;font-size:19px;line-height:1.8;color:var(--cha)}
+summary::-webkit-details-marker{display:none}
+summary .yk{display:block;font-size:16px;line-height:1.7;color:var(--shu-ji)}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--shu);border-width:0 2px 2px 0;rotate:45deg;margin-right:6px;transition:rotate .2s}details[open]>summary::after{rotate:225deg}
+details>div{padding:4px 0 34px;max-width:46em}
+
+#faq{background:#fff}address{font-style:normal;margin-bottom:26px}
+#koe{text-align:center;background:var(--momo);padding-block:clamp(60px,7vw,100px)}#koe h2{margin-bottom:24px}
+.inu{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;margin:34px 0 0;padding:1px;list-style:none;background:#ecd0a8}
+.inu li{background:#fff;padding:0 10px 16px;text-align:center}
+.inu b{display:block;font-size:21px;line-height:1.5;color:var(--cha);background:var(--momo);margin:0 -10px 12px;padding:7px 0}.inu span{display:block;font-size:17px;line-height:2;white-space:nowrap;letter-spacing:.02em}
+.inu .next{color:var(--shu-ji);font-weight:600}
+#nextinu{font-size:clamp(23px,2.6vw,32px);color:var(--shu-ji);font-weight:600;letter-spacing:.1em}
+#links,#meguri,#privacy{font-size:16px;padding-block:44px}#links h2,#meguri h2,#privacy h2{font-size:22px;margin-bottom:12px}
+#links ul,#meguri ul{margin:0;padding:0;list-style:none}#links li,#meguri li{padding:5px 0}#meguri ul{margin-top:14px}#meguri .md{display:block;font-size:15px;line-height:1.75;margin:0 0 10px;color:inherit}#meguri h3{font-size:22px;letter-spacing:.12em;line-height:1.6;margin:44px 0 12px}#meguri h3+p{margin:8px 0 0}@media(min-width:901px){#meguri ul{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
+footer{background:var(--foot);color:#fff;padding:72px max(7vw,26px) 80px}footer a{color:inherit}footer b{display:block;font-size:32px;letter-spacing:.16em;margin-bottom:26px}
+footer .two{gap:36px clamp(40px,7vw,100px)}.ft{font-size:32px;font-weight:600;text-decoration:none;white-space:nowrap}footer .btn{color:var(--foot);background:#fff;margin-top:8px}footer .btn:hover{color:var(--foot);background:var(--momo)}
+dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);align-content:start}dt,dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}footer dt,footer dd{border-color:rgba(255,255,255,.32)}dt{font-weight:600}
+footer .fn{display:flex;flex-wrap:wrap;gap:10px 28px;margin:44px 0 0}
+
+@media(max-width:1200px){.info dl{column-gap:24px}.info dd{font-size:15px;letter-spacing:0}}@media(max-width:1020px){.info dl{column-gap:14px}.info dd{font-size:15px;letter-spacing:0}}
+@media(max-width:900px){
+body{line-height:2;padding-bottom:70px}
+#tab{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:grid;grid-template-columns:2fr 3fr;gap:8px;height:70px;padding:8px;background:#fff;border-top:1px solid var(--line)}
+#bar a{display:flex;align-items:center;justify-content:center;font-weight:600;letter-spacing:.1em;text-decoration:none;white-space:nowrap;color:#fff;background:var(--shu);border-radius:var(--maru)}#bar a:first-child{background:#fff;color:var(--shu-ji);border:1px solid var(--shu)}
+.first{height:calc(100svh - 100px);min-height:700px}
+.first .ph{width:60%;height:50%;object-position:50% 45%}
+h1{right:calc(60% + 20px);top:28px;font-size:46px}.loc{right:calc(60% + 84px);top:31px;font-size:21px}
+.copy{left:auto;right:var(--edge);top:calc(50% + 26px);font-size:16px;line-height:1.82}
+.first .cta{bottom:90px;flex-direction:column;align-items:flex-start;gap:8px}
+.first .btn{padding:9px 9px;font-size:15px;line-height:1.55;letter-spacing:.04em;text-align:center;display:block}.first .btn .nb{display:block}
+nav{left:var(--edge);bottom:18px;gap:18px;overflow-x:auto;scrollbar-width:none;font-size:16px}
+.lead .in{grid-template-columns:minmax(0,1fr);gap:36px}.lead .t{justify-self:end}
+.kinds article{grid-template-columns:minmax(0,1fr);padding:36px 0}
+.news{grid-template-columns:minmax(0,1fr)}
+#fd{width:100%;max-width:none;height:100%;max-height:none;margin:0}#fd .btn{padding:0 16px}.info{padding:0 var(--edge)}.info dl{grid-template-columns:minmax(0,1fr);padding:26px 0 0;gap:16px}.info dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr)}.info dt{margin:0;line-height:1.9}#yoyaku .btn{width:100%;max-width:400px;padding:0 8px;font-size:16px;letter-spacing:.03em;white-space:nowrap}
+#kannon .in{grid-template-columns:minmax(0,1fr);gap:36px}
+#kannon .pic{max-width:min(78%,370px)}
+#yoyaku{padding-inline:max(3.6vw,12px)}.waku{padding:44px max(5.4vw,18px) 48px}.tel{font-size:clamp(33px,10.2vw,52px);letter-spacing:.01em}#yoyaku h2{font-size:clamp(23px,7vw,34px);letter-spacing:.08em}
+.steps{grid-template-columns:minmax(0,1fr);gap:14px}.steps li{border-top:1px solid var(--line);border-left:4px solid var(--shu);padding:18px 18px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}.steps li::before{width:48px;height:48px;font-size:23px;margin:0}
+.inu{grid-template-columns:repeat(3,minmax(0,1fr))}.inu li{padding:0 4px 12px}.inu b{margin:0 -4px 8px;font-size:19px}.inu span{font-size:15px;letter-spacing:0}
+}
+@media(max-width:360px){.inu{grid-template-columns:repeat(2,minmax(0,1fr))}h1{right:calc(60% + 14px);font-size:40px}.loc{right:calc(60% + 68px);font-size:19px}.copy{font-size:14px;line-height:1.75}#bar a{font-size:15px;letter-spacing:.04em}.first .btn{font-size:14px;padding:8px 6px;letter-spacing:0}#yoyaku .btn{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+#inunohi h2{margin-bottom:clamp(24px,3vw,40px)}#inunohi h2 span{display:inline-block}
+/* 押しやすさ・読みやすさ */
+p,li,dd,details>div,summary,figcaption{text-wrap:wrap}p,li,dd,details>div,summary,figcaption,h2,h3{overflow-wrap:anywhere}
+/* 行の折れ方：見出し・短い文は文節で折る。スマホの長い文は、右端をそろえるため普通に折り、最後のことばだけまとめる */
+.ji{white-space:nowrap}.e{display:inline}.k{white-space:nowrap}@media(max-width:379px){.k.w,.steps .k{white-space:normal}}main .b{display:inline-block}
+main p .nb,details>div .nb{display:inline}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:4px 26px;border:1px solid var(--shu);border-radius:var(--maru);background:#fff;text-decoration:none;letter-spacing:.1em}.go:hover{background:var(--shu);color:#fff}
+p>a:not([class]),.info dd a,#links a,#meguri a,.fn a{display:inline-block;padding:7px 0}.agree a{display:inline;padding:0}
+.first .cta a:last-child,nav a{padding-block:10px}
+@media(max-width:900px){.kinds .do .go{width:100%;max-width:400px;margin-top:10px}.inu li{padding-inline:2px}.inu b{margin-inline:-2px}#links li,#meguri li{padding:2px 0}.inu span{font-size:14.5px;letter-spacing:-.02em}}
+
+/* はじめの画面のメニュー */
+nav{gap:clamp(30px,3.8vw,60px)}nav a{font-size:18px}
+@media(max-width:1200px){nav{gap:28px}}
+@media(max-width:900px){nav{gap:36px}nav a{font-size:17.5px}}
+@media(max-width:560px){nav{gap:0;justify-content:space-between}nav a{font-size:clamp(14px,4.2vw,17.5px);letter-spacing:0}}
+footer rt{font-size:14px;font-weight:500;letter-spacing:.08em;padding-bottom:2px}
+nav{overflow:visible}nav a{position:relative;line-height:1.35;padding:0 0 3px;border-width:0 0 2px}nav a::after{content:"";position:absolute;inset:-12px -8px}
+nav{bottom:69px}@media(max-width:900px){nav{bottom:28px}}
+/* 見出しの上の小さな線画 */
+.ico{display:block;width:52px;height:52px;margin:0 0 14px;fill:none;stroke:var(--shu-e);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}#koe .ico{margin-inline:auto}
+@media(max-width:900px){.ico{width:46px;height:46px;margin-bottom:10px}}
+.nm{padding:clamp(30px,3.4vw,48px) var(--edge) 0}.nm .news{margin:0}.nm .news ul{max-width:52em}
+@media(max-width:900px){.nm{padding:30px var(--edge) 0}}
+@media(max-width:560px){nav a{font-size:clamp(14px,3.7vw,17.5px)}nav a::after{inset:-12px -5px}}
+/* 画面の幅ごとの調整 */
+@media(min-width:1500px){:root{--pw:52%}}
+@media(min-width:901px) and (max-width:1200px){:root{--pw:50%}.copy{line-height:2}#yoyaku .btn{padding:0 18px;font-size:16px;letter-spacing:.04em;white-space:nowrap}}
+@media(min-width:901px) and (max-width:1240px){.first .cta{gap:18px;bottom:52px}.first .btn{display:block;padding:8px 18px;font-size:16px;line-height:1.55;letter-spacing:.06em;text-align:center}.first .btn .nb{display:block}}
+@media(min-width:901px) and (max-width:1400px){#yoyaku .btn{padding:0 20px;font-size:16px;letter-spacing:.05em;white-space:nowrap}}@media(min-width:901px) and (max-width:980px){nav{gap:20px}}
+/* 同じ和紙の背景が続くところは、間を詰める */
+#access{padding-bottom:clamp(40px,5vw,80px)}#midokoro{padding-top:clamp(40px,5vw,80px)}
+/* 線画の左端を、見出しの字の左端にそろえる */
+#kigan .ico{translate:-5.2% 0}#yoyaku .ico{translate:-20.8% 0}#kannon .ico{translate:-15.6% 0}#nagare .ico{translate:-8.3% 0}#faq .ico{translate:-22.9% 0}#access .ico{translate:-6.2% 0}#inunohi .ico{translate:-25.0% 0}#midokoro .ico{translate:-20.8% 0}#meguri .ico{width:32px;height:32px;translate:-9.4% 0;margin-bottom:0}
+@media(min-width:901px) and (max-width:1120px){.info .li .nb{display:block}}
+@media(max-width:340px){.go,footer .btn{padding-inline:10px;letter-spacing:.02em;font-size:16px}nav{left:16px;right:16px}}
+@media(min-width:901px) and (max-width:1200px){.steps{gap:14px}.steps li{padding-inline:15px;letter-spacing:.02em}}
+.dn{justify-self:end}@media(max-width:900px){.dn{justify-self:start}}
+input[type=date],input[type=time]{letter-spacing:0}@media(max-width:900px){input[type=date],input[type=time]{padding-inline:8px}}
+#tab{border-radius:var(--maru) 0 0 var(--maru)}
+#faq,#kannon,#yoyaku,#koe{clip-path:inset(0 var(--yoko) round var(--maru))}:root{--yoko:28px}@media(max-width:900px){:root{--yoko:10px}}
+@media(min-width:361px) and (max-width:389px){.copy{line-height:1.72}.first .btn{padding-inline:6px;letter-spacing:.02em}}@media(max-width:340px){.copy{line-height:1.6}.first .btn{padding-inline:3px;letter-spacing:-.02em}.first .cta a:last-child{font-size:15px;letter-spacing:0}}
+.ot{margin-top:38px}.ot img{aspect-ratio:3/2;display:block}.ot figcaption{margin-top:12px;font-size:14px;line-height:1.8}#kannon .pic img.kiri{filter:none;mix-blend-mode:multiply;max-width:none}#kannon .pic:has(.kiri)::after{display:none}.first .ph{object-position:50% 8%}@media(min-width:901px){:root{--pw:45%}.first .ph{right:64px;width:calc(var(--pw) - 64px)}}@media(min-width:1500px){:root{--pw:40%}}@media(max-width:900px){.first .ph{object-position:72% 0}}
+h2 rt{font-size:.36em;font-weight:500;letter-spacing:0;padding:0 .4em 3px 0;ruby-align:center}h2 .ma rt{ruby-align:space-between;padding-inline:.45em .85em}
+#kannon .ico{margin-bottom:24px}@media(max-width:900px){#kannon .ico{margin-bottom:18px}}
+
+/* スマホの最初の画面：ボタンは画面の下にあるので、ここには次の戌の日を出す */
+.ni{display:none}@media(max-width:900px){.first .cta .btn{display:none}.first .ni{display:block;padding:0 0 8px;font-size:15px;line-height:1.6;letter-spacing:.06em;text-decoration:none;color:var(--shu-ji);font-weight:600;white-space:nowrap}.ni b{display:block;width:max-content;font-size:23px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid}.ni small{font-size:15px;letter-spacing:0}}@media(max-width:360px){.first .ni{font-size:14px;letter-spacing:.02em}.ni b{font-size:20px}.ni small{font-size:14px}}
+/* スマホの題字：観音様から離し、下の「次の戌の日」と左をそろえる。幅の広い画面では余白の中央 */
+@media(max-width:900px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 32px)}}@media(max-width:360px){.loc{right:auto;left:calc(var(--edge) - 6px)}h1{right:auto;left:calc(var(--edge) + 27px)}}@media(min-width:561px) and (max-width:900px){.loc{left:calc(20% - 47px)}h1{left:calc(20% - 9px)}}
+
+/* 余白の見直し：色の面の中の余白を上下左右でそろえる、写真の幅を列にそろえる */
+.dounai{aspect-ratio:4/5}@media(min-width:561px){.dounai{aspect-ratio:1/1;object-position:50% 60%}}
+#yoyaku{--ypad:calc(var(--edge) - var(--yoko));padding-block:var(--ypad);scroll-margin-top:calc(40px - var(--ypad))}@media(max-width:900px){#yoyaku{--ypad:12px;padding-inline:calc(var(--yoko) + var(--ypad))}}@media(max-width:360px){#yoyaku{--ypad:6px}.waku{padding-inline:14px}}
+#faq{padding-block:clamp(84px,9vw,140px)}
+#links{padding-top:clamp(72px,7vw,100px)}
+
+/* スマホの仕上げ：流れは番号を線でつなぐ、大きいボタンは全幅、種類ごとの予約は控えめに */
+@media(max-width:900px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 0 56px;gap:18px;align-items:start}.steps li:last-child{padding-bottom:0}
+.steps li::before{position:relative;z-index:1}.steps li:not(:last-child)::after{content:"";position:absolute;left:23.5px;top:48px;bottom:0;width:1px;background:var(--shu)}
+.steps li>*{padding-top:6px}
+#meguri .ico{margin-bottom:8px}
+footer dl{font-size:16px;line-height:1.85}
+}
+@media(max-width:560px){#nagare .btn,footer .btn{width:100%}.kinds .do{align-items:flex-start}.kinds .do .go{width:auto;min-width:176px}}
+@media(max-width:560px){#nagare .btn,footer .btn{padding:0 8px;white-space:nowrap}#inunohi h2{letter-spacing:.05em}}@media(max-width:340px){#nagare .btn,footer .btn{font-size:17px;letter-spacing:.06em}}
+
+@media(max-width:560px){#inunohi h2{text-wrap:wrap}}@media(max-width:340px){footer dl{font-size:15px;letter-spacing:0}}
+/* PC：流れはスマホと同じ「番号を線でつなぐ」形。二つに分かれる欄は、列の位置をすべて同じにする */
+@media(min-width:901px){
+.steps{gap:0}.steps li{position:relative;background:none;border:0;border-radius:0;padding:0 clamp(20px,2.6vw,38px) 0 0}.steps li:last-child{padding-right:0}
+.steps li::before{position:relative;z-index:1;margin:0 0 22px}.steps li:not(:last-child)::after{content:"";position:absolute;left:58px;right:0;top:28.5px;height:1px;background:var(--shu)}
+#nagare h3:has(+.steps){margin-bottom:26px}
+#meguri ul{column-gap:clamp(48px,8vw,120px)}footer .two{column-gap:clamp(48px,8vw,120px)}
+}
+/* はじめの画面の「次の戌の日」（PCにも）と、案内の「電話予約」 */
+@media(min-width:901px){.first .ni{display:block;padding:0;font-size:15px;line-height:1.5;letter-spacing:.08em;text-decoration:none;color:var(--shu-ji);font-weight:600;white-space:nowrap}.ni b{display:block;width:max-content;font-size:24px;line-height:1.4;letter-spacing:.03em;border-bottom:1px solid}.ni small{font-size:15px;letter-spacing:0}
+.info .dy{grid-column:3;display:flex;align-items:baseline;gap:1.2em;margin-top:6px}.info .dy dt{margin:0}.info .dy dd{font-size:19px;line-height:1.5}}
+@media(max-width:900px){.info .dy{align-items:baseline}.info .dy dd{font-size:19px;line-height:1.5}.info .dy a{padding:0 0 1px}}
+@media(min-width:901px){.first .ni{font-size:16px}.ni b{font-size:29px}.ni small{font-size:17px}}
+/* スマホ：「次の戌の日」を、隣の縦書きの文の上下の中央にそろえる（14.4em＝縦書き12字分の長さ） */
+@media(max-width:900px){.first .cta{bottom:auto;top:calc(50% + 26px);height:calc(16px*14.4);justify-content:center}.first .ni{padding:0}}@media(max-width:360px){.first .cta{height:calc(14px*14.4)}}
+
+/* 6つの入口・名所の折りたたみ・目次 */
+.iri{display:none}.a1 .iri{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 var(--edge);margin:0 0 34px}
+.iri a{display:flex;flex-direction:column;justify-content:center;min-height:68px;padding:10px 6px;text-align:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--maru);color:var(--cha);font-weight:600;font-size:17.5px;line-height:1.5;letter-spacing:.04em}.iri a>span{white-space:normal}.iri .nb{display:inline-block;white-space:nowrap}.iri small{display:block;font-weight:500;font-size:13px;color:var(--ink);letter-spacing:.02em}
+.iri a:hover{border-color:var(--shu);color:var(--shu-ji)}.kinds article{scroll-margin-top:0}
+@media(min-width:901px){.a1 .iri{grid-template-columns:repeat(6,1fr);gap:14px;margin:0 0 56px}}@media(min-width:901px) and (max-width:1220px){.a1 .iri{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.iri a{font-size:clamp(13.6px,4.35vw,18px);white-space:nowrap}}@media(max-width:340px){.iri a{letter-spacing:0;padding-inline:2px}.iri small{font-size:12px}}
+@media(min-width:901px){.a2 #meguri .mi{grid-template-columns:1fr 1fr 1fr;column-gap:48px}}#meguri .mo{margin-top:16px;border-bottom:0!important}#meguri .mo summary{min-height:60px;font-size:17px}#meguri .mo ul{margin:0;padding-bottom:20px}
+.mb{display:none}
+@media(max-width:900px){.a1.a3 .first nav{display:none}.a1.a3 .iri{position:relative;margin-top:-48px}}
+/* スマホの「目次」：右の余白に収まる縦の小さな札。下の帯のすぐ上に置く */
+@media(max-width:900px){.a3 #bar .mb{display:flex;align-items:center;justify-content:center;position:absolute;right:0;bottom:calc(100% + 14px);width:46px;height:55px;padding:.2em 0 0;writing-mode:vertical-rl;letter-spacing:.2em;font:600 17px/1 var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-right:0;border-radius:var(--maru) 0 0 var(--maru)}.a3 #bar .mb::after{content:"";position:absolute;inset:-6px 0 -6px -6px}
+#bar .mb+a{background:#fff;color:var(--shu-ji);border:1px solid var(--shu)}}
+#mk{border:0;margin:auto 0 0;width:100%;max-width:none;max-height:88%;padding:22px var(--edge) 16px;background:var(--washi);color:var(--ink);overflow:auto;overscroll-behavior:contain}#mk::backdrop{background:rgba(35,29,24,.62)}
+#mk p{margin:0 0 8px;font-weight:600;font-size:19px;color:var(--cha)}#mk .ml a{display:flex;align-items:center;min-height:48px;border-top:1px solid var(--line);font-size:16.5px;color:var(--ink);text-decoration:none}#mk button{width:100%;min-height:50px;margin-top:8px;font:600 16px var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-radius:var(--maru);cursor:pointer}
+@media(max-width:900px){.mp{display:none!important}}
+@media(min-width:901px){.a1.a3 .first nav{display:none}
+.a3 .mp{display:flex;align-items:center;justify-content:center;position:fixed;right:0;z-index:7;width:64px;height:104px;top:calc(50% - 146px - 104px - 10px);padding:0;writing-mode:vertical-rl;letter-spacing:.25em;font:600 18px var(--min);color:var(--shu-ji);background:#fff;border:1px solid var(--shu);border-right:0;border-radius:var(--maru) 0 0 var(--maru);cursor:pointer}.a3 .mp:hover{background:var(--momo)}
+#mk{margin:0 0 0 auto;width:400px;height:100%;max-height:none;padding:40px 40px 28px}#mk p{font-size:22px;margin-bottom:14px}#mk .ml a{min-height:52px;font-size:17.5px}#mk .ml a:hover{color:var(--shu-ji)}#mk button{margin-top:16px}}
+
+/* スマホ：観音様の写真を大きく、題字をひとまわり小さく、写真の左の空きの中央に。写真が伸びた分だけ画面も伸ばし、下の余白は変えない */
+@media(max-width:560px){.first{--fh:clamp(700px,100svh - 100px,980px);--nobi:46px;height:calc(var(--fh) + var(--nobi));min-height:0;max-height:none}.first .ph{width:64%;height:calc(var(--fh)/2 + var(--nobi))}.copy,.first .cta{top:calc(var(--fh)/2 + var(--nobi) + 26px)}
+h1{font-size:38px;left:calc(18% - 6px)}.loc{font-size:18px;left:calc(18% - 40px)}#kannon .pic{max-width:92%}}
+@media(max-width:360px){h1{font-size:34px;left:calc(18% - 6px)}.loc{font-size:16.5px;left:calc(18% - 35px)}}
+
+/* 予約の欄：見出し・小見出し・電話番号を小さく（元の大きさの2割減から、さらに15％減） */
+#yoyaku h2{font-size:clamp(28px,3.3vw,42px)}#yoyaku h3{font-size:15.6px}#yoyaku .tel{font-size:clamp(27.2px,3.536vw,43.5px)}
+@media(max-width:900px){#yoyaku h2{font-size:28px;letter-spacing:.05em}#yoyaku .tel{font-size:clamp(22.4px,6.936vw,35.4px)}}
+
+/* スマホ：題字を、観音様の写真の上下の中央より20pxだけ上に（引いている数は、題字の長さの半分＋20） */
+@media(max-width:900px){h1{top:calc(25% - 163px)}.loc{top:calc(25% - 160px)}}
+@media(max-width:560px){h1{top:calc((var(--fh)/2 + var(--nobi))/2 - 138px)}.loc{top:calc((var(--fh)/2 + var(--nobi))/2 - 135px)}}
+@media(max-width:360px){h1{top:calc((var(--fh)/2 + var(--nobi))/2 - 126px)}.loc{top:calc((var(--fh)/2 + var(--nobi))/2 - 123px)}}
+
+/* スマホ：戌の日の表を、左右の余白へ少し広げる */
+@media(max-width:900px){.inu{margin-inline:-14px}}
+
+/* 御祈願・御供養の6項目：上下の余白を広く */
+.kinds article{padding-block:76px}
+@media(max-width:900px){.kinds article{padding-block:60px;row-gap:30px}}
+
+/* 横長のボタンは、どの画面でも同じ幅に（変えるときは --btn-haba だけ） */
+:root{--btn-haba:280px}
+#nagare .btn,#yoyaku .btn,footer .btn,#fd .btn{width:var(--btn-haba);max-width:100%;padding-inline:8px;white-space:nowrap}
+#yoyaku .btn{font-size:16px;line-height:1.6;letter-spacing:.05em;padding-block:12px;text-align:center}#yoyaku .btn .nb{display:block}
+@media(max-width:900px){.kinds .do .go{width:auto;min-width:176px}.kinds .do{align-items:flex-start}}
+@media(max-width:900px){#nagare .btn,#yoyaku .btn,footer .btn,#fd .btn{display:flex;margin-inline:auto}}
+@media(max-width:900px){footer .btn{margin-top:26px}}
+
+/* 戌の日の表と予約の欄の間 */
+#inunohi{padding-bottom:220px}@media(max-width:900px){#inunohi{padding-bottom:152px}}
+@media(max-width:340px){#yoyaku h2{letter-spacing:0}}
+
+/* 最初の画面の縦書きの紹介文：太字 */
+.copy{font-weight:600;-webkit-text-stroke:.35px currentColor}
+/* 同じ文の行間（せまいスマホでは「次の戌の日」とぶつからない範囲で） */
+.copy{line-height:2.3}@media(max-width:1200px){.copy{line-height:2.2}}@media(max-width:900px){.copy{line-height:2}}@media(max-width:389px){.copy{line-height:1.86}}@media(max-width:360px){.copy{line-height:1.95}}@media(max-width:340px){.copy{line-height:1.72}}
+/* スマホ：縦書きの文と「次の戌の日」の上下の余白を広く（上34px、下は目次の札から離す） */
+@media(max-width:900px){.copy,.first .cta{top:calc(50% + 34px)}}
+@media(max-width:560px){.first{height:calc(var(--fh) + var(--nobi) + 48px)}.copy,.first .cta{top:calc(var(--fh)/2 + var(--nobi) + 34px)}}
+/* 1行目の「・」と「、」を詰める */
+.copy .naka{margin-block:0;margin-inline:-.24em;letter-spacing:.02em}.copy .mae{letter-spacing:-.04em}
+/* スマホ：縦書きの文は、字の右端を本文の右端にそろえ、「次の戌の日」から離す。目次の札は、最初の画面では出さない（index.html の最後） */
+@media(max-width:560px){.copy{right:calc(var(--edge) - 7px)}}@media(max-width:340px){.copy{line-height:1.6}}
+.a3 #bar .mb{transition:opacity .2s,visibility .2s}.a3 #bar .mb.kakusu{opacity:0;visibility:hidden}
+
+/* パソコン：観音様の写真は切らずに全体を見せる（縦横の比は写真のまま）。右端は本文とそろえ、右のボタンから離す */
+@media(min-width:901px){:root{--ph-r:max(var(--edge),88px);--ph-w:clamp(340px,min(38vw,(100svh - 84px)*.7088),640px);--pw:calc(var(--ph-w) + var(--ph-r))}
+.first .ph{right:var(--ph-r);width:var(--ph-w);height:auto;aspect-ratio:966/1363;object-fit:contain;object-position:50% 0}}
+
+/* パソコン：最初の画面の高さは写真に合わせ、下の空きすぎをなくす。上の余白は --ue */
+@media(min-width:901px){:root{--ue:clamp(56px,9svh,100px)}.first{height:max(var(--ph-w)/.7088 + 56px,var(--ue) + var(--dai)*6.2 + 64px);min-height:0;max-height:none}
+h1{top:var(--ue)}.loc{top:calc(var(--ue) + 4px)}.copy{top:calc(var(--ue) + 7px)}}
+/* パソコン：「次の戌の日」は、縦書きの文の下・題字の左の空きの真ん中に大きく置く */
+@media(min-width:901px){.first .cta{left:var(--edge);right:calc(var(--pw) + 3.4vw + var(--dai)*1.2);top:calc(var(--ue) + 7px + clamp(18px,1.6vw,23px)*14.4);bottom:56px;justify-content:center;align-items:center}
+.first .ni{text-align:center;font-size:clamp(16px,1.4vw,20px);line-height:1.6}.ni b{font-size:clamp(30px,3vw,43px);line-height:1.4}.ni small{font-size:clamp(16px,1.5vw,22px)}}
+
+/* スマホ：一文ごとに行を改め、「、」までのまとまりはできるだけ1行に入れる（箱は tools/oru.py が入れる） */
+@media(max-width:350px){.steps li,.steps li *{letter-spacing:-.02em;font-size:15.5px}#kigan h2{letter-spacing:.03em;font-size:27px}}
+.iri .tume{letter-spacing:0;margin:0 -6px;white-space:nowrap}.iri .tume i{font-style:normal;margin:0 -.2em}
+@media(max-width:340px){.iri .tume{font-size:.93em;margin:0}}
+@media(min-width:600px) and (max-width:1000px),(min-width:1500px){.iri .tume{letter-spacing:inherit;margin:0}.iri .tume i{margin:0}}
+main p,main li,main details>div,.ot figcaption,#meguri .md{text-align:justify;text-justify:inter-character}#koe p,main .cta,.first p{text-align:inherit}#meguri li,#links li{text-align:left}#koe p .nb{display:inline-block}#inunohi p{text-align:left}.hoso{display:none}@media(max-width:379px){.hoso{display:inline}}
+
+/* 案内の欄の長い一文は、欄の幅いっぱいまで詰めて自然に折る（欄の幅は広げない） */
+.tsume{display:block;width:0;min-width:100%;text-align:justify}
+@media(min-width:901px){.tsume{min-width:max(100%,17em)}}
+
+h3 rt{font-size:.5em;font-weight:500;letter-spacing:0}
+
+main #nextinu .nb{display:inline-block}
+#meguri li>a{display:inline}
+@media(min-width:561px) and (max-width:900px){.first .ph{width:auto;aspect-ratio:966/1363}}
+
+/* 選ばれる理由 */
+.riyu{padding:0 max(7vw,26px) clamp(72px,9vw,140px)}.riyu h2{font-size:clamp(24px,2.6vw,34px);margin:0 0 clamp(22px,2.6vw,34px)}.riyu ol{list-style:none;margin:0;padding:0;counter-reset:r;border-bottom:1px solid var(--line)}.riyu li{counter-increment:r;display:grid;grid-template-columns:3em minmax(0,1fr);align-items:baseline;border-top:1px solid var(--line);padding:16px 0;font-size:18px;line-height:1.75}.riyu li::before{content:counter(r,cjk-decimal);color:var(--shu-ji);font-size:20px}.riyu small{display:block;font-size:15px}.riyu li,.riyu li *{text-align:left;text-align-last:auto;text-justify:none}
+@media(max-width:560px){.riyu li{grid-template-columns:2.2em minmax(0,1fr);font-size:16px;padding:12px 0}.riyu li::before{font-size:18px}.riyu small{font-size:14px}}
+@media(min-width:1000px){.riyu .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,5vw,80px);align-items:start}.riyu h2{line-height:1.7;margin:0;padding-top:4px}.riyu h2 .nb{display:block}}
+.okuru .note{display:block;margin-top:10px}.okuru .go{font:600 16px var(--min);color:var(--shu-ji);cursor:pointer}.tsugi a{display:inline-block;padding:7px 0;margin-right:1.6em}
+.riyu .kk{display:none}@media(min-width:901px){.riyu .kk{display:block;margin-top:30px}.riyu .kk p{margin:0 0 20px}.riyu .kk .btn{font-size:16px;padding:0 24px;letter-spacing:.06em}}@media(min-width:1000px){.riyu .kk{grid-column:1;grid-row:2}.riyu:has(.kk) ol{grid-column:2;grid-row:1/3}.riyu:has(.kk) .in{grid-template-rows:auto 1fr}}
